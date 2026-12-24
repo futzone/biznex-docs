@@ -1,0 +1,125 @@
+---
+title: Yetkazib beruvchiga qaytarish (Возвраты поставщикам)
+description: Singan, buzilgan yoki kam kelgan tovarni qaytarish va qarzni kamaytirish
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Ertalab 60 ta tuxum keldi, 10 tasi singan ekan. Yetkazib beruvchi «mayli, hisobdan chiqaraman» dedi. Buni tizimga yozmasangiz, omborda 60 ta tuxum turaveradi va siz 10 ta singan tuxum uchun ham pul to'laysiz.
+
+**Qaytarish nakladnoyi** (Возвратная накладная) ikki ishni bajaradi:
+
+1. tovar **ombordan chiqadi**;
+2. yetkazib beruvchiga **qarzingiz kamayadi**.
+
+## Qaysi hujjat kerak?
+
+| Nima bo'ldi | Hujjat |
+|---|---|
+| Tovar buzuq yoki kam keldi, yetkazib beruvchi javob beradi | **Shu sahifa** |
+| Tovar o'zingizda buzildi, hech kim pul qaytarmaydi | [Hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/) |
+| Mehmon yoki xaridor sizga qaytardi | [Xaridordan qaytarish](../xaridordan-qaytarish/) |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Yetkazib beruvchiga qaytarish** (Товары и склады → Возвраты поставщикам).
+
+![Qaytarishlar ro'yxati](../../../assets/qaytarish-yetkazib/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi qaytarish |
+| 2 | **Nusxa / Ochish / O'chirish** (Копия, Открыть, Удалить) | Tanlangan qaytarish uchun |
+| 3 | **Amallar** (Действия) | O'tkazish, bekor qilish, tiklash |
+| 4 | **Davr** (За период) | Qaysi kunlardagi qaytarishlar |
+| 5 | **O'tkazilgan** (Проведена) | Belgi bor — tovar ombordan chiqqan |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+Ro'yxatni o'ngga sursangiz, **Kirim nakladnoyi** (Приходная накладная) ustunida qaysi kirimdan qaytarilgani ko'rinadi.
+
+## Qaytarish: 5 qadam
+
+**1.** **Yaratish...** (Создать...) ni bosing.
+
+**2.** **Kirim nakladnoyi** (Приходная накладная) ga [tovar kelgan nakladnoyni](../nakladnoylar/) tanlang. Raqamining oxirini yozsangiz, topiladi. Yetkazib beruvchi o'zi to'ladi.
+
+**3.** **Amallar → Kirimdan qo'shish** (Действия → Добавить из поступления) ni bosing. Shu kirimdagi tovarlar chiqadi.
+
+![Kirimdan qo'shish oynasi](../../../assets/qaytarish-yetkazib/tanlash.png)
+
+**4.** **Qaytariladi** (К возврату) ustuniga miqdorni yozing va **OK** ni bosing. Ombor ham o'zi to'ladi.
+
+**5.** **Izoh** ga sababini yozing, **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+![To'ldirilgan qaytarish](../../../assets/qaytarish-yetkazib/hujjat.png)
+
+**Natija:** ombordan 10 ta tuxum chiqdi, yetkazib beruvchiga qarz 15 000 so'mga kamaydi.
+
+:::tip[Adashib ko'p qaytarib bo'lmaydi]
+**Qaytarsa bo'ladi** (Можно вернуть) ustuni avvalgi qaytarishlarni ham hisobga oladi. 30 kg go'shtdan 2 kg qaytarilgan bo'lsa, faqat 28 kg qoladi. Undan ko'p yozsangiz, **OK** ishlamaydi.
+:::
+
+### Hammasini qaytarish
+
+Butun mashinani qaytarib yuborsangiz, 3-qadamda **Kirim bo'yicha to'ldirish** (Заполнить по-поступлению) ni bosing. Hali qaytarilmagan hamma tovar miqdori bilan jadvalga tushadi.
+
+### Kirim nakladnoyi topilmasa
+
+Nakladnoyni tanlamasdan ham qaytarsa bo'ladi: yetkazib beruvchi, ombor, tovar va miqdorni qo'lda kiritasiz. Lekin bunda tizim ortiqcha miqdorni tekshirmaydi. Narxga ham e'tibor bering: qarz aynan shu narxda kamayadi.
+
+### «Kirim nakladnoyi narxi bo'yicha o'tkazilsin»
+
+Bu belgi (Проводить по цене приходной накладной) **ombor hisobiga** tegishli: tovar ombordan o'rtacha tannarxda emas, aynan o'sha nakladnoydagi narxda chiqadi. Qarzga ta'sir qilmaydi. Bilmasangiz, bo'sh qoldiring.
+
+## Pul to'lashdan oldin
+
+:::caution[Nakladnoy bo'yicha to'lasangiz, ortiqcha to'lab qo'yishingiz mumkin]
+[Yetkazib beruvchilar](../../omborlar/yetkazib-beruvchilar/) sahifasidagi **To'lanmagan kirim hujjatlari** (Неоплаченные накладные) oynasi qaytarishni **ayirmaydi**. U yerda 3 030 000 so'm turaveradi, holbuki 205 000 so'mlik tovar qaytarilgan.
+
+To'g'ri summani [**Yetkazib beruvchilar balansi**](../../omborlar/yetkazib-beruvchilar/#kimga-qancha-qarzmiz) (Баланс по поставщикам) dan oling va [to'lov oynasida](../../omborlar/yetkazib-beruvchilar/#tolovni-qayd-etish) summani qo'lda kamaytiring.
+:::
+
+## Hayotiy misollar
+
+### 1. Tarozida 2 kg kam chiqdi
+
+Nakladnoyda 30 kg go'sht, tarozida 28 kg. Bunda qaytarishni qo'lda yozish shart emas: tizim uni kirim nakladnoyining o'zidan tuzib beradi. [Tovar kam keldi](../nakladnoylar/#tovar-kam-keldi) bo'limini o'qing.
+
+### 2. Un ertasi kuni qurtlagan ekan
+
+Kecha 2 qop un keldi, bugun bittasini ochsangiz, qurtlagan. Yetkazib beruvchi olib ketishga rozi.
+
+1. Kechagi kirim nakladnoyini tanlab, 1 qopni qaytaring.
+2. Izohga «qurtlagan, 2-qop» deb yozing.
+3. Yangi qop kelganda, uni **[yangi kirim nakladnoyi](../nakladnoylar/#kirim-qilish)** bilan yozing.
+
+**Natija:** almashtirilgan qop ham, qaytarilgani ham hisobda. Oy oxirida solishtirma dalolatnomada ikkalasi ko'rinadi.
+
+### 3. Pulini to'lab bo'lgan edim
+
+Tovar to'langan, keyin qaytarildi. Qaytarishni odatdagidek yozing.
+
+**Natija:** yetkazib beruvchi **sizga qarz** bo'lib qoladi, balansda minus bilan ko'rinadi. Keyingi kirimda shu summaga kamroq to'laysiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Kirimdan qo'shish tugmasi kulrang | Avval **Kirim nakladnoyi** ni tanlang |
+| Nakladnoy ro'yxatda yo'q | U qoralama bo'lib turibdi yoki boshqa yetkazib beruvchiniki. Faqat o'tkazilgan kirimlar chiqadi |
+| Jadvalga boshqa tovar qo'shilmayapti | Kirim nakladnoyi tanlangan bo'lsa, faqat undagi tovarlar qaytariladi |
+| «…dan ko'pi bilan … qaytarsa bo'ladi» | Bu tovarning bir qismi avval qaytarilgan. Ko'rsatilgan miqdordan oshirmang |
+| Kirimdagi miqdorni kamaytirib bo'lmayapti | Undan tovar qaytarilgan. Avval qaytarishni bekor qiling |
+| Adashib yozdim | Qaytarishni oching, **O'zgartirish** (Изменить) ni bosing yoki **O'chirish** ni tanlang. Tovar omborga, qarz joyiga qaytadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "tovar kirimi", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "qarz balansi va to'lovlar", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "tovar o'zingizda buzilgan bo'lsa", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Xaridordan qaytarish", ru: "Возвраты от покупателей", izoh: "tovarni sizga qaytarishganda", sahifa: "hujjatlar/xaridordan-qaytarish" },
+]} />

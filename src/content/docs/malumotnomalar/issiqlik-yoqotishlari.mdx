@@ -1,0 +1,153 @@
+---
+title: Issiqlik ishlovidagi yo'qotishlar (Потери при тепловой обработке)
+description: Taom pishganda oqsil, yog' va uglevod qancha kamayishi va kaloriya hisobi
+sidebar:
+  order: 15
+  label: Issiqlik ishlovidagi yo'qotishlar
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Mahsulot qaynatilganda yoki qovurilganda undagi **oqsil, yog' va uglevodning** bir qismi yo'qoladi. Bu sahifada shu yo'qotish foizlari turadi. Tizim ular yordamida tayyor taomning **kaloriyasini** hisoblaydi.
+
+:::caution[Bu vazn yo'qotishi emas]
+Go'sht qovurilganda **vazni** kamayadi, masalan 1 kg dan 700 g qoladi. U bu yerda emas, [retseptda](../taomlar/#brutto-netto-va-chiqish) yoziladi: **Issiq ishlovda yo'qotish** (Потери при горячей обработке, %) ustunida. Bu sahifadagi foizlar qoldiq, tannarx va narxga **ta'sir qilmaydi**.
+:::
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Menyuda kaloriya ko'rsatmaysiz | **Yo'q**, bu sahifani o'tkazib yuboring |
+| Sog'lom ovqat, parhez taomlar, bolalar ovqati | Ha |
+| Mijoz yoki tekshiruvchi taomning ozuqa qiymatini so'raydi | Ha |
+
+Kaloriya kerak bo'lganda ham, **foizlarni o'zgartirish shart emas**: standart qiymatlar tayyor turadi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Issiqlik ishlovidagi yo'qotishlar** (Товары и склады → Потери при тепловой обработке).
+
+![Yo'qotish foizlari jadvali](../../../assets/issiqlik/jadval.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Saqlash** (Сохранить) | O'zgargan kataklarni saqlaydi. O'zgarish bo'lmasa, kulrang |
+| 2 | **Mahsulot turi** (Тип продукта) | Go'sht, baliq, sabzavot va boshqalar |
+| 3 | **Tayyorlash usuli** | Qaynatish, qovurish va boshqalar. Har birida uchta ustun |
+| 4 | O'zgartirilgan katak | Qora raqam. Kulranglari standart qiymat |
+| 5 | Aylana strelka | Shu usuldagi uchta katakni standartga qaytaradi |
+| 6 | **Tozalash** (Сбросить) | Butun qatorni standartga qaytaradi. Keyin **Saqlash** ni bosing |
+
+### Ustunlardagi harflar
+
+| Ruscha | O'zbekcha | Ma'nosi | Standart yo'qotish |
+|---|---|---|---|
+| **Б** (белки) | O | Oqsil | 6% |
+| **Ж** (жиры) | Y | Yog' | 12% |
+| **У** (углеводы) | U | Uglevod | 9% |
+
+### Tayyorlash usullari
+
+| Ekranda | O'zbekcha |
+|---|---|
+| Без тепловой обработки | Issiqlik ishlovisiz: salat, meva. Yo'qotish 0% |
+| Варка | Qaynatish |
+| Приготовление на пару | Bug'da pishirish |
+| Тушение | Dimlash |
+| Жарка | Qovurish |
+| Запекание | Duxovkada pishirish |
+
+### Bo'sh katakda qaysi foiz ishlaydi?
+
+Tizim shu tartibda qaraydi:
+
+1. Katakning o'zidagi raqam.
+2. Bo'sh bo'lsa, tepadagi **Istalgan tur** (Любой тип) qatoridagi raqam.
+3. U ham bo'sh bo'lsa, standart: 6, 12, 9.
+
+Foizlar **har filialda alohida** yuritiladi.
+
+## Kaloriyani hisoblash
+
+Foizlar o'zicha hech narsa bermaydi. Kaloriya chiqishi uchun uchta ish kerak.
+
+### 1. Mahsulotga ozuqa qiymatini yozing
+
+[Tovarlar](../tovarlar/) da mahsulotni oching va **Ozuqaviy qiymat** (Пищевая ценность) bo'limiga o'ting.
+
+![Un kartasidagi ozuqa qiymati](../../../assets/issiqlik/tovarda.png)
+
+1. **Mahsulot turi** (Тип продукта) ni tanlang. Un uchun «Крупы, мука, макароны».
+2. **100 gramm** uchun yog', oqsil, uglevod va kaloriyani yozing. Bular mahsulot qadog'ida bosilgan bo'ladi.
+3. Saqlang.
+
+### 2. Taomda tayyorlash usulini tanlang
+
+[Taomlar](../taomlar/) da taomni oching va shu nomli bo'limga o'ting. Taomning retsepti yozilgan bo'lishi kerak.
+
+![Lag'monning hisoblangan kaloriyasi](../../../assets/issiqlik/taomda.png)
+
+1. **Asosiy pishirish usuli** (Основной способ приготовления) ni tanlang: «Варка».
+2. **Avtomatik hisoblash** (Рассчитывать автоматически) ni belgilang.
+3. Saqlang.
+
+Usul tanlanmasa, yo'qotish hisobga olinmaydi va kaloriya biroz ko'p chiqadi.
+
+### 3. Natijani ko'ring
+
+- **Boshlang'ich qiymatlar** (Исходные значения): xom holida.
+- **Tayyorlangandan keyin** (После приготовления): pishgandan keyin.
+- Pastda 100 gramm va 1 porsiya uchun natija. Rasmda bir porsiya lag'mon **775,6 kkal**.
+
+| Rejim | Farqi |
+|---|---|
+| **Avtomatik hisoblash** | Retsept, mahsulot qiymati yoki foiz o'zgarsa, kaloriya o'zi yangilanadi. Qo'lda o'zgartirib bo'lmaydi |
+| **Qo'lda qayta hisoblash** (Пересчитывать вручную) | Faqat **Hisoblash** (Рассчитать) ni bosganda yangilanadi. Natijani qo'lda to'g'rilasa bo'ladi |
+
+:::note
+Donalab hisoblanadigan mahsulotda (tuxum, limon) kartadagi **1 o'lchov birligi vazni** yozilgan bo'lishi kerak. Aks holda u kaloriya hisobiga kirmaydi.
+:::
+
+## Foizni o'zgartirish
+
+Odatda kerak bo'lmaydi. Texnologingiz aniq raqam bersa:
+
+1. Kerakli mahsulot turi va usul kesishgan katakka raqam yozing: go'sht, qaynatish, yog' 20.
+2. **Saqlash** ni bosing.
+
+**Avtomatik hisoblash** yoqilgan taomlar darhol qayta hisoblanadi. Misolda go'shtning yog' yo'qotishi 12% dan 20% ga o'zgardi, lag'mon 775,6 dan 765,2 kkal ga tushdi.
+
+## Hayotiy misollar
+
+### 1. Parhez menyu ochildi
+
+1. Shu menyudagi taomlar retseptini tekshiring.
+2. Retseptdagi har mahsulotga ozuqa qiymatini yozing.
+3. Taomlarda usulni tanlab, avtomatik hisobni yoqing.
+
+**Natija:** har porsiyaning kaloriyasi tayyor. Retsept o'zgarsa, raqam ham o'zi yangilanadi.
+
+### 2. Go'sht pishganda yengil bo'lib qolyapti
+
+Oshpaz 1 kg go'shtdan 700 g tayyor go'sht chiqayotganini aytdi.
+
+**Natija:** bu sahifada hech narsa qilmang. Retseptda go'sht qatoriga **issiq ishlov yo'qotishi** 30% yozing.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Kaloriya 0 chiqyapti | Mahsulotlarga ozuqa qiymati yozilmagan yoki retsept yo'q |
+| «...ayrim komponentlarda ma'lumot yo'q» | Xabardagi mahsulotlarga ozuqa qiymatini yozing |
+| Foizni o'zgartirdim, taom o'zgarmadi | Taomda qo'lda hisoblash turibdi. **Hisoblash** ni bosing yoki avtomatik rejimni yoqing |
+| Mijoz kaloriyani ko'radimi? | Hozircha kassada va onlayn menyuda chiqmaydi. Uni back-office'dan ko'rasiz |
+| Raqam aniqmi? | Taxminiy. Aniqligi siz yozgan qiymatlar va retseptga bog'liq. Rasmiy hujjat uchun laboratoriya tahlili kerak bo'lishi mumkin |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Taomlar", ru: "Блюда", izoh: "retsept, vazn yo'qotishi va kaloriya", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "mahsulotning ozuqa qiymati", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Allergen guruhlari", ru: "Группы аллергенов", izoh: "mehmonlar uchun yana bir ma'lumot", sahifa: "malumotnomalar/allergen-guruhlari" },
+]} />

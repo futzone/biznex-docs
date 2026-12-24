@@ -1,0 +1,130 @@
+---
+title: Soliq kategoriyalari (Налоговые категории)
+description: QQS stavkalari ro'yxati, taomga berish va foiz o'zgarganda nima qilish
+sidebar:
+  order: 13
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Soliq kategoriyasi** — **QQS foizi** yozilgan tayyor belgi: «QQS 12%», «QQSsiz». Taomga shu belgini tanlasangiz, uning foizi soliq chekiga chiqadi.
+
+**QQS** (НДС) — qo'shilgan qiymat solig'i. U narxning ichida bo'ladi va soliq chekida alohida ko'rsatiladi.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Hamma taomda QQS bir xil | **Shart emas.** Soliq sozlamalaridagi [umumiy foiz](#tanlamasam-qaysi-foiz-ishlaydi) ishlaydi |
+| Taomlarda QQS har xil: biri 12%, biri QQSsiz | Ha |
+| QQS to'lovchi emassiz | Yo'q |
+
+:::caution[Foizni buxgalter bilan kelishing]
+Noto'g'ri foiz soliqqa noto'g'ri chek bo'lib ketadi. Qaysi taomga qaysi stavka to'g'ri kelishini buxgalteringiz aytadi.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Soliq kategoriyalari** (Товары и склады → Налоговые категории).
+
+![Soliq kategoriyalari ro'yxati](../../../assets/soliq/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi kategoriya qo'shadi |
+| 2 | **QQS (%)** (НДС) | Shu kategoriyaning foizi |
+| 3 | **QQSdan ozod** (Без НДС) | Belgi bor — bu taomlar soliqdan ozod |
+| 4 | **O'chirilganlarni ko'rsatish** (показывать удаленные) | O'chirilgan kategoriyalar ham chiqadi |
+
+**Tahrirlash va o'chirish.** Bu sahifada ular uchun alohida tugma yo'q. Qator ustiga o'ng tugmani bosing. Ikki marta bossangiz, tahrirlash oynasi ochiladi.
+
+![O'ng tugma menyusi](../../../assets/soliq/menyu.png)
+
+## Kategoriya qo'shish
+
+![Yangi soliq kategoriyasi oynasi](../../../assets/soliq/oyna.png)
+
+1. **Qo'shish...** ni bosing.
+2. **Nomi** (Наименование): «QQS 12%». Foizni nomiga ham yozsangiz, tanlash oson bo'ladi.
+3. **QQS foizi** (Процент НДС): faqat son, `%` belgisisiz: 12.
+4. Taom soliqdan ozod bo'lsa, foiz yozmang, **QQSdan ozod** (Без НДС) ni belgilang.
+5. **Saqlash** (Сохранить) ni bosing.
+
+**0% va «ozod» bir xil emas.** Ikkalasida ham soliq summasi nol, lekin chekda boshqacha ko'rsatiladi. Qaysi biri kerakligini buxgalterdan so'rang.
+
+Taomga beriladigan foiz **butun son** bo'lishi kerak. 12,5 kabi foizni taomga tanlab bo'lmaydi.
+
+Pastdagi **o'chirish** (удалить) belgisi mavjud kategoriyani tahrirlaganda ishlaydi: belgilab saqlasangiz, kategoriya o'chadi.
+
+## Taomga berish
+
+1. [Taomlar](../taomlar/) da taomni oching, masalan «Manti».
+2. **Qo'shimcha ma'lumot → Umumiy** (Дополнительная информация → Общее) ga o'ting.
+3. O'ng tomondagi **Soliq toifasi** (Налоговая категория) dan tanlang.
+4. Saqlang.
+
+![Manti kartasida soliq toifasini tanlash](../../../assets/soliq/kartada.png)
+
+### Ko'p taomga birdan berish
+
+1. [Taomlar](../taomlar/) da **Ko'rinish → Jadval** (Вид → Таблица) ni tanlang.
+2. Taomlarni belgilang (Ctrl yoki ⌘ bosib turib).
+3. **Amallar → Nomenklatura elementlarini tahrirlash...** (Действия → Редактирование элементов номенклатуры...) ni bosing.
+4. **Soliq toifasi (QQS)** (Налоговая категория) ni belgilab, kategoriyani tanlang va **OK** ni bosing.
+
+![Ikki taomga birdan soliq toifasi berish](../../../assets/soliq/kop-taom.png)
+
+### Tanlamasam qaysi foiz ishlaydi?
+
+Umumiy sozlamadagi foiz: avval korxonaniki, u ham bo'lmasa filialniki. IKPU (MXIK) guruhi foizga ta'sir qilmaydi, unda faqat kod turadi.
+
+## Foiz o'zgarsa nima qilish kerak
+
+Kategoriyani ikki marta bosib oching, yangi foizni yozing va saqlang. Shu kategoriyadagi **hamma taom o'zi yangilanadi**, ularni bittalab ochish shart emas.
+
+Kategoriya nomida foiz yozilgan bo'lsa («QQS 12%»), nomini ham o'zgartiring. Aks holda ro'yxatda «QQS 12%» yonida 15 turadi va hamma adashadi.
+
+:::caution[O'zgarish darrov kuchga kiradi]
+Saqlaganingizdan keyingi cheklar yangi foizda chiqadi. Yangi stavka 1-yanvardan bo'lsa, uni 31-dekabrda ish tugagach o'zgartiring.
+:::
+
+## Tovarlarda
+
+Kassada o'zi sotiladigan tovarga (Coca-Cola, limon) ham kategoriya tanlasa bo'ladi, uning foizi chekka chiqadi.
+
+[**Nakladnoyda**](../../hujjatlar/nakladnoylar/) esa QQS foizini alohida kiritasiz, u kategoriyadan olinmaydi.
+
+## Hayotiy misollar
+
+### 1. Hammasi 12%
+
+Restoran QQS to'laydi, hamma taomda stavka bir xil.
+
+**Natija:** bu sahifada hech narsa qilish shart emas. Korxona va filialning soliq sozlamalarida 12% turganini tekshiring.
+
+### 2. Bitta taom QQSdan ozod
+
+Buxgalter bitta taom QQSdan ozod ekanini aytdi, qolganlari 12%.
+
+1. «QQSsiz» kategoriyasini qo'shing, **QQSdan ozod** ni belgilang.
+2. Shu taom kartasida uni tanlang.
+
+**Natija:** shu taom chekda QQSsiz, qolganlari umumiy 12% bilan chiqadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Foizni o'zgartirdim, chekda eski foiz | Taomda aynan shu kategoriya tanlanganini tekshiring. Kassa yangilanishini ham kuting |
+| «Taom uchun soliq toifasining QQS'i butun son bo'lishi kerak» | Kategoriyada 12,5 kabi foiz turibdi. Butun son yozing |
+| «QQS 0 dan 100 % gacha...» | Foiz 0 bilan 100 orasida bo'lishi kerak |
+| Kategoriyani o'chirsam, taomlar nima bo'ladi? | Taom va uning foizi qoladi. Faqat bu kategoriya yangi taomga tanlanmaydi |
+| Narx QQS bilanmi? | Ha, menyudagi narx QQS bilan. Kategoriya narxni o'zgartirmaydi, faqat ichidagi soliqni ko'rsatadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Taomlar", ru: "Блюда", izoh: "soliq kategoriyasi tanlanadigan karta", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "sotib olinadigan mahsulotlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Buxgalteriya kategoriyalari", ru: "Бухгалтерские категории", izoh: "boshqa turdagi belgi, buxgalter uchun", sahifa: "malumotnomalar/buxgalteriya-kategoriyalari" },
+]} />

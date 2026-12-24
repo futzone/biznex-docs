@@ -1,0 +1,47 @@
+---
+title: Biznex qo'llanma
+description: Biznex tizimidan foydalanish bo'yicha qo'llanma - kassa, menyu, xodimlar, ombor va hisobotlar
+tableOfContents: false
+prev: false
+next: false
+---
+
+import Kartalar from '../../components/Kartalar.astro';
+import BoshTugma from '../../components/BoshTugma.astro';
+
+<div class="bosh-kirish not-content">
+  <p class="katta">Biznex bilan ishlashni o'rganing</p>
+  <p>Kassa, menyu, xodimlar, ombor va hisobotlar. Har sahifa bitta bo'limni oddiy tilda, rasm va hayotiy misollar bilan tushuntiradi.</p>
+  <BoshTugma sahifa="boshlash/ishni-boshlash" matn="Ishni boshlash" />
+</div>
+
+## Bo'limlar
+
+<Kartalar kartalar={[
+  { nomi: "Ishni boshlash", izoh: "O'rnatilgan kundan birinchi chekkacha", sahifa: "boshlash/ishni-boshlash" },
+  { nomi: "Dashboard", izoh: "Bugungi savdo bir qarashda", sahifa: "kundalik/dashboard" },
+  { nomi: "Buyurtmalar", izoh: "Chekni topish, bekor qilish, sotuv hisoboti", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Oshxona", izoh: "Qaysi taom qaysi oshpazga chiqadi", sahifa: "kundalik/oshxona" },
+  { nomi: "Stollar", izoh: "Zallar, xizmat haqi, VIP xona, QR menyu", sahifa: "kundalik/stollar" },
+  { nomi: "Bronlar", izoh: "Stolni oldindan band qilish", sahifa: "kundalik/bronlar" },
+  { nomi: "Sizda qaysi ko'rinish?", izoh: "Nega ba'zi bo'limlar menda yo'q", sahifa: "boshlash/menyu-turi" },
+  { nomi: "Menyu va mahsulotlar", izoh: "Taomlar, tovarlar, qo'shimchalar, retseptlar", sahifa: "malumotnomalar" },
+  { nomi: "Omborlar", izoh: "Yetkazib beruvchilar va qarzlar ham", sahifa: "omborlar/omborlar" },
+  { nomi: "Ombor hujjatlari", izoh: "Kirim, qaytarish, aktlar, inventarizatsiya", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Yangiliklar", izoh: "Dasturda nima o'zgardi", sahifa: "yangiliklar/biznex" },
+]} />
+
+## Omborda nima bo'ldi?
+
+Holatni tanlang, qaysi hujjat kerakligi va uni qanday to'ldirish ochiladi.
+
+<Kartalar kartalar={[
+  { nomi: "Mahsulot keldi", izoh: "Nakladnoy yozamiz", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Buzuq yoki kam kelgan", izoh: "Yetkazib beruvchiga qaytaramiz", sahifa: "hujjatlar/yetkazib-beruvchiga-qaytarish" },
+  { nomi: "Chiridi, to'kildi, xodimlar yedi", izoh: "Hisobdan chiqarish akti", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Boshqa omborga berildi", izoh: "Ichki ko'chirish", sahifa: "hujjatlar/ichki-kochirish" },
+  { nomi: "Qiyma yoki sous tayyorlandi", izoh: "Tayyorlash akti", sahifa: "hujjatlar/tayyorlash-aktlari" },
+  { nomi: "Go'sht yoki tovuq bo'laklandi", izoh: "Ajratish akti", sahifa: "hujjatlar/ajratish-aktlari" },
+  { nomi: "Sanadik, kam chiqdi", izoh: "Inventarizatsiya", sahifa: "hujjatlar/inventarizatsiyalar" },
+  { nomi: "Pul to'lash kerak", izoh: "Kimga qancha qarzmiz", sahifa: "omborlar/yetkazib-beruvchilar" },
+]} />

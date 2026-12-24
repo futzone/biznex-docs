@@ -1,0 +1,131 @@
+---
+title: Buxgalteriya kategoriyalari (Бухгалтерские категории)
+description: Buxgalter uchun tovarlarni turlarga ajratish, asosiy kategoriya va tovarga berish
+sidebar:
+  order: 12
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Buxgalteriya kategoriyasi** — tovarga **buxgalter uchun** qo'yiladigan belgi. Buxgalter narsalarni oshpazdan boshqacha ajratadi: guruch va go'sht uning uchun «xomashyo», salfetka va idish yuvish vositasi «xo'jalik mollari», qozon esa «inventar».
+
+Har tovarda bitta buxgalteriya kategoriyasi bo'ladi. Siz tanlamasangiz, tizim uni o'zi qo'yadi.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Buxgalteringiz bu haqda so'ramagan | **Yo'q.** Hamma tovar «Товар» bo'lib turaversin |
+| Buxgalter xomashyo, xo'jalik mollari va inventarni alohida so'raydi | Ha |
+
+Bu belgi qoldiq, tannarx, narx, sotuv va soliqqa **ta'sir qilmaydi**.
+
+### Uchta kategoriya farqi
+
+| | Kim uchun | Misol |
+|---|---|---|
+| **Buxgalteriya kategoriyasi** (shu sahifa) | Buxgalter | Xomashyo, xo'jalik mollari |
+| [**Toifa**](../taom-va-tovar-toifalari/) (Категории блюд и товаров) | Rahbar, hisobot uchun | Sabzavotlar, go'sht |
+| [**Soliq kategoriyasi**](../soliq-kategoriyalari/) (Налоговые категории) | Soliq, QQS stavkasi | QQS 12% |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Buxgalteriya kategoriyalari** (Товары и склады → Бухгалтерские категории).
+
+![Buxgalteriya kategoriyalari ro'yxati](../../../assets/buxgalteriya/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi kategoriya qo'shadi |
+| 2 | **Amallar** (Действия) | Tanlangan qatorni tahrirlash, o'chirish, tiklash va ro'yxatni Excel'ga yuklash |
+| 3 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan kategoriyalar ham chiqadi |
+| 4 | **Asosiy** (Основная) | Yangi tovarga o'zi qo'yiladigan kategoriya |
+
+«Товар» kategoriyasi oldindan turadi va asosiy hisoblanadi.
+
+### Asosiy belgisi
+
+Yangi tovar ochganingizda asosiy kategoriya o'zi tanlanadi.
+
+- Asosiy kategoriya doim bitta. Boshqasini belgilasangiz, eskisidan belgi o'zi olinadi.
+- Asosiyni o'chirib bo'lmaydi. Avval boshqasini asosiy qiling.
+- Oldin yaratilgan tovarlar o'zgarmaydi.
+
+## Kategoriya qo'shish
+
+![Kategoriya qo'shish oynasi](../../../assets/buxgalteriya/oyna.png)
+
+| Maydon | Nima yoziladi | Majburiymi |
+|---|---|---|
+| **Nomi** (Наименование) | «Xo'jalik mollari» | Ha |
+| **Kod** (Код) | Buxgalteringiz ishlatadigan raqam. Bo'sh qoldirsa ham bo'ladi | Yo'q |
+| **Asosiy** (Основная) | Yangi tovarlarga shu qo'yilsinmi. Odatda belgilanmaydi | Yo'q |
+
+Qaysi kategoriyalar kerakligini **buxgalterdan so'rang**. Odatda 3–4 tasi yetadi.
+
+## Tovarga berish
+
+1. [Tovarlar](../tovarlar/) da tovarni oching yoki yangisini qo'shing.
+2. **Buxgalteriya kategoriyasi** (Бухгалтерская категория) dan keraklisini tanlang.
+3. Saqlang.
+
+![Salfetka kartasida kategoriya tanlash](../../../assets/buxgalteriya/kartada.png)
+
+### Butun guruhga berish
+
+Tovarlarni bittalab ochmaslik uchun:
+
+1. **Guruh kartasida** buxgalteriya kategoriyasini tanlang. Shu guruhga qo'shiladigan yangi tovarlar uni o'zi oladi.
+2. Guruhdagi **eski tovarlar** uchun [guruh ustiga o'ng tugmani](../tovarlar/#guruhlar) bosing va **Guruhli qayta ishlash...** (Групповая обработка...) ni tanlang.
+3. **Buxgalteriya toifasi** belgilangan bo'lsin.
+4. **Qiymat allaqachon berilgan bo'lsa ham almashtirilsin** (Замещать значения...) ni ham belgilang. Tovarlarda «Товар» allaqachon turgani uchun, bu belgisiz ular o'zgarmaydi.
+
+## Natijani ko'rish
+
+Kategoriya [**Tovarlar**](../tovarlar/) ro'yxatida alohida ustun bo'lib chiqadi:
+
+1. **Ko'rinish → Ustunlar sozlamasi** (Вид → Настройки колонок) ni oching.
+2. **Buxgalteriya kategoriyasi** (Бух. категория) ni belgilang.
+
+![Ro'yxatdagi buxgalteriya kategoriyasi ustuni](../../../assets/buxgalteriya/ustun.png)
+
+Buxgalterga berish uchun **Amallar → Excelga eksport** ni bosing.
+
+:::caution[Hisobotlarda hozircha yo'q]
+Ombor hisobotlarini bu kategoriya bo'yicha ajratib yoki filtrlab bo'lmaydi. Hisobotda ajratish kerak bo'lsa, [«Taom va tovar toifalari»](../taom-va-tovar-toifalari/)dan foydalaning.
+:::
+
+## Hayotiy misollar
+
+### 1. Buxgalter xo'jalik mollarini alohida so'radi
+
+Salfetka, qo'lqop va yuvish vositasi oziq-ovqat bilan aralash turibdi.
+
+1. «Xo'jalik mollari» kategoriyasini qo'shing.
+2. [Tovarlar ro'yxatida](../tovarlar/) «Xo'jalik mollari» guruhini oching va kartasida shu kategoriyani tanlang.
+3. Salfetka va boshqalarni shu guruhga ko'chiring.
+4. Guruhda **Guruhli qayta ishlash** ni bajaring.
+
+**Natija:** ustunda ular «Xo'jalik mollari», qolganlari «Товар» bo'lib turadi. Excel'da buxgalter kerakligini bir bosishda ajratadi.
+
+### 2. Buxgalteringiz hali yo'q
+
+**Natija:** hech narsa qilmang. Hamma tovar «Товар» kategoriyasini o'zi oladi. Keyin kerak bo'lsa, guruhlar orqali tezda o'zgartirasiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Товар» nomini o'zgartirsam bo'ladimi? | Ha, masalan «Xomashyo» qilib. Tovarlarda ham yangi nom chiqadi |
+| **O'chirish** kulrang turibdi | Bu asosiy kategoriya. Avval boshqasini asosiy qiling |
+| Kategoriyani o'chirsam, tovarlar o'chadimi? | Yo'q. Lekin uni yangi tovarga tanlab bo'lmaydi |
+| «Bunday kodli buxgalteriya toifasi allaqachon mavjud» | Kod band. Boshqasini yozing yoki bo'sh qoldiring |
+| Har filialda alohidami? | Yo'q, hamma filial uchun bitta ro'yxat |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "kategoriya tanlanadigan karta va guruhlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taom va tovar toifalari", ru: "Категории блюд и товаров", izoh: "hisobot uchun ajratish", sahifa: "malumotnomalar/taom-va-tovar-toifalari" },
+  { nomi: "Soliq kategoriyalari", ru: "Налоговые категории", izoh: "QQS stavkalari", sahifa: "malumotnomalar/soliq-kategoriyalari" },
+]} />

@@ -1,0 +1,160 @@
+---
+title: O'lcham shkalalari (Шкалы размеров)
+description: Bitta taomni kichik, o'rta va katta qilib sotish, har o'lchamning narxi va sarfi
+sidebar:
+  order: 14
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**O'lcham shkalasi** — o'lchamlar to'plami: «Kichik, O'rta, Katta» yoki «25 sm, 30 sm, 35 sm». Uni taomga bersangiz, bitta taom bir nechta o'lchamda sotiladi.
+
+Masalan, «Lag'mon» uchun uchta alohida taom ochmaysiz. Bitta «Lag'mon» bo'ladi, kassir esa o'lchamini tanlaydi. Har o'lchamning **o'z narxi** va **o'z mahsulot sarfi** bor.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Bitta taom katta va kichik porsiyada sotiladi | Ha |
+| Pitsa, kofe, ichimlik har xil hajmda | Ha |
+| Har taom bitta o'lchamda | Yo'q |
+| Taomga qo'shimcha solinadi (qatiq, go'sht) | Yo'q, bu [modifikator](../modifikatorlar/) |
+
+## Qanday ishlaydi
+
+1. **Shu sahifada** o'lchamlar to'plamini yaratasiz.
+2. **Taom kartasida** shu to'plamni tanlab, har o'lchamga narx va koeffitsient yozasiz.
+3. **Kassada** kassir taomni bosadi va o'lchamni tanlaydi.
+
+Bitta shkalani ko'p taomga berish mumkin: «Porsiya» shkalasi lag'monga ham, sho'rvaga ham yaraydi. Narxlar har taomda alohida bo'ladi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → O'lcham shkalalari** (Товары и склады → Шкалы размеров). Boshida ro'yxat bo'sh bo'ladi.
+
+![O'lcham shkalalari ro'yxati](../../../assets/shkalalar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi shkala yaratadi |
+| 2 | **Tahrirlash...** (Редактировать...) | Tanlangan shkalani va uning o'lchamlarini o'zgartiradi |
+| 3 | **Tiklash** (Восстановить) | O'chirilgan shkalani qaytaradi |
+| 4 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan shkalalar ham chiqadi |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 6 | Shkala nomi | Yonidagi uchburchakni bossangiz, ichidagi o'lchamlar ochiladi |
+
+**O'chirish** uchun shkala ustiga o'ng tugmani bosing. Taom yoki modifikatorda ishlatilayotgan shkala o'chmaydi.
+
+## Shkala yaratish
+
+![Shkala yaratish oynasi](../../../assets/shkalalar/oyna.png)
+
+1. **Qo'shish...** ni bosing.
+2. **Shkala nomi** (Название шкалы): «Porsiya».
+3. Jadvaldagi bo'sh qatorga o'lcham nomini yozing: «Kichik». Yozishingiz bilan pastda yangi bo'sh qator chiqadi.
+4. Qolgan o'lchamlarni ham yozing.
+5. Eng ko'p sotiladiganiga **Standart** (По умолчанию) belgisini qo'ying. Faqat bittasiga qo'yiladi.
+6. **OK** ni bosing.
+
+| Tugma yoki maydon | Nima qiladi |
+|---|---|
+| **Oshxona uchun nomi** (Название для кухни) | Hozircha oshxona chekiga chiqmaydi. Bo'sh qoldiring |
+| **O'chirish** (Удалить) | Tanlangan o'lchamni olib tashlaydi |
+| **Tiklash** (Восстановить) | O'chirilgan o'lchamni qaytaradi. Avval pastdagi **O'chirilgan o'lchamlarni ko'rsatish** ni belgilang |
+| **Yuqoriga / Pastga surish** (Переместить вверх / вниз) | O'lchamlar tartibini o'zgartiradi. Kassada ham shu tartibda chiqadi |
+
+## Taomga berish
+
+1. [Taomlar](../taomlar/) da taomni oching. Yangi taom bo'lsa, avval uni saqlang.
+2. **O'lchamlar shkalasi** (Шкала размеров) bo'limiga o'ting.
+3. Shkalani tanlang: «Porsiya».
+4. Har o'lchamga koeffitsient va narx yozing.
+5. Saqlang.
+
+![Lag'mon kartasidagi o'lchamlar](../../../assets/shkalalar/taomda.png)
+
+| Ustun | Nima yoziladi |
+|---|---|
+| **Mavjud** (Доступен) | Belgi olinsa, bu o'lcham kassada chiqmaydi |
+| **Koeffitsient** (Коэффициент) | Mahsulot retseptdagidan necha barobar ketadi. Bo'sh qoldirsangiz, 1 |
+| **Narxi** (Цена) | Shu o'lchamning narxi. Bo'sh qoldirsangiz, taomning asosiy narxi |
+
+:::caution[Koeffitsientni bo'sh qoldirmang]
+Bo'sh qoldirsangiz, kichik porsiyaga ham, kattasiga ham ombordan **bir xil** mahsulot ayriladi. Qoldiq va foyda noto'g'ri chiqadi.
+:::
+
+### Koeffitsient nima?
+
+Retsept bitta marta, **o'rta** porsiya uchun yoziladi. Koeffitsient uni ko'paytiradi. Lag'mon retseptida 0,1 kg go'sht bor:
+
+| O'lcham | Koeffitsient | Go'sht | Tannarx | Narx |
+|---|---|---|---|---|
+| Kichik | 0,7 | 0,07 kg | 7 350 so'm | 22 000 so'm |
+| O'rta | 1 | 0,1 kg | 10 500 so'm | 30 000 so'm |
+| Katta | 1,5 | 0,15 kg | 15 750 so'm | 42 000 so'm |
+
+Koeffitsientlar [texnologik karta](../taomlar/#texnologik-karta-retsept) ostida ham ko'rinadi:
+
+![Texnologik karta ostidagi koeffitsientlar](../../../assets/shkalalar/retsept.png)
+
+Karta o'zi hisoblagan tannarx (rasmda 10 500 so'm) koeffitsienti 1 bo'lgan porsiya uchun.
+
+### Tarkibi bir tekis o'zgarmasa
+
+Katta pitsada xamir 2 barobar, pishloq esa 1,3 barobar ko'p bo'lishi mumkin. Bunda bitta koeffitsient yetmaydi.
+
+Texnologik kartada **O'lchamlar uchun alohida tex.kartalar** (Отдельные тех.карты для размеров) ni belgilang va har o'lchamga o'z retseptini yozing. Shunda koeffitsient hisobga olinmaydi.
+
+## Shkalani keyin o'zgartirsam
+
+Yangi o'lcham qo'shsangiz, nomini o'zgartirsangiz yoki o'lchamni o'chirsangiz, bu **kassaga o'zi bormaydi**. Shu shkala berilgan har bir taomda:
+
+1. Taomni oching va **O'lchamlar shkalasi** (Шкала размеров) ga o'ting.
+2. Yangi o'lchamga koeffitsient va narx yozing yoki kerakli qiymatni to'g'rilang.
+3. Saqlang.
+
+Shundan keyin o'zgarish kassaga chiqadi. Qaysi taomlarda shu shkala borligini oldindan yozib oling.
+
+## Hayotiy misollar
+
+### 1. Lag'mon uch xil porsiyada
+
+1. «Porsiya» shkalasini yarating: Kichik, O'rta (standart), Katta.
+2. «Lag'mon»ga shu shkalani bering.
+3. Koeffitsient 0,7 / 1 / 1,5 va narx 22 000 / 30 000 / 42 000.
+
+**Natija:** menyuda bitta «Lag'mon». Katta porsiya sotilsa, ombordan 1,5 barobar ko'p mahsulot ayriladi.
+
+### 2. Qahva ikki hajmda
+
+1. «Qahva hajmi» shkalasini yarating: 200 ml, 300 ml.
+2. Qahvaga bering: koeffitsient 1 va 1,5, narx 15 000 va 20 000.
+3. Boshqa qahvalarga ham shu shkalani bering, narxlari har xil bo'lishi mumkin.
+
+**Natija:** beshta qahva uchun o'nta emas, beshta taom ochiladi.
+
+### 3. Katta porsiya vaqtincha yo'q
+
+Katta idishlar tugab qoldi.
+
+1. Taom kartasida «Katta» qatoridan **Mavjud** belgisini oling va saqlang.
+
+**Natija:** kassir faqat kichik va o'rtani ko'radi. Narx va koeffitsient saqlanib qoladi, belgini qaytarsangiz yetarli.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hamma o'lcham bir xil narxda chiqyapti | Taom kartasida o'lcham narxlari yozilmagan |
+| Shkalani o'chirib bo'lmayapti | U taom yoki modifikatorda ishlatilyapti. Avval o'sha yerdan olib tashlang |
+| Shkalani tanlab bo'lmayapti | Taom hali saqlanmagan yoki uning o'lchami [modifikator sxemasi](../modifikator-sxemalari/) bilan belgilangan |
+| Shkalaga yangi o'lcham qo'shdim, kassada yo'q | Taomlarda ham narxini yozib, saqlash kerak. [Tartibi yuqorida](#shkalani-keyin-ozgartirsam) |
+| Tovarga shkala bersa bo'ladimi? | Yo'q. Faqat taom, modifikator va yarim tayyor mahsulotga |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Taomlar", ru: "Блюда", izoh: "o'lcham narxi va retsept", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Modifikatorlar", ru: "Модификаторы", izoh: "taomga qo'shimchalar", sahifa: "malumotnomalar/modifikatorlar" },
+  { nomi: "Modifikator sxemalari", ru: "Схемы модификаторов", izoh: "o'lcham va qo'shimchalar birga", sahifa: "malumotnomalar/modifikator-sxemalari" },
+]} />

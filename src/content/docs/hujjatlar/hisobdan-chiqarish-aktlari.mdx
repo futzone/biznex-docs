@@ -1,0 +1,117 @@
+---
+title: Hisobdan chiqarish aktlari (Акты списания)
+description: Chirigan, to'kilgan, xodimga berilgan mahsulotni ombordan chiqarish
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Mahsulot sotilmadi, lekin endi yo'q: limon chiridi, oshpaz lagandagi oshni to'kib yubordi, xodimlarga tushlik berildi. Buni yozmasangiz, tizim mahsulot hali omborda deb o'ylaydi va oy oxirida **sababsiz kamomad** chiqadi.
+
+**Hisobdan chiqarish akti** — «shu mahsulot shu sababdan ketdi» degan yozuv.
+
+## Qaysi hujjat kerak?
+
+| Nima bo'ldi | Hujjat |
+|---|---|
+| Buzildi, to'kildi, o'zimiz yedik | **Shu sahifa** |
+| Yetkazib beruvchi buzuq olib kelgan, pulini qaytaradi | [Yetkazib beruvchiga qaytarish](../yetkazib-beruvchiga-qaytarish/) |
+| Yo'q, lekin nima bo'lganini bilmaymiz | [Inventarizatsiya](../inventarizatsiyalar/) |
+| Boshqa omborga berildi | [Ichki ko'chirish](../ichki-kochirish/) |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Hisobdan chiqarish aktlari** (Товары и склады → Акты списания).
+
+![Hisobdan chiqarish aktlari ro'yxati](../../../assets/hisobdan-chiqarish/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi akt |
+| 2 | **Davr** (За период) | Qaysi kunlardagi aktlar |
+| 3 | **Summa** (Сумма) | Tannarx bo'yicha zarar |
+| 4 | **O'tkazilgan** (Проведен) | Belgi bor — ombordan chiqarilgan |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+Ro'yxat pastida shu davrdagi **umumiy zarar** turadi. Jadvalni o'ngga sursangiz, izoh ham ko'rinadi.
+
+## Akt yozish
+
+![Yangi hisobdan chiqarish akti](../../../assets/hisobdan-chiqarish/akt.png)
+
+1. **Yaratish...** (Создать...) ni bosing.
+2. **Ombor** (Склад) ni tanlang.
+3. **Izoh** (Комментарий) ga **sababini** yozing: «limon chirigan». Majburiy emas, lekin bir oydan keyin nima bo'lganini faqat shundan eslaysiz.
+4. Mahsulotni tanlab, **Miqdori** (Количество) ga 10 yozing.
+5. **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+**Natija:** ombordan 10 ta limon chiqdi, 20 000 so'm zarar yozildi. Narxni siz yozmaysiz, u ombordagi tannarxdan olinadi.
+
+**Hisobga** (На счет) maydonini buxgalter aytmasa, bo'sh qoldiring. Ro'yxati ham bo'sh bo'lishi mumkin.
+
+## Tayyor taomni hisobdan chiqarish
+
+Osh to'kilib ketsa, guruch, go'sht va sabzini alohida yozib o'tirmaysiz. Mahsulot o'rniga **taomning o'zini** tanlang: Osh, 2 porsiya. Tizim uni [texkarta bo'yicha](../../malumotnomalar/taomlar/#texnologik-karta-retsept) o'zi ajratadi.
+
+![Taom hisobdan chiqarilganda yetishmaydigan masalliq](../../../assets/hisobdan-chiqarish/taom.png)
+
+**Qizil qator nima degani?** Pastdagi sariq yozuvda sababi bor: oshga 0,06 kg piyoz kerak, omborda esa 0. Saqlasangiz, piyoz **minusga** tushadi. Odatda sababi bitta: piyoz kirimi yozilmagan. Avval [nakladnoyni](../nakladnoylar/) yozib, keyin aktga qayting.
+
+[Texkartasi](../../malumotnomalar/taomlar/#texnologik-karta-retsept) yo'q taomni hisobdan chiqarib bo'lmaydi.
+
+## O'zi paydo bo'ladigan aktlar
+
+Ba'zi aktlarni siz yozmaysiz, ular kassadan keladi:
+
+- mehmon taomni qaytardi va kassir **«Yaroqsiz / tashlandi»** ni tanladi;
+- kassir buyurtmadan tayyor taomni o'chirdi va **hisobdan chiqariladigan sababni** tanladi.
+
+Mehmon qaytargan taomning aktini bu yerda o'zgartirib bo'lmaydi.
+
+## Hayotiy misollar
+
+### 1. Har kuni biror narsa chiriydi
+
+Sabzavot har kuni ozgina buziladi, hech kim yozmaydi.
+
+1. Oshxonada daftar qo'ying: nima, qancha, nega.
+2. Kechqurun bitta odam hammasini **bitta aktga** yozadi.
+3. Oy oxirida **Davr** ga oyni tanlab, pastdagi umumiy summani ko'ring.
+
+**Natija:** oyiga qancha pul chiqindiga ketayotgani ko'rinadi. Limon ko'p chirisa, kamroq olasiz.
+
+### 2. Xodimlar tushligi
+
+Har kuni 8 porsiya osh xodimlarga beriladi.
+
+Har kuni taomni tanlab, 8 porsiya yozing, izohga «xodimlar tushligi» deng. Ertasiga **Nusxa...** (Копия...) bilan kechagi aktdan ko'chirasiz.
+
+**Natija:** guruch va go'sht kamomadga aylanmaydi, xodimlar ovqati qancha turishi ham ayon bo'ladi.
+
+### 3. Sanashdan keyin eski aktni yozdim
+
+Kecha kechqurun ombor sanalgan, bugun esa kechagi sanaga akt yozdingiz.
+
+**Natija:** [inventarizatsiyada](../inventarizatsiyalar/) qizil ogohlantirish chiqadi, chunki u eski qoldiq bilan hisoblangan. Uni ochib, qayta o'tkazing. Yaxshisi, hamma aktni **sanashdan oldin** yozing.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Sarlavhada «Не проведен» | Saqlanmagan yoki **O'tkazish bilan** belgisi yo'q. Belgilab saqlang |
+| «O'tkazib bo'lmaydi: …yetmaydi» | Omborda shuncha yo'q, sizda esa minusga o'tkazish huquqi yo'q. Miqdorni yoki kirimlarni tekshiring |
+| «Tannarxi noma'lum» degan oyna chiqdi | Bu mahsulot hali kirim qilinmagan. **0 narx bilan o'tkazish** ni bossangiz, zarar 0 so'm bo'lib yoziladi. Yaxshisi, avval [nakladnoy](../nakladnoylar/) yozing |
+| Vaqt nega 23:00? | Kunning hamma kirimi hisobga olinishi uchun. O'zgartirish shart emas |
+| Adashib yozdim | Aktni ochib **O'zgartirish** (Изменить) ni bosing yoki o'chiring. Mahsulot omborga qaytadi |
+| ОП-8, ТОРГ-15, ТОРГ-16 tugmalari kulrang | Bular hozircha ishlamaydi. Oddiy **Chop etish** (Печать) saqlangan aktda ishlaydi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Inventarizatsiyalar", ru: "Инвентаризации", izoh: "sababi noma'lum kamomad", sahifa: "hujjatlar/inventarizatsiyalar" },
+  { nomi: "Yetkazib beruvchiga qaytarish", ru: "Возвраты поставщикам", izoh: "buzuq kelgan tovar", sahifa: "hujjatlar/yetkazib-beruvchiga-qaytarish" },
+  { nomi: "Ichki ko'chirishlar", ru: "Внутренние перемещения", izoh: "boshqa omborga berish", sahifa: "hujjatlar/ichki-kochirish" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "texkarta shu yerda yoziladi", sahifa: "malumotnomalar/taomlar" },
+]} />

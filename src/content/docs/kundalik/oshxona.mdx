@@ -1,0 +1,172 @@
+---
+title: Oshxona (Кухня)
+description: Qaysi taom qaysi oshpazga chiqishi, tayyorlash vaqti va oshxona ekrani
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Bir stol osh, 6 six shashlik va ikkita non buyurtma qildi. Osh oshxonada, shashlik hovlidagi mangalda, non tandirda. Ofitsiant uch joyga yugurmasligi uchun har oshpaz **o'z taomini o'zi** ko'rishi kerak. Buni shu bo'limda sozlaysiz.
+
+## Avval ikki so'z
+
+- **Guruh** (станция, KDS-группа) — taom tayyorlanadigan joy: oshxona, shashlikxona, nonvoyxona. Dasturda «stansiya» va «sex» deb ham yoziladi, hammasi bitta narsa.
+- **KDS** — oshxonadagi ekran. Qog'oz chek o'rniga buyurtma monitor yoki planshetda chiqadi.
+
+| Oshxonada nima bor | Bu bo'limdan nima kerak |
+|---|---|
+| Faqat **printer** | Bu yerda deyarli hech narsa. Taom qaysi printerdan chiqishi kassadagi **server ilovasida**, «Printer guruhlari»da sozlanadi |
+| **Ekran** (KDS) | Guruh ochish va taomlarni biriktirish shart |
+
+## Guruhlar
+
+![Oshxona guruhlari](../../../assets/oshxona/guruhlar.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | Bo'limlar | Guruhlar, Sozlamalar, Monitor, Analitika |
+| 2 | **Guruh qo'shish** (Добавить группу) | Yangi tayyorlash joyi |
+| 3 | Taomlar soni | Shu guruhga nechta taom biriktirilgan |
+| 4 | **Taomlarni biriktirish** (Прикрепить блюда) | Qaysi taomlar shu yerda tayyorlanishi |
+| 5 | Strelkalar | Ro'yxatdagi tartibi |
+| 6 | Qalam | Nomi va rangini o'zgartirish |
+| 7 | O'chirib-yoqish | Guruhni vaqtincha to'xtatish |
+| 8 | Savatcha | Butunlay o'chirish |
+
+Monitor va Analitika ko'rinmasa, oshxona ekrani tarifingizga kirmagan.
+
+### Guruh ochish
+
+1. **Guruh qo'shish** ni bosing va nomini yozing: «Shashlikxona».
+2. Tayyor shablonlardan birini bossangiz, nomi va rangi o'zi to'ladi. Nomni keyin o'zgartirsa bo'ladi.
+3. **Saqlash** ni bosing.
+
+### Taomlarni biriktirish
+
+![Shashlikxonaga taom biriktirish](../../../assets/oshxona/taom-biriktirish.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | Guruh nomi | Qaysi guruhga biriktirayotganingiz |
+| 2 | Kategoriya yonidagi katak | Kategoriyadagi **hamma** taomni birdaniga belgilaydi |
+| 3 | Taom yonidagi katak | Bitta taomni belgilaydi |
+| 4 | «Из категории» yorlig'i | Taomning tayyorlash joyi kategoriyasidan olingan |
+
+Oxirida **Saqlash** (Сохранить) ni bosing. Bitta taomni ikki guruhga ham biriktirsa bo'ladi: u ikkala ekranda chiqadi.
+
+:::caution[Biriktirilmagan taom oshxona ekranida chiqmaydi]
+Ekran ishlatsangiz, **har** tayyorlanadigan taom biror guruhda bo'lsin, oddiy oshxonaniki ham. Yangi taom qo'shgan kuni shu yerga ham kirib o'ting.
+:::
+
+:::note[Bu ombor hisobiga ta'sir qilmaydi]
+Bu yerda faqat taom **kimga ko'rinishi** hal bo'ladi. Go'sht qaysi ombordan ayrilishi [Otdeleniyelar](../../omborlar/otdeleniyelar/) da sozlanadi.
+:::
+
+## Sozlamalar
+
+![Oshxona sozlamalari](../../../assets/oshxona/sozlamalar.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Oshxona chekini bosish** (Печатать кухонный чек) | Yoqilgan holda qoldiring. Chek chiqishi printer guruhlariga bog'liq |
+| 2 | **Bekor qilishga ruxsat** (Разрешить отмену позиции на кухне) | Oshxonaga ketgan taomni kassir o'zi bekor qila olishi |
+| 3 | **Tayyorlash vaqti** (Время приготовления) | Buyurtma necha daqiqada tayyor bo'lishi kerak: zalda, olib ketish va yetkazib berish uchun alohida |
+
+O'zgartirgach, yuqoridagi **Saqlash** ni bosing.
+
+### Bekor qilish qanday ishlaydi?
+
+Ruxsatni yoqsangiz, **necha daqiqa ichida** bekor qilish mumkinligi so'raladi. Odatda 5 daqiqa.
+
+| Holat | Kassir bekor qila oladimi? |
+|---|---|
+| Ruxsat yoqilgan, 5 daqiqa o'tmagan, oshpaz hali boshlamagan | Ha, o'zi |
+| Oshpaz pishirishni boshlagan | Faqat menejer PIN kodi bilan |
+| 5 daqiqa o'tgan | Faqat menejer PIN kodi bilan |
+| Ruxsat o'chirilgan | Faqat menejer PIN kodi bilan |
+
+### Tayyorlash vaqti
+
+20 daqiqa yozsangiz, oshxona ekranida karta 20 dan orqaga sanaydi. Vaqt tugasa, karta **qizaradi**. **0** yozsangiz, sanoq bo'lmaydi va qizarmaydi.
+
+## Oshpaz ekrani
+
+Bu alohida dastur, oshxonadagi planshet yoki monitorga o'rnatiladi.
+
+1. Dastur kassadagi serverni **o'zi topadi**. Ikkalasi bitta Wi-Fi yoki tarmoqda bo'lsin.
+2. Oshpaz **PIN kodini** teradi.
+3. **Sexni tanlaydi**: mangal yonidagi planshetda «Shashlikxona».
+
+Buyurtma tushganda oshpaz taomni **Tayyorlanmoqda**, pishgach **Tayyor** qiladi. Kassir buyurtmani bekor qilsa, ekranda **«Bekor qilindi»** chiqadi.
+
+## Monitor
+
+Oshxonada nima bo'layotganini kabinetdan ko'rsatadi.
+
+![Jonli oshxona displeyi](../../../assets/oshxona/monitor.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | Guruh | Faqat bitta tayyorlash joyi |
+| 2 | Holat | Yangi yoki tayyorlanayotganlar |
+| 3 | Ovoz | Yangi buyurtma kelganda signal |
+| 4 | To'liq ekran | Televizorga chiqarish uchun |
+| 5 | **Qaytarish** (Вернуть) | Adashib «Tayyor» qilingan oxirgi buyurtmani qaytaradi |
+| 6 | **15 daqiqadan oshgan** (Дольше 15 мин.) | Kechikayotgan buyurtmalar |
+
+Bu sahifadagi 15 daqiqa o'zgarmaydi. Siz yozgan tayyorlash vaqti faqat oshpaz ekranida ishlaydi.
+
+## Analitika
+
+Oxirgi 7, 30 yoki 90 kunda qaysi taom sekin tayyorlanishi va qaysi soatda oshxona band bo'lishi.
+
+- **Median** (Медиана) — odatdagi vaqt. Lag'monda 12 daqiqa bo'lsa, yarmi shundan tez chiqadi.
+- **p90** — eng sekinlari. 25 daqiqa bo'lsa, har 10 tadan bittasi 25 daqiqadan ham ko'p kutgan.
+
+:::caution[Bu yer bo'sh turishi mumkin]
+Oshpazlar planshetdagi dasturda ishlasa, tayyorlash vaqtlari bu hisobotga hozircha kelmaydi. Oshxona ishlamagan degani emas.
+:::
+
+## Hayotiy misollar
+
+### 1. Mangal hovlida, oshpaz buyurtmani eshitmaydi
+
+1. «Shashlikxona» guruhini oching.
+2. Hamma shashliklarni biriktiring va saqlang.
+3. Mangal yonidagi planshetda «Shashlikxona»ni tanlang.
+
+**Natija:** ofitsiant buyurtmani yuborgan zahoti shashlik mangalda, osh oshxonada chiqadi.
+
+### 2. Yangi taom sotildi, oshxona bilmay qoldi
+
+Menyuga «Norin» qo'shildi. Mehmon yarim soat kutdi, oshpaz esa buyurtmani ko'rmagan.
+
+1. **Oshxona → Guruhlar** da oshxona guruhini toping.
+2. **Taomlarni biriktirish** da «Norin»ni belgilab saqlang.
+
+**Natija:** keyingi buyurtma ekranda chiqadi. Yangi taom qo'shganda bu qadamni unutmang.
+
+### 3. Mehmon fikridan qaytdi
+
+Lag'mon 2 daqiqa oldin yuborilgan, mehmon mantiga almashtirmoqchi. Ruxsat yoqilgan, oshpaz hali boshlamagan.
+
+**Natija:** kassir o'zi bekor qiladi. 10 daqiqadan keyin so'rasa, menejer kelib PIN kodini teradi va lag'mon bekorga ketmasligini hal qiladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Taom oshpaz ekranida chiqmayapti | Guruhga biriktirilmagan yoki planshetda boshqa sex tanlangan |
+| Taom qog'ozda chiqmayapti | Bu yerdan emas, server ilovasidagi «Printer guruhlari»dan qarang |
+| Guruhni o'chirsam nima bo'ladi? | Undagi taomlar hech bir ekranda chiqmaydi. Avval ularni boshqa guruhga biriktiring |
+| Ekranda «Aloqa yo'q» | Planshet va kassa bitta tarmoqda ekanini, server ilovasi ochiqligini tekshiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "chekni topish va bekor qilish", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Otdeleniyelar", ru: "Отделения", izoh: "masalliq qaysi ombordan ayrilishi", sahifa: "omborlar/otdeleniyelar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "yangi taom qo'shish", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Dashboard", ru: "Дашборд", izoh: "oshxona navbati", sahifa: "kundalik/dashboard" },
+]} />

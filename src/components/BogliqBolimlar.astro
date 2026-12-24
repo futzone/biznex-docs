@@ -1,0 +1,24 @@
+---
+// Bog'liq bo'limlar: oddiy matnli havolalar ro'yxati. Sahifasi hali yo'q bo'lim (yig'ilgan
+// saytda qoralama ham) oddiy matn bo'lib chiqadi va sahifa paydo bo'lishi bilan o'zi havolaga aylanadi.
+import { getCollection } from 'astro:content';
+
+interface Props {
+  /** `sahifa`: docs ichidagi yo'l, masalan `malumotnomalar/taomlar`. */
+  bolimlar: { nomi: string; ru: string; izoh: string; sahifa?: string }[];
+}
+const { bolimlar } = Astro.props;
+const mavjud = new Set((await getCollection('docs', ({ data }) => !(import.meta.env.PROD && data.draft))).map((d) => d.id));
+const asos = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+<ul>
+  {bolimlar.map((b) => (
+    <li>
+      {b.sahifa && mavjud.has(b.sahifa)
+        ? <a href={`${asos}/${b.sahifa}/`}>{b.nomi} ({b.ru})</a>
+        : <Fragment>{b.nomi} ({b.ru})</Fragment>}
+      {' — '}{b.izoh}
+    </li>
+  ))}
+</ul>

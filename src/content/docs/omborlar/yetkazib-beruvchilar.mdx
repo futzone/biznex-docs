@@ -1,0 +1,175 @@
+---
+title: Yetkazib beruvchilar (Поставщики)
+description: Mahsulot sotadigan firmalar, ularga qarz, to'lov muddati va solishtirma dalolatnoma
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Yetkazib beruvchi** — sizga mahsulot sotadigan firma yoki odam: «Chorsu sabzavot», go'sht do'koni, Coca-Cola distribyutori.
+
+Bu sahifa ikkita savolga javob beradi: **kimdan olamiz** va **kimga qancha qarzmiz**.
+
+## Nima uchun kerak
+
+- Har [nakladnoyda](../../hujjatlar/nakladnoylar/) mahsulot kimdan kelgani yoziladi.
+- O'tkazilgan har nakladnoy shu yetkazib beruvchiga **qarz** bo'lib yoziladi. To'lov qayd etilganda qarz kamayadi.
+- Kelishilgan narx va to'lov muddati shu yerda turadi.
+
+Bozordan naqd olsangiz ham, hech bo'lmaganda bitta «Bozor» nomli yetkazib beruvchi oching.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Yetkazib beruvchilar** (Товары и склады → Поставщики).
+
+![Yetkazib beruvchilar ro'yxati](../../../assets/yetkazib-beruvchilar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish ...** (Добавить ...) | Yangi yetkazib beruvchi kartasini ochadi |
+| 2 | **Solishtirma dalolatnoma** (Акт сверки) | Tanlangan firma bilan hamma hisob-kitob |
+| 3 | **Narxlar ro'yxati** (Прайс-лист) | Shu firmaning kelishilgan narxlari |
+| 4 | **To'lanmagan kirim hujjatlari** (Неоплаченные накладные) | Qaysi nakladnoylar hali to'lanmagan |
+| 5 | **Yetkazib beruvchilar balansi** (Баланс по поставщикам) | Hammasiga umumiy qarz |
+| 6 | **Excel...** | Ro'yxatni faylga yuklaydi |
+| 7 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilganlar ham chiqadi |
+
+2 va 3-tugmalar avval ro'yxatdan firma tanlansa ishlaydi. Kartani ochish uchun firmani ikki marta bosing.
+
+## Yangi yetkazib beruvchi
+
+![Yetkazib beruvchi kartasi](../../../assets/yetkazib-beruvchilar/karta.png)
+
+1. **Qo'shish ...** ni bosing.
+2. **Tizimdagi nomi** (Имя в системе) ga nom yozing. **Faqat shu maydon majburiy.**
+3. **Telefon** ni yozing, buyurtma berishda qulay.
+4. **Saqlash** (Сохранить) ni bosing.
+
+Kod o'zi beriladi. **Yetkazib beruvchi** (Поставщик) belgisi qo'yilgan bo'lib turadi, unga tegmang.
+
+### Qaysi bo'limlarni to'ldirish kerak?
+
+Kartada maydon ko'p, lekin ko'pi bo'sh qolsa bo'ladi:
+
+| Bo'lim | Qachon to'ldiriladi |
+|---|---|
+| **Asosiy ma'lumotlar** (Основные сведения) | Doim: nomi va telefoni |
+| **Narx nazorati** (Контроль цен) | Nasiyaga olsangiz: to'lov muddati |
+| **Yuridik shaxs** (Юр. лицо) | Pul o'tkazma bilan to'lansa: INN, bank, hisob raqami |
+| **Qo'shimcha ma'lumotlar** (Дополнительные сведения) | Deyarli kerak emas |
+| **Pasport/Litsenziya, Rasm** (Паспорт/Лицензия, Фото) | Jismoniy shaxs bilan shartnoma tuzilsa |
+
+### To'lov muddati
+
+Yetkazib beruvchi «bir haftadan keyin to'laysiz» desa, buni kartaga yozing. Tizim muddatni o'zi kuzatadi.
+
+![Narx nazorati bo'limi](../../../assets/yetkazib-beruvchilar/muddat.png)
+
+| Maydon | Nima yoziladi |
+|---|---|
+| **To'lov kechikishi, kun** (Отсрочка платежа) | Necha kundan keyin to'laysiz: 7 |
+| **To'lov kuni** (День платежа) | To'lov faqat ma'lum kunda bo'lsa, masalan juma |
+| **To'lov shartlari** (Условия оплаты) | O'zingiz uchun izoh |
+| **Narx chetlanganda amal** (Действие при отклонении цены) | Shu firmaning narxlar ro'yxatidan qimmat kirimni ogohlantirish yoki taqiqlash |
+
+## Kimga qancha qarzmiz?
+
+### Hammasi birdan: balans
+
+**Yetkazib beruvchilar balansi** ni bosing.
+
+![Yetkazib beruvchilar balansi](../../../assets/yetkazib-beruvchilar/balans.png)
+
+Sizga kerakli ustun — **Qarz** (Задолженность). Rasmda «Chorsu sabzavot»ga 300 000 so'm qarz bor.
+
+:::caution[Debet va kredit ustunlariga aldanmang]
+**Debet** faqat to'lov emas: tuzatilgan nakladnoylar ham shu yerga tushadi. Rasmda YB MCHJ debeti 1 850 000, lekin unga hali hech narsa to'lanmagan. Haqiqiy to'lovlarni [**solishtirma dalolatnoma**](#solishtirma-dalolatnoma) da ko'ring.
+:::
+
+### Qaysi nakladnoylar: to'lanmaganlar
+
+**To'lanmagan kirim hujjatlari** ni bosing.
+
+![To'lanmagan nakladnoylar](../../../assets/yetkazib-beruvchilar/tolanmagan.png)
+
+- **To'lov muddati** (Срок оплаты) kartadagi kunlardan o'zi hisoblanadi: 23-dekabr + 7 kun = 30-dekabr.
+- **Qoldi** (Осталось) qancha to'lash kerakligi.
+- **Qizil** qator: muddati o'tgan. Birinchi shularni to'lang.
+- **Yashil** qator: muddatiga 7 kun qolgan **yoki** to'liq to'langan. Farqini «Qoldi» ustunidan bilasiz.
+
+:::caution[Tovar qaytargan bo'lsangiz]
+Bu oyna qaytarilgan tovarni **ayirmaydi**. To'lashdan oldin haqiqiy qarzni **Yetkazib beruvchilar balansi** dan qarang. Batafsil: [Yetkazib beruvchiga qaytarish](../../hujjatlar/yetkazib-beruvchiga-qaytarish/#pul-tolashdan-oldin).
+:::
+
+## To'lovni qayd etish
+
+Tizim pul o'tkazmaydi. Siz pulni o'zingiz berasiz, bu yerda esa **to'laganingizni yozib qo'yasiz**.
+
+1. **To'lanmagan kirim hujjatlari** da nakladnoylarni **To'lash** (Оплатить) ustunida belgilang. Bir martada bitta firmaniki bo'lishi kerak.
+2. **Tanlangan hujjatlarni to'lash** (Оплатить выбранные документы) ni bosing.
+3. Hisob, sana va summani tekshiring. Qisman to'lagan bo'lsangiz, summani kamaytiring.
+4. **To'lash** (Оплатить) ni bosing.
+
+![To'lov oynasi](../../../assets/yetkazib-beruvchilar/tolov.png)
+
+**Oldindan to'lov (avans).** Mahsulot hali kelmagan bo'lsa, **Solishtirma dalolatnoma** ni ochib, u yerdagi **To'lash** (Оплатить) dan foydalaning. Xato to'lov ham shu yerda bekor qilinadi: qatorini tanlab, **To'lovni bekor qilish** (Отменить оплату) ni bosing.
+
+## Solishtirma dalolatnoma
+
+Oy oxirida yetkazib beruvchi bilan «kim kimga qancha qarz» deb hisob-kitob qilinadi. Shu hujjat tayyor turadi.
+
+![Solishtirma dalolatnoma](../../../assets/yetkazib-beruvchilar/akt.png)
+
+1. Ro'yxatdan firmani tanlab, **Solishtirma dalolatnoma** ni bosing.
+2. Davrni tanlang.
+3. **Kredit** (Кредит) — sizga kelgan mahsulot, **Debet** (Дебет) — siz to'lagan pul.
+4. Pastdagi **Davr oxiriga qoldiq** (Остатки на конец) — hozirgi qarz.
+5. **Chop etish...** yoki **Excel...** bilan yetkazib beruvchiga yuboring.
+
+## Firmaning narxlar ro'yxati
+
+Har firma bilan alohida narx kelishilgan bo'lsa, uni **Narxlar ro'yxati** (Прайс-лист) ga yozing. Nakladnoyda narx o'zi chiqadi va qimmat xarid nazorat qilinadi.
+
+Hamma firma uchun bitta narx yetarli bo'lsa, buning o'rniga [Ichki narxlar ro'yxati](../../narxlar/ichki-narxlar-royxati/) dan foydalaning.
+
+## Hayotiy misollar
+
+### 1. Sabzavot nasiyaga olinadi
+
+Chorsudagi sotuvchi 7 kunga nasiya beradi.
+
+1. «Chorsu sabzavot»ni qo'shing, **To'lov kechikishi** ga 7 yozing.
+2. Har kelgan mahsulotni [nakladnoy bilan kirim qiling](../../hujjatlar/nakladnoylar/#kirim-qilish).
+3. Har dushanba **To'lanmagan kirim hujjatlari** ni oching.
+
+**Natija:** qaysi kuni qancha to'lash kerakligi tayyor. Muddati o'tgani qizil bo'lib turadi.
+
+### 2. «Siz yana 500 ming qarzsiz»
+
+Yetkazib beruvchi qarzni sizdagidan ko'p aytmoqda.
+
+1. **Solishtirma dalolatnoma** ni ochib, chop eting.
+2. U bilan qatorma-qator solishtiring.
+
+**Natija:** qaysi nakladnoy yoki to'lov yozilmay qolgani topiladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Kirim qildim, qarz ko'rinmayapti | [Nakladnoy o'tkazilmagan](../../hujjatlar/nakladnoylar/) yoki unda yetkazib beruvchi tanlanmagan |
+| Naqd to'lab olaman, qarz ko'payib ketyapti | [To'lovni qayd etish](#tolovni-qayd-etish) kerak. Nakladnoy o'zi to'lov hisoblanmaydi |
+| «Turli yetkazib beruvchilar hujjatlari tanlangan» | Bir martada faqat bitta firmaning nakladnoylarini belgilang |
+| «Bu nomdagi yetkazib beruvchi allaqachon mavjud» | Shu firma ro'yxatda bor yoki nomi bir xil. Boshqacharoq nom yozing |
+| To'langan nakladnoy tovarini qaytardim, endi nima? | Qarz minus bo'lib qoladi: ular sizga qarz. [Batafsil](../../hujjatlar/yetkazib-beruvchiga-qaytarish/#3-pulini-tolab-bolgan-edim) |
+| O'chirsam, eski nakladnoylar qoladimi? | Ha, hujjatlar va qarz tarixi saqlanadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "mahsulot kirimi va qarz", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Ichki narxlar ro'yxati", ru: "Внутренний прайс-лист", izoh: "hamma firma uchun bitta narx", sahifa: "narxlar/ichki-narxlar-royxati" },
+  { nomi: "Yetkazib beruvchi narxlari", ru: "Прайс-листы поставщиков", izoh: "firmalar narxini ko'rish", sahifa: "hisobotlar/yetkazib-beruvchi-narxlari" },
+  { nomi: "Tashqi tovarlar", ru: "Внешние товары", izoh: "firmadagi mahsulot nomi va kodi", sahifa: "malumotnomalar/tashqi-tovarlar" },
+]} />

@@ -1,0 +1,121 @@
+---
+title: Konsepsiyalar (Концепции)
+description: Bitta biznes ichidagi yo'nalishlarni ajratish va har biriga ketgan xarajatni ko'rish
+sidebar:
+  order: 18
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Konsepsiya** — biznesingiz ichidagi **alohida yo'nalish**: «Restoran», «Kofe-bar», «Yetkazib berish oshxonasi». Bitta binoda va bitta omborda ishlasa ham, ularning xarajatini alohida ko'rish mumkin bo'ladi.
+
+Siz ombor hujjatiga «bu qaysi yo'nalish uchun?» degan belgi qo'yasiz. Keyin hujjatlarni shu belgi bo'yicha yig'ib, har yo'nalishga qancha pul ketganini ko'rasiz.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Bitta oshxona, bitta yo'nalish | **Yo'q** |
+| Bitta joyda restoran va kofe-bar birga ishlaydi | Ha |
+| Yo'nalishlar **alohida binoda** | Konsepsiya emas, alohida [filial](#filial-ombor-va-konsepsiya) kerak |
+
+### Filial, ombor va konsepsiya
+
+| | Nima | Qoldiq alohidami? |
+|---|---|---|
+| **Filial** | Alohida joy, o'z menyusi va kassasi bilan | Ha |
+| **Ombor** | Filial ichidagi saqlash joyi: oshxona, bar | Ha |
+| **Konsepsiya** | Hujjatdagi belgi, xolos | **Yo'q** |
+
+Bar mahsulotlarining **qoldig'ini** alohida yuritish kerak bo'lsa, konsepsiya yetmaydi, alohida ombor oching.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Konsepsiyalar** (Товары и склады → Концепции). Boshida ro'yxat bo'sh bo'ladi.
+
+![Konsepsiyalar ro'yxati](../../../assets/konsepsiyalar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi konsepsiya qo'shadi |
+| 2 | **Amallar** (Действия) | Tanlanganini tahrirlash, o'chirish, tiklash va ro'yxatni Excel'ga yuklash |
+| 3 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan konsepsiyalar ham chiqadi |
+
+## Konsepsiya qo'shish
+
+![Yangi konsepsiya oynasi](../../../assets/konsepsiyalar/oyna.png)
+
+| Maydon | Nima yoziladi | Majburiymi |
+|---|---|---|
+| **Kod** (Код) | Qisqa belgi: 1, 2 yoki BAR | Ha |
+| **Nomi** (Название) | «Restoran», «Kofe-bar» | Ha |
+| **Ildiz nomenklatura guruhi** (Корневая номенклатурная группа) | Shu yo'nalish mahsulotlari turgan eng katta guruh. Hozircha hech narsaga ta'sir qilmaydi, bo'sh qoldiring | Yo'q |
+
+Kod ham, nom ham takrorlanmasligi kerak.
+
+## Hujjatga berish
+
+Konsepsiya ombor hujjatlarida tanlanadi: [nakladnoy](../../hujjatlar/nakladnoylar/), [hisobdan chiqarish](../../hujjatlar/hisobdan-chiqarish-aktlari/), [ko'chirish](../../hujjatlar/ichki-kochirish/), [inventarizatsiya](../../hujjatlar/inventarizatsiyalar/) va boshqalar.
+
+1. Hujjatni oching yoki yangisini yarating.
+2. **Konsepsiya** (Концепция) maydonidan yo'nalishni tanlang.
+3. Hujjatni saqlang.
+
+![Nakladnoyda konsepsiyani tanlash](../../../assets/konsepsiyalar/hujjatda.png)
+
+:::note
+Bitta hujjatga bitta konsepsiya beriladi. Yetkazib beruvchi restoran va barga birga mol olib kelgan bo'lsa, ikkita nakladnoy yozing.
+:::
+
+## Har yo'nalishga qancha ketdi?
+
+1. [**Nakladnoylar**](../../hujjatlar/nakladnoylar/) (Накладные) ro'yxatini oching va davrni tanlang.
+2. **Konsepsiya** ustuni nomini sichqoncha bilan ushlab, jadval tepasidagi «Перетащите сюда заголовки столбцов...» yozuvli joyga sudrang.
+
+![Nakladnoylar konsepsiya bo'yicha yig'ilgan](../../../assets/konsepsiyalar/guruhlash.png)
+
+Hujjatlar yo'nalishlar bo'yicha yig'iladi, har birida soni va summasi chiqadi. Rasmda «Restoran»ga 250 000 so'mlik kirim bo'lgan, 1 600 000 so'mlik hujjatda esa konsepsiya **ko'rsatilmagan**.
+
+Oddiy ko'rinishga qaytish uchun tepadagi **Концепция** yonidagi **×** ni bosing.
+
+:::caution[Bu to'liq foyda hisobi emas]
+Konsepsiya faqat ombor hujjatlarida bor. Kassadagi savdo va hisobotlar konsepsiya bo'yicha hozircha ajratilmaydi, ya'ni har yo'nalishning **foydasini** shu yerdan ko'rib bo'lmaydi.
+:::
+
+## Hayotiy misollar
+
+### 1. Restoran ichida kofe-bar ochildi
+
+Egasi barga qancha mahsulot ketayotganini bilmoqchi.
+
+1. «Restoran» va «Kofe-bar» konsepsiyalarini qo'shing.
+2. Omborchiga ayting: har [nakladnoyda](../../hujjatlar/nakladnoylar/) konsepsiya tanlansin.
+3. Oy oxirida nakladnoylarni konsepsiya bo'yicha yig'ing.
+
+**Natija:** har yo'nalishga oylik kirim summasi ko'rinadi.
+
+### 2. Buzilgan mahsulot kimning hisobidan?
+
+1. [Hisobdan chiqarish aktida](../../hujjatlar/hisobdan-chiqarish-aktlari/) ham konsepsiyani tanlang.
+2. Aktlar ro'yxatini konsepsiya bo'yicha yig'ing.
+
+**Natija:** qaysi yo'nalishda yo'qotish ko'pligi ko'rinadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «(не указано)» qatori nima? | Konsepsiya tanlanmagan hujjatlar. Ularni ochib, to'ldiring |
+| [Yetkazib beruvchi kartasida](../../omborlar/yetkazib-beruvchilar/) ham konsepsiya bor-ku? | Ha, lekin u nakladnoyga o'zi o'tmaydi. Hujjatda baribir tanlash kerak |
+| «Bu kod allaqachon band» | Boshqa kod yozing. O'chirilgan konsepsiyaning kodini qayta ishlatsa bo'ladi |
+| O'chirsam, eski hujjatlar nima bo'ladi? | Hujjatlar o'zgarmaydi. Faqat yangi hujjatga uni tanlab bo'lmaydi |
+| Konsepsiya xodimlarga ruxsatni cheklaydimi? | Yo'q, bu faqat belgi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "konsepsiya tanlanadigan asosiy hujjat", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "yo'qotishlarni yo'nalishga bog'lash", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Omborlar", ru: "Склады", izoh: "qoldiqni alohida yuritish", sahifa: "omborlar/omborlar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "mahsulot olinadigan firmalar", sahifa: "omborlar/yetkazib-beruvchilar" },
+]} />

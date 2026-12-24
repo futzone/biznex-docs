@@ -1,0 +1,155 @@
+---
+title: Ichki narxlar ro'yxati (Внутренний прайс-лист)
+description: Mahsulotni necha pulga olish kerakligini belgilash va qimmat xaridni to'xtatish
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Ichki narxlar ro'yxati** — mahsulotni **necha pulga sotib olish kerakligi** yozilgan ro'yxat. Masalan: limon, 1 kg, 16 000 so'm.
+
+Ro'yxat ikki ishda yordam beradi:
+
+1. **Narxni o'zi yozadi.** [Nakladnoyda](../../hujjatlar/nakladnoylar/) limonni tanlashingiz bilan narx va birlik tayyor chiqadi.
+2. **Qimmat xaridni ushlaydi.** Kimdir limonni 20 000 so'mdan kirim qilsa, tizim ogohlantiradi yoki to'xtatadi.
+
+:::note
+Bu yerda mijozga sotiladigan narx emas, **siz to'laydigan** narx yoziladi. Sotuv narxi taom va tovar kartasida bo'ladi.
+:::
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Xaridni o'zingiz qilasiz va narxlarni bilasiz | Shart emas |
+| Xaridni xodim qiladi, narxni nazorat qilmoqchisiz | **Ha** |
+| Narxlar bir necha hafta o'zgarmaydi | Ha, [nakladnoy to'ldirish](../../hujjatlar/nakladnoylar/#kirim-qilish) tezlashadi |
+| Har yetkazib beruvchi bilan alohida narx kelishilgan | [«Yetkazib beruvchi prays-listi»](../../omborlar/yetkazib-beruvchilar/#firmaning-narxlar-royxati) qulayroq |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Ichki narxlar ro'yxati** (Товары и склады → Внутренний прайс-лист).
+
+![Ichki narxlar ro'yxati](../../../assets/ichki-narxlar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Amallar** (Действия) | Mahsulot qo'shish, o'chirish, tiklash |
+| 2 | **Narx chetlanganda amal** (Действие при отклонении цены) | Narx chegaradan chiqsa nima bo'lishi. [Pastda](#narx-nazorati) |
+| 3 | **Excel...** | Ro'yxatni faylga yuklaydi |
+| 4 | **QQS bilan narx** (Цена с НДС) | Kelishilgan narx |
+| 5 | **Ruxsat etilgan chetlanish** (Допустимое отклонение) | Narx qanchaga farq qilishi mumkin: foizda yoki so'mda |
+| 6 | **Prays-list tarixi** (История прайс-листа) | Narxlar qaysi sanadan amal qilishi. [Pastda](#narxlar-ozgarsa) |
+
+Narx va chetlanishni jadvalning o'zida o'zgartirasiz: katakni bosing, yozing va Enter ni bosing.
+
+## Mahsulot qo'shish
+
+1. **Amallar → Yaratish** (Создать) ni bosing.
+2. **Tovar** ni tanlang.
+3. **Qadoq** (Фасовка) ni tanlang: narx nimaga yoziladi, 1 kg ga, 1 dona yoki 1 karobkagami.
+4. **QQS bilan narx** ni yozing.
+5. **Ruxsat etilgan chetlanish** ni foizda yoki so'mda yozing. Biri yozilsa, ikkinchisi o'zi hisoblanadi.
+6. **OK** ni bosing.
+
+![Yangi element oynasi](../../../assets/ichki-narxlar/oyna.png)
+
+Rasmda limon 16 000 so'm, chetlanish 10%. Ya'ni 14 400 dan 17 600 so'mgacha narx normal hisoblanadi.
+
+:::caution[Chetlanish bo'sh qolsa]
+Bo'sh chetlanish «cheksiz» emas, **nol** degani: narx 1 so'mga farq qilsa ham nazoratga tushadi. Bozor narxlari uchun 5–10% qo'ying.
+:::
+
+## Narx nazorati
+
+Ro'yxat tuzish o'zicha hech narsani to'xtatmaydi. Yuqoridagi **Narx chetlanganda amal** dan kerakli usulni tanlang:
+
+| Tanlov | Nima bo'ladi |
+|---|---|
+| **Ogohlantirmaslik** (Не предупреждать) | Nazorat yo'q. Boshida shu turadi |
+| **Ogohlantirish** (Предупреждать) | Xabar chiqadi, lekin hujjat o'tadi |
+| **O'tkazishni taqiqlash** (Запрещать проведение) | Arzon ham, qimmat ham o'tmaydi |
+| **Tovar qimmat bo'lsa, o'tkazishni taqiqlash** (Запрещать проведение, если товар дороже) | Faqat qimmati o'tmaydi. **Ko'pchilikka shu mos** |
+
+Sozlama hamma mahsulotga birdan amal qiladi.
+
+### Nakladnoyda qanday ko'rinadi
+
+Chegaradan chiqqan narx katagi **qizil** bo'ladi:
+
+![Nakladnoyda qizil narx](../../../assets/ichki-narxlar/qizil.png)
+
+Taqiq yoqilgan bo'lsa, saqlaganda shunday oyna chiqadi:
+
+![Narx chetlangani haqida oyna](../../../assets/ichki-narxlar/taqiq.png)
+
+- **Oddiy xodim** hujjatni o'tkaza olmaydi. Narxni to'g'rilashi yoki rahbarga aytishi kerak.
+- **Egasi** yoki maxsus huquq berilgan xodim **Baribir o'tkazish** (Всё равно провести) ni bosishi mumkin.
+
+## Narxlar o'zgarsa
+
+Eski narxni ustidan yozish mumkin, lekin tarix qolmaydi. To'g'risi — **yangi versiya** ochish:
+
+1. Pastdagi **Prays-list tarixi** da **Qo'shish** (Добавить) ni bosing. Hozirgi narxlarning nusxasi ochiladi.
+2. **Amal boshlanishi** (Начало действия) sanasini qo'ying. O'zi ertangi kunni qo'yadi.
+3. Yuqoridagi jadvalda yangi narxlarni yozing.
+
+![Prays-list versiyalari](../../../assets/ichki-narxlar/versiya.png)
+
+Belgilangan kundan yangi narx ishlaydi, eskisi tarixda qoladi. Nakladnoy tekshirilganda **hujjat sanasidagi** narx olinadi.
+
+:::tip
+Jadvalda qaysi versiya ochiqligini tekshiring: pastda yashil qator turgani tahrirlanadi.
+:::
+
+## Yetkazib beruvchi bilan alohida narx bo'lsa
+
+Bir mahsulotning narxi bir necha joyda bo'lishi mumkin. Tizim shu tartibda qaraydi va birinchi topganini oladi:
+
+1. Shu yetkazib beruvchining o'z prays-listi.
+2. Ichki narxlar ro'yxati.
+3. Oxirgi kirim narxi.
+
+## Hayotiy misollar
+
+### 1. Xaridchi har safar qimmatroq yozyapti
+
+1. Eng ko'p olinadigan 20 ta mahsulotni ro'yxatga kiriting, chetlanish 10%.
+2. **Tovar qimmat bo'lsa, o'tkazishni taqiqlash** ni tanlang.
+
+**Natija:** xodim 16 000 so'mlik limonni 20 000 so'mdan kirim qila olmaydi. Arzonroq olsa, o'tadi.
+
+### 2. 1-yanvardan narxlar oshadi
+
+1. Yangi versiya qo'shing, sanasi 01.01.
+2. Unda oshgan narxlarni yozing.
+
+**Natija:** 31-dekabrgacha eski narx, 1-yanvardan yangisi o'zi ishlaydi.
+
+### 3. Omborchi birlikni adashtiradi
+
+Limon kilogrammda olinadi, omborchi esa donada kirim qilib qo'yadi.
+
+1. Ro'yxatga limonni **кг** birligi bilan kiriting.
+
+**Natija:** nakladnoyda limon tanlanganda birlik avtomatik kg, narx 16 000 bo'ladi. Nazorat yoqilmagan bo'lsa ham shunday ishlaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Ro'yxat tuzdim, lekin nazorat ishlamayapti | **Narx chetlanganda amal** da «Ogohlantirmaslik» turibdi |
+| Menda «baribir o'tkazish» chiqdi, xodimda yo'q | To'g'ri. Uni faqat egasi va maxsus huquqli xodim ko'radi |
+| Ro'yxatda yo'q mahsulot nima bo'ladi? | U ichki narx bo'yicha tekshirilmaydi, oddiy kirim qilinadi |
+| «Bu tovar uchun shu qadoqda narx allaqachon bor» | Mavjud qatorning narxini o'zgartiring |
+| Har filialda alohidami? | Yo'q, hamma filial uchun bitta ro'yxat |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "narx tekshiriladigan hujjat", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "har biri uchun alohida prays-list", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Yetkazib beruvchi narxlari", ru: "Прайс-листы поставщиков", izoh: "narxlarni solishtirish", sahifa: "hisobotlar/yetkazib-beruvchi-narxlari" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "mahsulot birligi va qadog'i", sahifa: "malumotnomalar/tovarlar" },
+]} />

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <linearGradient id="biznexG" gradientUnits="userSpaceOnUse" x1="140" y1="90" x2="900" y2="960">
+      <stop offset="0" stop-color="#19C37D"></stop>
+      <stop offset="1" stop-color="#0E9F8E"></stop>
+    </linearGradient>
+    <linearGradient id="biznexSheen" gradientUnits="userSpaceOnUse" x1="512" y1="0" x2="512" y2="560">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.20"></stop>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect x="0" y="0" width="1024" height="1024" rx="248" ry="248" fill="url(#biznexG)"></rect>
+  <rect x="0" y="0" width="1024" height="1024" rx="248" ry="248" fill="url(#biznexSheen)"></rect>
+
+  
+  <g fill="#ffffff" transform="translate(251.7,794.6) scale(0.8286,-0.8286)">
+    <path d="M114 -9Q78 -9 62 2.5Q46 14 42.5 32.5Q39 51 39 71L39 613Q39 633 42.5 650.5Q46 668 62 679.5Q78 691 115 691L364 691Q423 691 469 663Q515 635 542 588Q569 541 568 486Q569 464 564 443Q559 422 549.5 402.5Q540 383 526 367Q547 347 561 321.5Q575 296 582.5 268Q590 240 590 211Q589 165 572.5 124.5Q556 84 526 54.5Q496 25 457 8Q418 -9 374 -9ZM191 142L364 142Q381 142 398.5 148.5Q416 155 427.5 172.5Q439 190 439 222Q439 243 434 257Q429 271 420 278.5Q411 286 400 289Q389 292 377 293Q365 294 354 294L325 294Q291 294 277 308.5Q263 323 263 359Q263 394 278.5 408Q294 422 328 422L357 422Q367 422 378 423Q389 424 397.5 429Q406 434 411.5 445.5Q417 457 417 477Q417 511 400 525.5Q383 540 340 540L191 540Z"></path>
+  </g>
+</svg>

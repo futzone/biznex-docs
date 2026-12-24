@@ -1,0 +1,157 @@
+---
+title: Inventarizatsiyalar (Инвентаризации)
+description: Omborni sanash, kamomad va ortiqchani topish, qoldiqni to'g'rilash
+sidebar:
+  order: 4
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Tizimda go'sht **28 kg**, muzlatgichda esa **26,5 kg**. 1,5 kg qayoqqa ketdi? Tashlangan-u yozilmagan bo'lishi mumkin, oshpaz ko'proq solgan bo'lishi mumkin, o'g'irlangan bo'lishi ham mumkin.
+
+**Inventarizatsiya** — omborni qo'lda sanab, tizimdagi son bilan solishtirish. Natijada:
+
+1. farq qancha va necha pul ekani ko'rinadi;
+2. tizimdagi qoldiq haqiqiysiga **to'g'rilanadi**.
+
+## Qachon sanaladi?
+
+| Nima | Qanchalik tez-tez |
+|---|---|
+| Qimmat mahsulotlar: go'sht, baliq, pishloq | Har kuni yoki har hafta |
+| Butun ombor | Oyda bir marta, oy oxirida |
+
+**Eng yaxshi vaqt — kassa yopilgandan keyin.** Sanab turganingizda sotuv bo'lsa, sonlar chalkashadi. Ish kuni o'rtasida sanash kerak bo'lsa, [quyida](#ish-kuni-ortasida-sanash) aytilgan.
+
+Sanashdan oldin kunning hamma [nakladnoylari](../nakladnoylar/) va [hisobdan chiqarishlarini](../hisobdan-chiqarish-aktlari/) yozib bo'ling. Aks holda yozilmagan kirim «ortiqcha» bo'lib chiqadi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Inventarizatsiyalar** (Товары и склады → Инвентаризации).
+
+![Inventarizatsiyalar ro'yxati](../../../assets/inventarizatsiya/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi inventarizatsiya |
+| 2 | **Farq** (Разница, сум) | Ortiqcha minus kamomad. **Minus** bo'lsa, zarar |
+| 3 | **O'tkazilgan** (Проведена) | Belgi bor — qoldiq to'g'rilangan |
+| 4 | **Ombor** (Склад) | Qaysi ombor sanalgan |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+## Sanash: 3 qadam
+
+### 1-qadam. Tayyor taomlar
+
+**Yaratish...** ni bosing va **Ombor** ni tanlang.
+
+![1-qadam: tayyor taomlar](../../../assets/inventarizatsiya/qadam1.png)
+
+Bu yerga oshxonada turgan, lekin **hali sotilmagan** tayyor taomlar yoziladi. Masalan, qozonda 10 porsiya osh qoldi. Undagi guruch va go'sht tizimda hali omborda turibdi, aslida esa qozonda. Yozsangiz, tizim oshni [texkarta bo'yicha](../../malumotnomalar/taomlar/#texnologik-karta-retsept) guruch, go'sht va sabziga ajratib, 2-qadamga qo'shadi.
+
+Tayyor taom qolmagan bo'lsa, hech narsa yozmang. **Keyingi** (Далее) ni bosing.
+
+### 2-qadam. Mahsulotlarni sanash
+
+**1.** Ro'yxatni to'ldiring: **Amallar → Qoldiq, harakat va kategoriya bo'yicha to'ldirish → Hamma buxgalteriya kategoriyalari** (Действия → Заполнить по остаткам, движению и категории → Все бухгалтерские категории). Omborda bor hamma mahsulot chiqadi.
+
+**2.** Kerak bo'lsa, qog'ozga chiqaring: **Blank → Sanash varaqasi** (Бланк → Ведомость для подсчета). U bilan omborga kirib sanaysiz.
+
+**3.** Sanaganingizni **Birlikda** (В ед.) ustuniga yozing: 26,5.
+
+![2-qadam: sanalgan miqdor va farq](../../../assets/inventarizatsiya/qadam2.png)
+
+Jadvalni o'ngga sursangiz, natija ko'rinadi:
+
+| Ustun | Go'sht misolida |
+|---|---|
+| **Kitob miqdori** (Книжн. кол-во) | Tizim bo'yicha 28 kg |
+| **Farq, miqdor** (Разница к-во) | −1,5 kg |
+| **Farq summasi** (Разница сумма) | −146 862 so'm |
+
+:::caution[Bo'sh va 0 bir xil emas]
+- **Bo'sh** qoldirilsa: «sanalmagan». Tizim bu mahsulotga tegmaydi.
+- **0** yozilsa: «sanadim, yo'q ekan». Hamma qoldiq kamomadga yoziladi.
+:::
+
+:::danger[«Kitob qoldiqlari bilan to'ldirish»ni sanash o'rniga bosmang]
+Bu tugma (Заполнить книжными остатками) tizimdagi sonni **sanalgan son** qilib yozib qo'yadi. Farq nol chiqadi, kamomad esa ko'rinmay qoladi. U faqat hammasi joyida ekaniga ishonchingiz komil bo'lib, bir-ikkita mahsulotni tuzatayotganda qulay.
+:::
+
+### 3-qadam. Natija
+
+**Keyingi** ni bosing. Yakuniy jadval chiqadi.
+
+![3-qadam: ortiqcha va kamomad](../../../assets/inventarizatsiya/qadam3.png)
+
+| № | Ekranda | Ma'nosi |
+|---|---|---|
+| 1 | **Ortiqcha** (Излишки) | Tizimdagidan ko'p chiqqani: 6 000 so'm |
+| 2 | **Kamomad** (Недостача) | Yetishmayotgani: 146 862 so'm |
+| 3 | **Faqat farqlar** (Только расхождения) | To'g'ri chiqqanlarni yashiradi |
+| 4 | **Saqlash va yopish** (Сохранить и закрыть) | Qoldiqni to'g'rilaydi |
+
+Ortiqcha va kamomad hisoblari o'zi tanlangan bo'ladi, buxgalter aytmasa, tegmang.
+
+**Natija:** go'sht qoldig'i 26,5 kg, sabzi 51 kg bo'ldi. 146 862 so'mlik kamomad xarajatga yozildi.
+
+## Uzoq sanaladigan ombor
+
+Ombor katta bo'lsa, hammasini birdan tugatish shart emas:
+
+- Qator oxiridagi **Saqlash** (Сохранить) faqat **shu qatorni** saqlaydi, qoldiq hali o'zgarmaydi. Kim va qachon sanagani ham yozilib qoladi.
+- Ikki kishi bitta hujjatni birga sanasa bo'ladi: biri go'shtni, biri sabzavotni.
+- Shubhali chiqsa, **Qayta sanash** (Пересчитать) ni bosing. Eski son chizilib qoladi, yonida yangisi turadi.
+- Bitta mahsulot ikki joyda tursa (javonda 10, muzlatgichda 5), uni ikki qatorga yozing. Tizim o'zi qo'shadi.
+- Shtrix-kod o'qigich bo'lsa, **Amallar → Shtrix-kodlarni skanerlash** (Действия → Сканировать штрихкоды) tezroq.
+
+Hammasi tugagach, **O'tkazish bilan** (с проведением) belgisi turganini tekshirib, hujjatni saqlang.
+
+## Ish kuni o'rtasida sanash
+
+Soat 15:00 da sanayapsiz, kassa esa ishlayapti. 2-qadamda, **birinchi marta saqlashdan oldin**, **Harakatni hisobga olish** (Учитывать движение) ni belgilang.
+
+Har mahsulot qachon sanalganini tizim eslab qoladi va shu paytgacha bo'lgan sotuv va kirimni hisobga oladi. Sana kechagi 23:59 ga o'tadi, bu to'g'ri: tizim kechagi qoldiqdan boshlab hisoblaydi.
+
+## Hayotiy misollar
+
+### 1. Go'sht har hafta kam chiqadi
+
+Uch hafta ketma-ket 1–2 kg kamomad.
+
+1. Endi go'shtni **har kuni kechqurun** sanang: faqat go'shtni, 5 daqiqa.
+2. Qaysi kuni kam chiqqaniga va o'sha kuni kim ishlaganiga qarang.
+3. Kamomad hamma kunga teng bo'linsa, gap odamda emas: [texkartada](../../malumotnomalar/taomlar/#texnologik-karta-retsept) go'sht kam yozilgan yoki tozalashdagi chiqindi hisobga olinmagan.
+
+**Natija:** sabab bir haftada ayon bo'ladi.
+
+### 2. Ombordagi birinchi sanash
+
+Tizimni endi boshladingiz, qoldiqlar hali yo'q.
+
+Boshlang'ich qoldiqni inventarizatsiya bilan emas, [nakladnoy](../nakladnoylar/) bilan kiriting: unda narx ham yoziladi. Inventarizatsiyada narx yozilmaydi, shuning uchun tannarx noma'lum bo'lib qoladi.
+
+### 3. Ortiqcha chiqdi, xursand bo'laymi?
+
+Un 5 kg ko'p chiqdi. Un o'zidan ko'paymaydi. Odatda sabab ikkitadan biri: yo kirim yozilmagan, yo texkartada un keragidan ko'p yozilgan. Avval [nakladnoylarni](../nakladnoylar/) tekshiring, keyin saqlang.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Sana va omborni o'zgartirib bo'lmayapti | 1-qadamdan keyin qulflanadi. **Orqaga** (Назад) bilan qayting |
+| Saqladim, qoldiq o'zgarmadi | Hujjat o'tkazilmagan. Ochib, **O'tkazish bilan** ni belgilab saqlang |
+| Xato son yozib yubordim | **O'zgartirish** (Изменить) ni bosib tuzating. Qoldiq qayta hisoblanadi |
+| Keyin eski kunga [nakladnoy yozdim](../nakladnoylar/) | Inventarizatsiyadagi kitob qoldig'i o'zgaradi. Uni ochib, qayta o'tkazing |
+| Yarim tayyor mahsulotni qaysi qadamda sanayman? | [Tayyorlash akti](../tayyorlash-aktlari/) yozilgan bo'lsa 2-qadamda, yozilmagan bo'lsa 1-qadamda |
+| «Начисление штрафов» kulrang | Xodimga jarima hisoblash hozircha ishlamaydi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "sanashdan oldin hammasi yozilgan bo'lsin", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "buzilgan mahsulotni o'z vaqtida yozish", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "tizimdagi qoldiqni ko'rish", sahifa: "hisobotlar/ombor-qoldiqlari" },
+  { nomi: "Omborlar", ru: "Склады", izoh: "omborga mas'ul odam tayinlash", sahifa: "omborlar/omborlar" },
+]} />

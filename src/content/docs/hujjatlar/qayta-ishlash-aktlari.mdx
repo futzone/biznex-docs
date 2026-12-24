@@ -1,0 +1,104 @@
+---
+title: Qayta ishlash aktlari (Акты переработки)
+description: Bir nechta mahsulotdan texkartasiz bitta yangisini qilish
+sidebar:
+  order: 9
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kechqurun ozgina sabzi va piyoz ortib qoldi. Oshpaz ularni to'g'rab, ertangi sho'rva uchun **aralashma** qilib qo'ydi. Bunga [texkarta](../../malumotnomalar/taomlar/#texnologik-karta-retsept) yozilmagan: bugun 3 kg sabzi bilan 2 kg piyoz, ertaga boshqacha bo'ladi.
+
+**Qayta ishlash akti** — «mana shulardan mana buni qildim» degan yozuv. Nimadan qancha ketganini **o'zingiz** kiritasiz.
+
+## Uchta o'xshash hujjat
+
+| Hujjat | Nima bo'ladi | Misol |
+|---|---|---|
+| [Tayyorlash akti](../tayyorlash-aktlari/) | Texkarta bor, masalliqni tizim hisoblaydi | Qiyma, sous, tort |
+| **Qayta ishlash akti** | Texkarta yo'q. **Ko'pdan bitta** | Ortgan sabzavotdan aralashma |
+| [Ajratish akti](../ajratish-aktlari/) | **Bittadan ko'p** | Butun mol go'shti: son, qovurg'a, suyak |
+
+:::tip[Bir xil narsani har kuni qilsangiz]
+Bu aktni har kuni to'ldirib o'tirmang. [Yarim tayyor mahsulot](../../malumotnomalar/yarim-tayyor-mahsulotlar/) ochib, texkartasini bir marta yozing va [tayyorlash aktidan](../tayyorlash-aktlari/) foydalaning: u yerda faqat bitta son kiritiladi.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Qayta ishlash aktlari** (Товары и склады → Акты переработки).
+
+![Qayta ishlash aktlari ro'yxati](../../../assets/qayta-ishlash/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi akt |
+| 2 | **Davr** (За период) | Qaysi kunlardagi aktlar |
+| 3 | **Tovarlar** (Товары) | Birinchi turgani natija, qolganlari undan ketgan mahsulotlar |
+| 4 | **Summa** (Сумма) | Natijaning tannarxi |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+## Akt yozish
+
+**Boshlashdan oldin:** natija uchun alohida tovar bo'lishi kerak. Yo'q bo'lsa, [Tovarlar](../../malumotnomalar/tovarlar/) sahifasida oching: «Sabzavot aralashmasi», o'lchovi kg.
+
+![Yangi qayta ishlash akti](../../../assets/qayta-ishlash/akt.png)
+
+1. **Yaratish...** (Создать...) ni bosing.
+2. **Ombordan** va **Omborga** (Со склада, На склад) ni tanlang. Ko'pincha ikkalasi bitta ombor.
+3. **Yuqoridagi jadvalga natijani** yozing: Sabzavot aralashmasi, 4,8 kg. Bu tayyor vazni, tortib yozing. Natija faqat bitta bo'ladi.
+4. **Pastdagi jadvalga** (Ингредиенты) nimadan qilinganini yozing: Sabzi 3 kg, Piyoz 2 kg.
+5. Eng pastdagi **vazn farqini** (Разница в весе) tekshiring.
+6. **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+**Natija:** sabzi 3 kg, piyoz 2 kg kamaydi, omborda 4,8 kg aralashma paydo bo'ldi. Narxini tizim o'zi topdi: ketgan mahsulotlar 28 000 so'm, uni 4,8 ga bo'lsak, 1 kg aralashma **5 833 so'm**.
+
+### Pastdagi sonlar
+
+| Yozuv | Bizning misolda | Ma'nosi |
+|---|---|---|
+| **Vazn farqi** (Разница в весе) | −0,2 kg | Po'choq va chiqindi. 5 kg kirdi, 4,8 kg chiqdi |
+| **O'rtacha vazn** (Средний вес) | 1,042 kg | 1 kg natijaga qancha xomashyo ketgani |
+
+Farq **minus** bo'lishi odatiy. **Plus** chiqsa, ya'ni natija xomashyodan og'ir bo'lsa, yo suv qo'shilgan, yo son xato yozilgan. Tizim bunga to'sqinlik qilmaydi, o'zingiz qarang.
+
+## Hayotiy misollar
+
+### 1. Qotgan nondan suxari
+
+Kecha 10 ta non sotilmadi. Uni quritib, 1,4 kg suxari qilindi.
+
+Yuqoriga «Suxari» 1,4 kg, pastga «Non» 10 dona yozing.
+
+**Natija:** non tashlanmadi, puli suxariga o'tdi. Suxari salatga qo'shilganda uning haqiqiy tannarxi chiqadi.
+
+Bu yerda vazn farqiga qaramang: non donada, suxari kiloda, solishtirib bo'lmaydi.
+
+### 2. Kun oxiridagi salat-bar
+
+Salat-bardan uch xil salat ozginadan qoldi, xodimlar tushligi uchun birlashtirildi.
+
+1. **Amallar → Qoldiqlar bilan to'ldirish** (Действия → Заполнить остатками) ombordagi hamma mahsulotni pastki jadvalga qo'yadi. Keraksizini o'chirasiz.
+2. Yuqoriga «Aralash salat» va vaznini yozasiz.
+3. Xodimlar yegach, [hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/) yozasiz.
+
+**Natija:** uch xil salat o'rniga bitta mahsulot hisobdan chiqadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Natija ro'yxatda yo'q | Avval [Tovarlar](../../malumotnomalar/tovarlar/) sahifasida oching |
+| Yuqoriga ikkinchi mahsulot yozib bo'lmayapti | Natija bitta bo'ladi. Bittadan ko'p mahsulot chiqsa, [ajratish akti](../ajratish-aktlari/) kerak |
+| «Bir tovar ham ingredient, ham natija bo'la olmaydi» | Yuqorida ham, pastda ham bitta mahsulot turibdi. Natija boshqa nomda bo'lsin |
+| Qator qizil | Omborda shuncha yo'q. Kirim yozilganini tekshiring |
+| Narxni o'zim yozsam bo'ladimi? | Yo'q, u ketgan mahsulotlardan hisoblanadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tayyorlash aktlari", ru: "Акты приготовления", izoh: "texkartasi bor mahsulotlar", sahifa: "hujjatlar/tayyorlash-aktlari" },
+  { nomi: "Ajratish aktlari", ru: "Акты разбора", izoh: "bitta mahsulotni qismlarga bo'lish", sahifa: "hujjatlar/ajratish-aktlari" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "tashlangan yoki yeyilgan mahsulot", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "natija uchun yangi tovar ochish", sahifa: "malumotnomalar/tovarlar" },
+]} />

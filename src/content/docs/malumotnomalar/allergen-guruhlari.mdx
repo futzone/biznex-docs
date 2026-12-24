@@ -1,0 +1,144 @@
+---
+title: Allergen guruhlari (Группы аллергенов)
+description: Allergen nima, uni mahsulotga qanday belgilash va taom tarkibida qanday ko'rish
+sidebar:
+  order: 8
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Allergen** — ba'zi odamlarda allergiya qo'zg'atadigan mahsulot: yong'oq, tuxum, sut, un. Bunday odamga ozgina miqdori ham xavfli bo'lishi mumkin.
+
+Bu sahifada allergen turlarining ro'yxati turadi. Siz har mahsulotga uning allergenini **bir marta** belgilaysiz. Shu mahsulot qaysi taom retseptida bo'lsa, taomda allergen **o'zi chiqadi**.
+
+Masalan, «Un»ga glyuten belgilansa, «Manti» retseptida un borligi uchun «Manti»da ham glyuten ko'rinadi.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Mehmonlar «tarkibida yong'oq bormi?» deb so'raydi | Ha, javob tez topiladi |
+| Mehmonxona, bolalar muassasasi yoki chet ellik mehmonlarga xizmat qilasiz | Ha |
+| Taomning to'liq [texnologik kartasini](../taomlar/#texnologik-karta-retsept) chop etasiz | Ha, unda allergenlar qatori bor |
+| Bularning hech biri yo'q | Shart emas, bo'sh qoldirsangiz ham tizim ishlaydi |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Allergen guruhlari** (Товары и склады → Группы аллергенов).
+
+![Allergen guruhlari ro'yxati](../../../assets/allergenlar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi allergen guruhini qo'shadi |
+| 2 | **Tahrirlash...** (Редактировать...) | Tanlangan guruhning kodi yoki nomini o'zgartiradi |
+| 3 | **O'chirish** (Удалить) | Tanlangan guruhni ro'yxatdan oladi |
+| 4 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilganlar ham chiqadi. Tiklash uchun ustiga o'ng tugmani bosib, **Tiklash** (Восстановить) ni tanlang |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+
+### Tayyor ro'yxat
+
+11 ta guruh oldindan kiritilgan, nomlari rus tilida. Xohlasangiz, **Tahrirlash...** orqali o'zbekchaga o'zgartiring.
+
+| Kod | Ro'yxatda | O'zbekcha | Qayerda uchraydi |
+|---|---|---|---|
+| 1 | Сельдерей | Selderey | Sho'rva, ziravor aralashmalari |
+| 2 | Клейковина (глютен) | Glyuten | Un, non, makaron, xamir |
+| 3 | Ракообразные | Qisqichbaqasimonlar | Krevetka, qisqichbaqa |
+| 4 | Яйца | Tuxum | Mayonez, xamir, pishiriqlar |
+| 6 | Люпин | Lyupin (dukkakli o'simlik) | Ba'zi un aralashmalari |
+| 8 | Моллюски | Mollyuskalar | Midiya, kalmar |
+| 10 | Лесные орехи | Yong'oqlar | Shirinliklar, salatlar |
+| 11 | Арахис | Yeryong'oq | Shirinliklar, souslar |
+| 12 | Семена кунжута | Kunjut | Non, somsa |
+| 13 | Соевые бобы | Soya | Soya sousi, kolbasa |
+| 14 | Диоксид серы и сульфиты | Sulfitlar (saqlovchi modda) | Quritilgan meva, vino |
+
+:::caution[Ro'yxatda sut, baliq va xantal yo'q]
+Bular ko'p uchraydigan allergenlar. Kerak bo'lsa, o'zingiz qo'shing. 5, 7 va 9-kodlar bo'sh turibdi.
+:::
+
+## Yangi guruh qo'shish
+
+![Allergen guruhini qo'shish oynasi](../../../assets/allergenlar/oyna.png)
+
+1. **Qo'shish...** ni bosing.
+2. **Kod** (Код): ro'yxatda band bo'lmagan raqam, masalan 7.
+3. **Nomi** (Название): «Sut va sut mahsulotlari».
+4. **OK** ni bosing.
+
+## Mahsulotga belgilash
+
+1. [Tovarlar](../tovarlar/) da mahsulotni oching, masalan «Un».
+2. **Qo'shimcha ma'lumot → Umumiy** (Дополнительная информация → Общее) bo'limiga o'ting.
+3. O'ng tomonda **Allergen guruhlari** (Группы аллергенов) yonidagi **...** tugmasini bosing.
+4. Keraklilarini belgilang. Bir nechtasini tanlash mumkin.
+5. Saqlang.
+
+![Un kartasida glyutenni belgilash](../../../assets/allergenlar/kartada.png)
+
+## Taomda ko'rish
+
+[Taomni oching](../taomlar/) va **Texnologik kartalar → Allergenlar** (Технологические карты → Аллергены) ga o'ting.
+
+![Manti taomining allergenlari](../../../assets/allergenlar/taomda.png)
+
+Yuqorida taomdagi hamma allergenlar, pastda esa ularning qaysi mahsulotdan kelgani ko'rinadi.
+
+- Yarim tayyor mahsulot ichidagi allergen ham hisobga olinadi. Xamirda un bo'lsa, xamirli taomda glyuten chiqadi.
+- Taomning o'z kartasida ham allergen belgilash mumkin, lekin retseptdan allergen topilsa, **retsept ro'yxati ustun** turadi. Shuning uchun taomga emas, mahsulotga belgilang.
+- [Modifikatorlar](../modifikatorlar/) (qo'shimchalar) taom ro'yxatiga kirmaydi. Ularni alohida tekshiring.
+
+## Hayotiy misollar
+
+### 1. Mehmon glyuten yemaydi
+
+Mehmon «Mantida glyuten bormi?» deb so'radi.
+
+1. «Manti»ni oching.
+2. **Texnologik kartalar → Allergenlar** ga qarang.
+
+**Natija:** glyuten bor, manbasi «Un». Ofitsiant boshqa taom taklif qiladi.
+
+### 2. Sutga allergiya
+
+Ro'yxatda sut yo'q, menyuda esa sutli taomlar bor.
+
+1. «Sut va sut mahsulotlari» guruhini qo'shing.
+2. Uni sut, qaymoq, sariyog', pishloq va qatiq kartalarida belgilang.
+
+**Natija:** retseptida shu mahsulotlar bor hamma taomda sut allergeni chiqadi. Taomlarni birma-bir belgilash shart emas.
+
+### 3. Mahsulot almashdi
+
+Oshpaz salatdagi oddiy yog' o'rniga kunjut yog'ini ishlata boshladi.
+
+1. «Kunjut yog'i» kartasida **Kunjut** (Семена кунжута) ni belgilang.
+2. Salat retseptida yog'ni almashtiring.
+
+**Natija:** salatning allergenlar ro'yxatida kunjut paydo bo'ladi.
+
+## Muhim
+
+:::danger[Bo'sh ro'yxat «xavfsiz» degani emas]
+Tizim faqat siz belgilagan narsani ko'rsatadi. Mahsulotga allergen belgilanmagan yoki retsept to'liq kiritilmagan bo'lsa, ro'yxat bo'sh chiqadi. Allergiyasi bor mehmonga javob berishdan oldin oshpazdan ham so'rang.
+:::
+
+Allergenlar hozircha faqat back-office'da ko'rinadi: kassada va onlayn menyuda **chiqmaydi**.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Bunday kodli allergen guruhi allaqachon mavjud» | Kod band. Boshqa raqam yozing |
+| Taomda allergen chiqmayapti | Mahsulot kartasida belgilanganmi va u taom retseptida bormi, tekshiring |
+| Guruhni o'chirsam nima bo'ladi? | Mahsulot va taomlar qoladi, lekin bu allergen taomlar ro'yxatida ko'rinmay qoladi |
+| Har filialda alohida ro'yxatmi? | Yo'q, hamma filial uchun bitta |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "allergen belgilanadigan mahsulotlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "retsept va allergenlar ro'yxati", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Yarim tayyor mahsulotlar", ru: "Заготовки", izoh: "xamir, qiyma va boshqalar", sahifa: "malumotnomalar/yarim-tayyor-mahsulotlar" },
+]} />

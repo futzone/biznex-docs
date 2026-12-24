@@ -1,0 +1,144 @@
+---
+title: Nomenklatura (Номенклатура)
+description: Tovar, taom, yarim tayyor mahsulot va modifikatorlarning yagona ro'yxati
+sidebar:
+  order: 5
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Nomenklatura** — tizimdagi hamma narsaning yagona ro'yxati. [Tovarlar](../tovarlar/), [taomlar](../taomlar/), [yarim tayyor mahsulotlar](../yarim-tayyor-mahsulotlar/) va [modifikatorlar](../modifikatorlar/) shu yerda birga turadi.
+
+Bu alohida ma'lumot emas. [«Taomlar»](../taomlar/)da yaratgan oshingiz bu yerda ham ko'rinadi, bu yerda tuzatsangiz, u yerda ham o'zgaradi.
+
+## Qachon kerak
+
+| Nima qilmoqchisiz | Qayerga kirasiz |
+|---|---|
+| Narsaning qaysi bo'limda ekanini bilmaysiz | **Nomenklatura** |
+| Hammasini birga ko'rish yoki Excel'ga chiqarish | **Nomenklatura** |
+| Faqat tovarlar bilan ishlash | [Tovarlar](../tovarlar/) |
+| Menyu va retseptlar bilan ishlash | [Taomlar](../taomlar/) |
+| Qo'shimchalar bilan ishlash | [Modifikatorlar](../modifikatorlar/) |
+
+Kundalik ishda alohida bo'limlar qulayroq: ro'yxat qisqa va keraksiz narsa chalg'itmaydi. Nomenklatura **qidirish va umumiy tekshirish** uchun yaxshi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Nomenklatura** (Товары и склады → Номенклатура).
+
+![Nomenklatura ro'yxati](../../../assets/nomenklatura/royxat.png)
+
+Nima ekanini **belgisidan** (2) va **Turi** (Тип) ustunidan (1) bilasiz:
+
+| № | Turi | Rasmdagi misol |
+|---|---|---|
+| 3 | **Taom** (Блюдо) | Osh |
+| 4 | **Modifikator** (Модификатор) | Achchiq-chuchuk |
+| 5 | **Tovar** (Товар) | Guruch |
+| 6 | **Yarim tayyor** (Заготовка) | Qiyma |
+
+Belgi ustidagi **«!»** [texnologik karta (retsept)](../taomlar/#texnologik-karta-retsept) yo'qligini bildiradi. Papkada chiqsa, ichida shunday element bor.
+
+Yuqoridagi tugmalar [Tovarlar](../tovarlar/#sahifa-korinishi) sahifasidagi bilan bir xil.
+
+### Ustunlarni o'qiyotganda
+
+Bitta jadvalda har xil narsa turgani uchun ba'zi kataklar bo'sh yoki 0 bo'ladi:
+
+- **Qoldiq** (Остаток) taomda bo'sh, chunki omborda uning ingredientlari turadi.
+- **Narxi** (Цена) tovarda 0, agar u kassada sotilmasa.
+- **Narxi** modifikatorda ham 0 ko'rinadi. Haqiqiy narxini [Modifikatorlar](../modifikatorlar/) sahifasidan ko'ring.
+- [**Hisobdan chiqarish usuli**](../yarim-tayyor-mahsulotlar/#qaysi-usulni-tanlash-kerak) (Метод списания) faqat retsepti borlarda yoziladi.
+
+Boshqa ustunlar izohi: [Tovarlar → Ustunlar](../tovarlar/#ustunlar).
+
+## Kerakli narsani topish
+
+### Qidiruv
+
+Nomi, artikuli yoki kodini yozing. Masalan, «go'sht» deb yozsangiz, tovar ham, modifikator ham birga chiqadi:
+
+![go'sht so'zi bo'yicha qidiruv](../../../assets/nomenklatura/qidiruv.png)
+
+### Tur bo'yicha filtr
+
+**Ko'rinish → Filtrlar** (Вид → Фильтры) da keraksiz turlardan belgini olib tashlang.
+
+![Filtrlar menyusi](../../../assets/nomenklatura/filtr.png)
+
+Hammasini qaytarish uchun **Filtrlarni tozalash** (Сбросить фильтры) ni bosing.
+
+:::caution[Filtr eslab qolinadi]
+Sahifadan chiqib, qaytib kirsangiz ham filtr turadi. «Yarmi yo'qolib qolibdi» desangiz, avval filtrni tekshiring.
+:::
+
+## Yangi element qo'shish
+
+**Qo'shish ...** ni bosib, **Nomenklatura turi** (Тип номенклатуры) ni tanlang.
+
+![Tur tanlash](../../../assets/nomenklatura/tur.png)
+
+- **Turni birinchi bo'lib tanlang.** Kartadagi maydonlar shunga qarab o'zgaradi, saqlangandan keyin esa tur o'zgarmaydi.
+- Kulrang **Xizmat** (Услуга) va **Tarif** (Тариф) hozircha ishlamaydi.
+- Papka ustida o'ng tugmani bosib qo'shsangiz, tur va guruh o'zi tanlanadi.
+
+Kartani to'ldirish har tur uchun o'z sahifasida yozilgan. [Modifikatorni o'z sahifasida](../modifikatorlar/) yaratgan ma'qul: u yerda narxi ham ko'rinib turadi.
+
+## Ikki xil papka
+
+Ro'yxatda ikki xil papka aralash turadi:
+
+| Papka | Ichida nima | Qayerda yaratiladi |
+|---|---|---|
+| Menyu guruhi: «Milliy taomlar» | Faqat taomlar | [Taomlar](../taomlar/) |
+| Ombor guruhi: «Quruq mahsulotlar» | Tovar, yarim tayyor mahsulot, modifikator | Shu yerda yoki o'z sahifasida |
+
+Shuning uchun taomni «Quruq mahsulotlar»ga, guruchni «Milliy taomlar»ga ko'chirib bo'lmaydi. Bu sahifadagi **Guruh qo'shish ...** faqat ombor guruhini yaratadi.
+
+## Hayotiy misollar
+
+### 1. «Go'sht» qayerlarda bor?
+
+Rahbar go'sht bilan bog'liq hamma narsani ko'rmoqchi.
+
+1. Qidiruvga «go'sht» deb yozing.
+2. Chiqqan har bir narsaning turi va guruhiga qarang.
+
+**Natija:** «Mol go'shti» tovar, «Qo'shimcha go'sht» modifikator ekani bir ko'rishda bilinadi. To'rtta bo'limga alohida kirish shart emas.
+
+### 2. Qaysi taomlarda retsept yo'q?
+
+Oy boshida menyuni tekshirmoqchisiz.
+
+1. **Filtrlar** da faqat «Taom» va «Yarim tayyor» ni qoldiring.
+2. **«!»** belgisi borlarini toping.
+3. Ustiga ikki marta bosib, retsept yozing.
+
+**Natija:** hamma taom tannarxi hisoblanadi va sotuvda ingredientlar ombordan ayriladi.
+
+### 3. Buxgalter to'liq ro'yxat so'radi
+
+1. **Ko'rinish → Ustunlar sozlamasi** da kerakli ustunlarni yoqing: IKPU, [Soliq kategoriyasi](../soliq-kategoriyalari/), [Buxgalteriya kategoriyasi](../buxgalteriya-kategoriyalari/).
+2. **Amallar → Excelga eksport** (Экспортировать в Excel) ni bosing.
+
+**Natija:** hamma tovar va taom bitta faylda, ekrandagi ustunlar bilan chiqadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Ro'yxatning bir qismi yo'q | Qidiruvni ✕ bilan tozalang va **Filtrlar** ni tekshiring |
+| Bu yerda o'chirsam, [«Tovarlar»](../tovarlar/)da qoladimi? | Yo'q. Bu bitta ro'yxat, hamma joydan o'chadi. [Tiklash](../tovarlar/#ochirish-va-tiklash) mumkin |
+| Taomni papkaga ko'chirib bo'lmayapti | U ombor guruhi. Taom faqat menyu guruhiga ko'chadi |
+| «Excel'dan yuklash» taomlarni ham yuklaydimi? | Yo'q, [faqat tovarlarni](../tovarlar/#exceldan-yuklash) |
+| Coca-Cola taomlar orasida yo'q | To'g'ri. U tovar bo'lib turadi, narxi ham o'sha qatorda |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "sotib olinadigan mahsulotlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "menyu va retseptlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Yarim tayyor mahsulotlar", ru: "Заготовки", izoh: "oldindan tayyorlanadigan narsalar", sahifa: "malumotnomalar/yarim-tayyor-mahsulotlar" },
+  { nomi: "Modifikatorlar", ru: "Модификаторы", izoh: "taomga qo'shimchalar", sahifa: "malumotnomalar/modifikatorlar" },
+]} />

@@ -1,0 +1,162 @@
+---
+title: Buyurtmalar (Заказы)
+description: Har bir chekni topish, tarkibini ko'rish, bekor qilish, tuzatish va sotuv hisoboti
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Mehmon qo'ng'iroq qildi: «Kecha 5-stolda o'tirgandik, bizga ortiqcha choy yozilgan ekan». Kassir smenasini topshirib ketgan. Siz **Buyurtmalar** bo'limini ochib, kechagi 5-stolni topasiz va nima yozilganini bir daqiqada ko'rasiz.
+
+Bu yerda restorandagi **hamma chek** turadi: zaldagi, olib ketilgan va yetkazib berilgan. Ro'yxat har 15 soniyada o'zi yangilanadi.
+
+:::note[Yangi buyurtma bu yerda ochilmaydi]
+Buyurtmani kassir yoki ofitsiant **kassada** ochadi. Bu sahifa ko'rish, topish va tuzatish uchun.
+:::
+
+## Sahifa ko'rinishi
+
+![Buyurtmalar sahifasi](../../../assets/buyurtmalar/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Hisobotlar** (Отчеты) | Shu sotuvlar bo'yicha tahlil. [Pastda](#sotuv-hisoboti) |
+| 2 | Yuqoridagi kartalar | Tanlangan davr uchun: nechta chek, tushum, o'rtacha chek va hozir ochiq buyurtmalar |
+| 3 | **Daromadga kirmagan** (Не входит в выручку) | Chegirma, bekor qilingan va qaytarilgan pul |
+| 4 | Qidiruv | Chek raqami, mijoz ismi, telefon yoki stol bo'yicha |
+| 5 | Davr | Bugun, kecha, hafta, oy yoki o'zingiz tanlagan kun va soat |
+| 6 | **Status** va **To'lov** (Статус, Оплата) | Faqat bekor qilinganlar yoki faqat naqdlarni qoldirish |
+| 7 | Ro'yxat | Har qator bitta chek: turi, stoli, xodimi, summasi va holati |
+
+Rasmda hali savdo bo'lmagan, shuning uchun ro'yxat bo'sh.
+
+:::tip[Chek topilmayaptimi?]
+Sahifa ochilganda faqat **bugungi** cheklar turadi. Kechagisini qidirsangiz, avval davrni almashtiring. **Filtrlarni tozalash** (Очистить фильтры) hammasini boshlang'ich holga qaytaradi.
+:::
+
+## Holatlar
+
+| Holat | Ma'nosi |
+|---|---|
+| **Yangi** (Новый) | Buyurtma olindi |
+| **Tayyorlanmoqda** (Готовится) | [Oshxona](../oshxona/) pishiryapti |
+| **Tayyor** (Готов) | Mehmonga berish mumkin |
+| **Yakunlandi** (Завершен) | To'landi va yopildi. Faqat shular tushumga kiradi |
+| **Bekor qilindi** (Отменен) | Sotuv bo'lmadi, tushumga kirmaydi |
+
+Yetkazib berishda yana ikkitasi bor: haydovchiga berildi va yo'lda.
+
+## Chek ichida nima bor?
+
+Qatorni bosing yoki **⋮ → Ko'rish** (Просмотр) ni tanlang.
+
+- **Taomlar:** soni, narxi, qo'shimchalari va izohi.
+- **Hisob-kitob:** chegirma, [xizmat haqi](../stollar/#xizmat-haqi), yetkazish haqi, jami.
+- **To'lov:** qaysi usuldan qancha. Bir qismi naqd, bir qismi karta bo'lsa, ikkalasi alohida yoziladi.
+- **Olib tashlangan taomlar** (Удаленные / отмененные позиции): buyurtmaga yozilib, keyin o'chirilganlari va **sababi**.
+- **Qaytarishlar** (Возвраты): qachon, qancha va nima uchun.
+
+Qaytarilgan chekda ro'yxatda **ikki summa** ko'rinadi: eskisi chizilgan, yonida qolgani. 49 000 so'mlik chekdan 20 000 qaytarilsa, 29 000 turadi.
+
+## Chek bilan nima qilish mumkin?
+
+Qator oxiridagi **⋮** ni bosing. Qaysi amal chiqishi chekning holatiga bog'liq:
+
+| Amal | Qaysi chekda | Nima bo'ladi |
+|---|---|---|
+| **Chop etish** (Печать) | Hammasida | Chek qog'ozga chiqadi |
+| **Tahrirlash** (Редактировать) | Ochiq | Taom qo'shiladi, soni o'zgaradi yoki olib tashlanadi |
+| **Statusni o'zgartirish** (Изменить статус) | Ochiq | Holati qo'lda almashtiriladi |
+| **Bekor qilish** (Отменить) | Ochiq | Sotuv to'xtaydi. Sababi so'raladi |
+| **O'chirish** (Удалить) | Yopilgan yoki bekor qilingan, shuningdek to'lanmagan yangi | Chek ro'yxatdan va tushumdan yo'qoladi |
+
+To'lanmagan buyurtmani **Yakunlandi** qilsangiz, tizim avval to'lov usulini so'raydi. Buning uchun kassada smena ochiq bo'lishi kerak.
+
+### Bekor qilish
+
+Mehmon kutmasdan ketib qoldi, buyurtma ochiq turibdi.
+
+1. **⋮ → Bekor qilish** ni bosing.
+2. **Sababini** (Причина удаления) tanlang: «Mehmon ketdi».
+3. Taom **pishib bo'lgan** va tashlansa, **Ombordan hisobdan chiqarish** (Акт списания) belgilangan bo'lsin. Ko'pincha u sababga qarab o'zi belgilanadi.
+4. Tasdiqlang. Buni ortga qaytarib bo'lmaydi.
+
+**Nega 3-qadam muhim?** Pishgan taomning masallig'i omborda qolmagan. Belgilamasangiz, tizim uni hali bor deb o'ylaydi va oy oxirida [kamomad](../../hujjatlar/inventarizatsiyalar/) chiqadi. Belgilasangiz, [hisobdan chiqarish akti](../../hujjatlar/hisobdan-chiqarish-aktlari/) o'zi yoziladi.
+
+### To'langan chekda pulni qaytarish
+
+Pul **kassada** qaytariladi, bu yerda emas. Kassir chekni topib, **Qaytarish** ni bosadi. Bu sahifada chek yonida qaytarish belgisi paydo bo'ladi.
+
+:::danger[To'langan chekni «o'chirib» qaytarmang]
+Yakunlangan chekni o'chirsangiz, u tushumdan yo'qoladi va mahsulotlar omborga qaytgan bo'lib yoziladi. Mijozga pul qaytgani esa hech qayerda yozilmaydi, urilgan soliq cheki ham bekor bo'lmaydi. O'chirish faqat xato ochilgan yoki sinov cheklari uchun.
+:::
+
+### Kim o'zgartirdi?
+
+Chekda o'chirilgan taomning sababi turadi, lekin **kim** o'chirgani yozilmaydi. Uni **Xodimlar → Audit jurnali** (Сотрудники → Журнал аудита) dan ko'rasiz.
+
+## Sotuv hisoboti
+
+Yuqoridagi **Hisobotlar** (Отчеты) tugmasi tahlil sahifasini ochadi.
+
+![Sotuv analitikasi](../../../assets/buyurtmalar/hisobot.png)
+
+| № | Ekranda | Nima beradi |
+|---|---|---|
+| 1 | Davr | Bugun, kecha, hafta, oy yoki o'zingiz tanlagan |
+| 2 | **Smena** (Все смены) | Bitta smenani tanlasangiz, hamma raqam faqat o'shaniki bo'ladi |
+| 3 | Bo'limlar | Umumiy, Mahsulotlar, Xodimlar, To'lovlar |
+| 4 | **Eng band vaqt** (Пиковый час) | Qaysi soatda buyurtma eng ko'p |
+
+| Bo'lim | Qaysi savolga javob |
+|---|---|
+| **Umumiy** (Общее) | Savdo soatma-soat qanday bordi |
+| **Mahsulotlar** (Товары) | Qaysi taom nechta sotildi va qancha pul keltirdi |
+| **Xodimlar** (Сотрудники) | Qaysi ofitsiant qancha sotdi, o'rtacha cheki qancha |
+| **To'lovlar** (Оплаты) | Naqd, karta va boshqalar qancha. Yig'indisi tushumga teng |
+
+## Hayotiy misollar
+
+### 1. «Bizga ortiqcha choy yozilgan»
+
+1. Davrni **Kecha** qiling, qidiruvga stol raqamini yozing.
+2. Chekni ochib, taomlarni mehmon bilan solishtiring.
+3. Haqiqatan xato bo'lsa, kassirga ayting: kassada choyni qaytarsin.
+
+**Natija:** bahs bir daqiqada tugaydi, pul to'g'ri qaytadi va izi qoladi.
+
+### 2. Bir xodimda bekor qilish ko'p
+
+1. **Status: Bekor qilindi** va **Bu hafta** ni tanlang.
+2. «Stol va xodim» ustuniga qarang: 11 tadan 8 tasi bitta ofitsiantniki.
+3. Cheklarni ochib, sabablarini o'qing.
+
+**Natija:** u yangi va adashayotgan bo'lsa, o'rgatasiz. Sabablar g'alati bo'lsa, gaplashasiz.
+
+### 3. Menyuni qisqartirmoqchisiz
+
+1. **Hisobotlar → Mahsulotlar**, davr **Bu oy**.
+2. Eng pastdagi, oyiga 3–4 marta sotilgan taomlarni belgilang.
+
+**Natija:** qaysi taomni menyudan olsa bo'lishi raqam bilan ko'rinadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Tahrirlash» yo'q | Chek yopilgan yoki sizda huquq yo'q. Yopilgan chek o'zgartirilmaydi |
+| «Ochiq smena yo'q» | To'lovni yozish uchun kassada smena ochilgan bo'lishi kerak |
+| Chek soni kassadagidan kam | Bekor qilinganlar sanalmaydi yoki internet uzilib, hali kelmagan |
+| Bekor qilish sabablarini qayerda qo'shaman? | **Sozlamalar → Buyurtmalar** (Настройки → Заказы) da |
+| Chekda «Uzum» yoki «Yandex» belgisi bor | Buyurtma o'sha xizmatdan kelgan |
+| «Rahmat cheki» nima? | Mijoz Rahmat orqali to'lagan, soliq chekini ham o'sha xizmat uradi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Dashboard", ru: "Дашборд", izoh: "bugungi savdo bir qarashda", sahifa: "kundalik/dashboard" },
+  { nomi: "Sotuv aktlari", ru: "Акты реализации", izoh: "sotuvga ombordan nima ketgani", sahifa: "hujjatlar/sotuv-aktlari" },
+  { nomi: "Xaridordan qaytarish", ru: "Возвраты от покупателей", izoh: "qaytarilgan taomlar omborda", sahifa: "hujjatlar/xaridordan-qaytarish" },
+  { nomi: "Oshxona", ru: "Кухня", izoh: "buyurtmalar oshpazga qanday yetadi", sahifa: "kundalik/oshxona" },
+]} />

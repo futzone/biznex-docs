@@ -1,0 +1,189 @@
+---
+title: Stollar (Столы)
+description: Zallar va stollar, xizmat haqi, VIP xona narxi va QR menyu
+sidebar:
+  order: 4
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Yozda hovliga 8 ta tapchan qo'ydingiz. Kassada esa ular yo'q, ofitsiant buyurtmani «1-stol»ga yozib yuboryapti. Hisob chalkashadi. Bu bo'limda zal va stollarni ochasiz, xizmat haqini ham shu yerda belgilaysiz.
+
+## Bo'lim ichida nima bor?
+
+| Yuqoridagi bo'lim | Nima uchun |
+|---|---|
+| **Narxlar va qoidalar** (Цены и правила) | Xizmat haqi, xona narxi |
+| **Joylashuv iyerarxiyasi** (Иерархия локаций) | Zallar ro'yxati va tartibi |
+| **Stollar boshqaruvi** (Управление столами) | Stol qo'shish, o'zgartirish, o'chirish |
+| **Operatsiyalar** (Операции) | Qaysi stol bo'sh, qaysi biri band |
+| **Real vaqt holati** (Статус в реальном времени) | Xuddi shu, yanada batafsil |
+| **QR menyu** (QR-меню) | Stolga qo'yiladigan QR kod |
+
+**Joylashuv** (локация) — stol turadigan joy: zal, hovli, VIP xona.
+
+## 1-qadam. Zal ochish
+
+**Joylashuv iyerarxiyasi** da **Joylashuv qo'shish** (Добавить локацию) ni bosing.
+
+![Yangi zal qo'shish](../../../assets/stollar/yangi-joy.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Nomi** (Название) | «Hovli», «2-qavat», «VIP xona» |
+| 2 | **Sig'imi** (Вместимость) | Hammasi bo'lib necha kishi |
+| 3 | **Stol nomi** (Название стола) | «Tapchan» deb yozsangiz, stollar «Tapchan 1», «Tapchan 2» bo'ladi. Raqam yozmang, u o'zi qo'shiladi |
+| 4 | **Narxlar** (Цены) | Faqat shu joy uchun qo'shimcha haq. [Pastda](#vip-xona-narxi) |
+| 5 | **Xizmat ko'rsatiladigan joylashuv** (Обслуживаемая локация) | Bu yerga mehmon o'tiradimi |
+
+:::caution[5-belgini yoqishni unutmang]
+U odatda **o'chiq** turadi. Yoqmasangiz, zal ishlamaydigan hisoblanadi.
+:::
+
+## 2-qadam. Stol qo'shish
+
+![Stollar ro'yxati](../../../assets/stollar/stollar.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Import** (Импорт) | Stollarni Excel fayldan yuklash |
+| 2 | **Shablon** (Шаблон) | Import uchun tayyor bo'sh fayl |
+| 3 | **Eksport** (Экспорт) | Ro'yxatni faylga chiqarish |
+| 4 | **Stol qo'shish** (Добавить стол) | Yangi stol, bittasi yoki birdaniga bir nechtasi |
+| 5 | Qidiruv | Raqam yoki zal bo'yicha |
+| 6 | **Filtr** (Фильтр) | Holat, tur va zal bo'yicha |
+| 7 | Ko'rinish | Kartochka yoki ro'yxat |
+| 8 | Katakcha | Bir nechta stolni belgilab, birdaniga o'chirish |
+| 9 | **⋮** | Tahrirlash (Редактировать) yoki o'chirish (Удалить) |
+
+**Stol qo'shish** ni bosing:
+
+![Yangi stol](../../../assets/stollar/yangi-stol.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Stol nomi** (Название стола) | «Deraza yonida», «Divan». Bo'sh qoldirsangiz, raqami bilan chiqadi |
+| 2 | **Nechta yaratish** (Сколько создать) | 8 yozsangiz, sakkizta stol birdaniga ochiladi |
+| 3 | **Raqami** (Номер стола) | Bo'sh qoldirsangiz, zaldagi birinchi bo'sh raqam beriladi |
+| 4 | **Joylashuv** (Локация) * | Qaysi zalda. Zal hali yo'q bo'lsa, tagidagi **Yangi zal** (Новый зал) bilan shu yerda ochasiz |
+| 5 | **Eng ko'p sig'imi** (Макс. вместимость) * | Ko'pi bilan necha kishi |
+| 6 | **Eng kam sig'imi** (Мин. вместимость) | Kamida necha kishi |
+| 7 | **Shakli** (Форма) | Dumaloq, kvadrat va boshqa |
+| 8 | **Turi** (Тип) | Oddiy, VIP, tashqi, kabina |
+
+Yulduzchali ikki maydon majburiy.
+
+:::note[Band stolni o'chirib bo'lmaydi]
+Ustida ochiq hisob bo'lsa, avval hisobni kassada yoping. Zalni o'chirganda ham shunday: ichidagi bitta stol band bo'lsa, zal o'chmaydi.
+:::
+
+## Xizmat haqi
+
+**Narxlar va qoidalar → Qoidalarni sozlash** (Настроить правила). Bu **butun filial** uchun.
+
+![Xizmat haqini sozlash](../../../assets/stollar/xizmat-haqi.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Xizmat haqi** (Сервисный сбор) | Yoqish. Shundan keyin qolgan maydonlar ochiladi |
+| 2 | **Stavka** (Ставка) | Zaldagi hisobga necha foiz: 10 |
+| 3 | **Saboy foizi** (Процент за навынос) | Zalda o'tirib, bir qismini o'zi bilan olib ketsa, o'sha taomlarga necha foiz |
+| 4 | **Saboy uchun aniq narx** (Фиксированная цена за навынос) | Foiz o'rniga har bir taomga so'm. Masalan, idish uchun 2 000. Yozilsa, foiz hisobga olinmaydi |
+| 5 | **Majburiy** (Обязательный) | Xizmat haqi doim olinishini bildiruvchi belgi. Hozircha kassadagi hisobga ta'sir qilmaydi |
+
+**Qoidalarni saqlash** (Сохранить правила) ni bosing.
+
+Butunlay olib ketiladigan yoki yetkaziladigan buyurtmaga xizmat haqi **qo'shilmaydi**.
+
+### VIP xona narxi
+
+**Narxlar va qoidalar → Xona narxlari** (Цены на комнаты) da kerakli xona yonidagi **Tahrirlash** (Редактировать) ni bosing.
+
+![Xona narxi](../../../assets/stollar/xona-narxi.png)
+
+| № | Maydon | Qanday hisoblanadi |
+|---|---|---|
+| 1 | **Xizmat haqi %** (Сервисный сбор) | Hisob summasidan foiz |
+| 2 | **Belgilangan narx** (Фиксированная цена) | Har hisobga **bir marta** qo'shiladi |
+| 3 | **Soatlik narx** (Почасовая цена) | Hisob ochilganidan yopilguncha, daqiqama-daqiqa. 60 000 so'm/soat bo'lsa, 1 soat 30 daqiqa 90 000 so'm |
+
+Uchalasini birga ham, faqat bittasini ham yozsa bo'ladi.
+
+:::danger[Ikki foiz qo'shiladi]
+Filialga 10%, VIP xonaga 15% yozsangiz, VIP mehmondan **25%** olinadi. VIP xonada jami 15% bo'lishini istasangiz, xonaga **5%** yozing.
+:::
+
+**500 000 so'mlik hisob, VIP xona:**
+
+| | Foiz | Summa |
+|---|---|---|
+| Taomlar | | 500 000 |
+| Filial xizmat haqi | 10% | 50 000 |
+| Xona xizmat haqi | 5% | 25 000 |
+| Xona, belgilangan narx | | 100 000 |
+| **Jami** | | **675 000** |
+
+## Stollar holati
+
+![Stollar holati](../../../assets/stollar/holat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yangilash** va **Live** (Обновить) | Live yoqilsa, o'zi yangilanib turadi |
+| 2 | Hisoblagichlar | Bo'sh, band, [bron](../bronlar/) qilingan, tozalanayotgan stollar va tushum |
+| 3 | Filtrlar | Holat va zal bo'yicha |
+| 4 | Stol kartasi | Rangi holatini bildiradi: yashil bo'sh, qizil band |
+
+Bu yerda faqat **ko'riladi**. Stol ochish, mehmonni boshqa stolga ko'chirish kabi ishlar kassada bajariladi.
+
+## QR menyu
+
+Mehmon stoldagi kodni telefonida ochadi va menyuni narxi bilan ko'radi. Buyurtma bera **olmaydi**, faqat ko'radi.
+
+1. **QR menyu** ni oching.
+2. **Chop etish** (Печать) yoki **PNG yuklab olish** (Скачать PNG) ni bosing.
+3. Qog'ozni stollarga qo'ying. Kod **hamma stol uchun bitta**.
+
+Taom narxi o'zgarsa, kodni qayta chop etish shart emas.
+
+## Hayotiy misollar
+
+### 1. Hovliga 8 ta tapchan
+
+1. **Joylashuv qo'shish**: nomi «Hovli», stol nomi «Tapchan», **Xizmat ko'rsatiladigan** belgisini yoqing.
+2. **Stol qo'shish**: joylashuv «Hovli», nechta yaratish 8, sig'imi 6.
+
+**Natija:** kassada «Hovli» zali va 8 ta tapchan chiqadi. Ofitsiant endi adashmaydi.
+
+### 2. VIP xonani bitta choy bilan band qilishdi
+
+Juma kuni 3 kishi VIP xonada bitta choynak choy bilan 3 soat o'tirdi. To'y uchun kelganlarga joy qolmadi.
+
+Xonaga **soatlik narx** 50 000 so'm yozasiz.
+
+**Natija:** 3 soat uchun hisobga 150 000 so'm xona haqi qo'shiladi. Buni mehmonga **oldindan** ayting.
+
+### 3. «Uyga ham ikkita osh qiling»
+
+Zalda o'tirib 200 000 so'mlik ovqat yedi, uyga 2 ta osh buyurtma qildi. Xizmat haqi 10%, saboy uchun aniq narx 2 000 so'm.
+
+**Natija:** zaldagi ovqatga 20 000 so'm, ikkita oshga 4 000 so'm qo'shiladi. Uyga ketadigan oshga 10% olinmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Stol qo'shdim, kassada ko'rinmayapti | Internet borligini tekshiring. Keyin zalda **Xizmat ko'rsatiladigan** belgisi yoqilganini ko'ring |
+| VIP xonada xizmat haqi juda ko'p chiqyapti | Filial va xona foizi qo'shiladi. Xona foizini kamaytiring |
+| Olib ketishga xizmat haqi qo'shilmadi | Shunday bo'lishi kerak. U faqat zalda o'tirganlarga |
+| Mehmon qayta to'lamayapti, lekin summa o'syapti | Soatlik narx yozilgan. Hisob cheki chiqarilgach, vaqt to'xtaydi |
+| **Zal rejasi dizayneri** (Дизайнер плана зала) nima? | Zalni chizish oynasi. Hozircha stollaringizga ulanmagan, stolni shu sahifadagidek qo'shing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Ishni boshlash", ru: "Запуск филиала", izoh: "birinchi zal va stollar", sahifa: "boshlash/ishni-boshlash" },
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "stol bo'yicha chekni topish", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Dashboard", ru: "Дашборд", izoh: "nechta stol band", sahifa: "kundalik/dashboard" },
+  { nomi: "Bronlar", ru: "Брони", izoh: "stolni oldindan band qilish", sahifa: "kundalik/bronlar" },
+]} />

@@ -1,0 +1,123 @@
+---
+title: Omborlar (Склады)
+description: Ombor ochish, mas'ul biriktirish va mahsulot qaysi ombordan ayrilishi
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Ombor** — mahsulot turadigan joy: oshxona ombori, shashlikxona ombori, muzlatgich xonasi. Har omborning **o'z qoldig'i** bo'ladi: go'sht oshxona omborida 20 kg, shashlikxonada 10 kg.
+
+Tizimda bitta ombor tayyor turadi. Yangi omborlar joriy filialga ochiladi.
+
+## Nechta ombor kerak?
+
+| Holat | Nechta |
+|---|---|
+| Kichik oshxona, hamma narsa bir joyda, bitta javobgar | **1 ta yetadi** |
+| Shashlikxona alohida, go'shtga shashlikchi javob beradi | 2 ta: oshxona va shashlikxona |
+| Katta umumiy ombor va kundalik oshxona zaxirasi | 2 ta: asosiy va oshxona |
+| Har javon va muzlatgich uchun | Kerak emas, 1 ta omborda yuriting |
+
+:::tip[Oddiy qoida]
+Alohida **javobgar** va alohida **sanoq** bo'lsa, alohida ombor oching. Aks holda ortiqcha ombor faqat ishni ko'paytiradi: mahsulotni bir joydan ikkinchisiga har safar hujjat bilan o'tkazish kerak bo'ladi.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Omborlar** (Товары и склады → Склады).
+
+![Omborlar ro'yxati](../../../assets/omborlar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish ...** (Добавить ...) | Yangi ombor ochadi |
+| 2 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 3 | **Qidiruv** (Поиск) | Nomi, kodi yoki mas'uli bo'yicha topadi |
+| 4 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan omborlar ham chiqadi |
+| 5 | Filtr qatori | Ustun ostiga yozsangiz, ro'yxat shu bo'yicha qisqaradi |
+| 6 | **Mas'ullar** (Ответственные) | Omborga javob beradigan xodimlar |
+| 7 | **Balans** (Баланс) | Ombordagi hamma mahsulotning umumiy qiymati |
+
+Omborni ochish uchun ikki marta bosing. **Tahrirlash** va **O'chirish** o'ng tugma menyusida:
+
+![O'ng tugma menyusi](../../../assets/omborlar/menyu.png)
+
+## Ombor ochish
+
+![Yangi ombor oynasi](../../../assets/omborlar/oyna.png)
+
+| Maydon | Nima yoziladi | Majburiymi |
+|---|---|---|
+| **Ombor nomi** (Название склада) | «Bar ombori» | Ha |
+| **Ombor kodi** (Код склада) | Qisqa raqam, faqat raqamlar | Yo'q |
+| **GLN kodi** (Код GLN) | Elektron hujjat almashishda ishlatiladigan xalqaro raqam. Bo'sh qoldiring, tizim o'zi to'ldiradi | Yo'q |
+| **Ombor tavsifi** (Описание склада) | Nima saqlanishi | Yo'q |
+| **Mas'ul xodimlar** (Список ответственных сотрудников) | Omborga javob beradigan xodimlar | Yo'q |
+| **Mas'ul rollar** (Список ответственных ролей) | Butun bir rol, masalan hamma barmenlar | Yo'q |
+
+:::note[Mas'ul — faqat belgi]
+Mas'ul qilib qo'yish xodimga huquq bermaydi va boshqalarni cheklamaydi. Kim omborni ko'rishi va o'zgartirishi **rol huquqlarida** belgilanadi.
+:::
+
+Yangi ombor bo'sh ochiladi. Mahsulot [nakladnoy](../../hujjatlar/nakladnoylar/) yoki [ko'chirish hujjati](../../hujjatlar/ichki-kochirish/) bilan tushadi.
+
+## Sotuvda qaysi ombordan ayriladi?
+
+Bitta ombor bo'lsa, hammasi shundan ayriladi, o'ylash shart emas.
+
+**Ikki va undan ko'p ombor bo'lsa,** tizimga qaysi taom qayerda tayyorlanishini aytish kerak. Bu [**Otdeleniyelar**](../otdeleniyelar/) (Отделения) sahifasida sozlanadi: shashlik shashlikxona omboridan, osh esa oshxona omboridan.
+
+Sozlanmasa, hamma sotuv bitta **standart** ombordan ketadi.
+
+:::caution[Ikkinchi omborni ochgandan keyin tekshiring]
+[«Otdeleniyelar»](../otdeleniyelar/) sahifasida **«Карта сохраняется, но пока не влияет на продажи»** degan xabar tursa, omborlarga ajratish sizda hali yoqilmagan. Bunda hamma sotuv eng birinchi ochilgan ombordan ayriladi. Yoqish uchun Biznex qo'llab-quvvatlash xizmatiga yozing.
+:::
+
+## O'chirish
+
+Faqat **ishlatilmagan** omborni o'chirish mumkin. Quyidagilar bo'lsa, tizim ruxsat bermaydi:
+
+- omborda qoldiq bor yoki ilgari harakat bo'lgan;
+- ombor otdeleniyega bog'langan;
+- ochiq qoralama hujjat bor.
+
+Ishlatilgan ombor kerak bo'lmay qolsa, mahsulotni [boshqa omborga ko'chiring](../../hujjatlar/ichki-kochirish/) va nomini «Eski bar (yopilgan)» deb o'zgartiring. Hisobotlar tarixi saqlanib qoladi.
+
+## Hayotiy misollar
+
+### 1. Hovlida shashlikxona ochildi
+
+Go'shtga endi shashlikchi javob beradi.
+
+1. «Shashlikxona ombori»ni oching va shashlikchini mas'ul qilib qo'ying.
+2. Go'sht va piyozni asosiy ombordan [**ko'chirish hujjati**](../../hujjatlar/ichki-kochirish/) bilan shashlikxonaga o'tkazing.
+3. [**Otdeleniyelar**](../otdeleniyelar/) da shashliklarni shu omborga bog'lang.
+
+**Natija:** shashlikxona qoldig'i alohida ko'rinadi. Go'sht kam chiqsa, savol kimga berilishi ma'lum.
+
+### 2. Rahbar pul qayerda turganini so'radi
+
+1. Omborlar ro'yxatini oching va **Balans** ustuniga qarang.
+
+**Natija:** qaysi omborda qancha so'mlik mahsulot yotgani bir qarashda ko'rinadi. Rasmda asosiy omborda 1 850 000 so'mlik mahsulot bor.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Ombor ishlatilmoqda — unda qoldiq yoki harakat bor» | Uni o'chirib bo'lmaydi. Nomini o'zgartirib qo'ying |
+| «Bu nomdagi ombor bu filialda allaqachon bor» | Boshqa nom yozing |
+| Shashlik sotdim, lekin go'sht oshxona omboridan ayrildi | Taomlar omborga bog'lanmagan. [**Otdeleniyelar**](../otdeleniyelar/) ni sozlang |
+| Boshqa filial ombori ko'rinmayapti | Har filial o'z omborini ko'radi. Tepadan filialni almashtiring |
+| **Qo'shish** kulrang | Omborni tahrirlash huquqingiz yo'q |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Otdeleniyelar", ru: "Отделения", izoh: "sotuv qaysi ombordan ayrilishini sozlash", sahifa: "omborlar/otdeleniyelar" },
+  { nomi: "Ichki ko'chirishlar", ru: "Внутренние перемещения", izoh: "mahsulotni ombordan omborga o'tkazish", sahifa: "hujjatlar/ichki-kochirish" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "har ombordagi mahsulotlar", sahifa: "hisobotlar/ombor-qoldiqlari" },
+  { nomi: "Konsepsiyalar", ru: "Концепции", izoh: "qoldiqni ajratmasdan, xarajatni yo'nalishga bo'lish", sahifa: "malumotnomalar/konsepsiyalar" },
+]} />

@@ -1,0 +1,260 @@
+---
+title: Nakladnoylar (Накладные)
+description: Mahsulotni omborga kirim qilish, kam kelgan tovar, yo'lkira va xatoni tuzatish
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Ertalab yetkazib beruvchi 2 karobka tuxum va 30 kg go'sht olib keldi. Buni tizimga yozmasangiz, omborda hech narsa ko'rinmaydi. **Nakladnoy** — shu yozuv: nima keldi, qancha, necha pulga, kimdan va qaysi omborga.
+
+Bitta nakladnoy birdaniga uchta ishni bajaradi:
+
+1. ombordagi **qoldiq** ko'payadi;
+2. mahsulot **tannarxi** yangilanadi;
+3. yetkazib beruvchiga **qarz** yoziladi.
+
+## Ikki xil nakladnoy
+
+| Turi | Qachon | Ro'yxatda |
+|---|---|---|
+| **Kirim nakladnoyi** (Приходная накладная) | Mahsulot sizga keldi. Har kuni ishlatiladi | Yashil → belgisi |
+| **Chiqim nakladnoyi** (Расходная накладная) | Mahsulotni kassadan tashqari sotdingiz: masalan, qo'shni kafega 10 kg guruch | Qizil ← belgisi |
+
+Kassadagi sotuv uchun nakladnoy yozilmaydi, u ombordan o'zi ayriladi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Nakladnoylar** (Товары и склады → Накладные).
+
+![Nakladnoylar ro'yxati](../../../assets/nakladnoylar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi kirim yoki chiqim nakladnoyi |
+| 2 | **Nusxa... / Ochish... / O'chirish** (Копия, Открыть, Удалить) | Tanlangan nakladnoy uchun |
+| 3 | **Amallar** (Действия) | O'tkazish, o'tkazishni bekor qilish, tiklash |
+| 4 | **Davr** (За период) | Qaysi kunlardagi nakladnoylar ko'rinishi |
+| 5 | Qidiruv | Raqam, yetkazib beruvchi yoki tovar nomi bo'yicha |
+| 6 | **O'tkazilgan** (Проведена) | Belgi bor — omborga kirgan. Belgi yo'q — hali qoralama |
+| 7 | **≠** belgisi | Diqqat: qog'ozdagi va haqiqiy miqdor har xil. [Batafsil](#-belgisi-nima-degani) |
+
+Nakladnoyni ochish uchun ustiga ikki marta bosing.
+
+**Ranglar:** qora — o'tkazilgan, ko'k — qoralama, chizilgan — o'chirilgan, kulrang — yopilgan davrda.
+
+### Hamma hujjatda bor tugmalar
+
+Qaytarish, akt va boshqa hujjatlar ro'yxatida ham xuddi shu tugmalar turadi. Shuning uchun ularni bir marta shu yerda tushuntiramiz.
+
+![Hujjatlar ro'yxatidagi umumiy tugmalar](../../../assets/nakladnoylar/umumiy.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan hujjatlar ham chizilgan holda chiqadi |
+| 2 | **Excel...** | Ro'yxatni Excel faylga yuklaydi |
+| 3 | **Avto yangilash** (Автообновление) | Boshqa xodim yozgan hujjat ro'yxatda o'zi paydo bo'ladi |
+| 4 | **O'zgarishlar tarixi** (история изменений) | Tanlangan hujjatning tarixi ro'yxat ostida ochiladi |
+| 5 | **O'zgarishlarni ko'rsatish** (Показать изменения) | O'sha tarix alohida oynada: **kim, qachon va nimani** o'zgartirgan |
+| 6 | **Ustunlar sozlamasi** (Настройки колонок) | Yangi ustun qo'shadi. Masalan, **Kim yaratdi** (Создал) |
+| 7 | Guruhlash joyi | Ustun nomini shu yerga sudrasangiz, ro'yxat shu bo'yicha yig'iladi: masalan, yetkazib beruvchi bo'yicha |
+| 8 | Filtr qatori | Ustun ostiga yozsangiz, faqat mos qatorlar qoladi |
+
+:::tip[«Bu narxni kim o'zgartirdi?»]
+Hujjatni tanlab, **O'zgarishlarni ko'rsatish** (5) ni bosing. Xodimdan so'rab yurish shart emas.
+:::
+
+### «≠» belgisi nima degani?
+
+![Ro'yxatdagi ≠ belgisi](../../../assets/nakladnoylar/belgi.png)
+
+Nakladnoyda **30 kg** go'sht yozilgan, tarozida esa **28 kg** chiqqan. Omborchi ikkala raqamni ham kiritgan, tizim farqni ko'rib, shu belgini qo'ygan.
+
+| Holat | Nima qilish kerak |
+|---|---|
+| **Kam keldi:** 30 o'rniga 28 | Farq o'zi yopilmaydi. [Tovar kam keldi](#tovar-kam-keldi) bo'limidagi qadamlarni bajaring |
+| **Ko'p keldi:** 30 o'rniga 32 | Yetkazib beruvchi bilan gaplashing. Ortig'iga ham to'lasangiz, nakladnoydagi miqdorni 32 ga tuzating |
+
+Belgi farqni yopganingizdan keyin ham **turaveradi**: u «shu kirimda muammo bo'lgan» degan eslatma. Yopilgan-yopilmaganini [Yetkazib beruvchiga qaytarish](../yetkazib-beruvchiga-qaytarish/) sahifasidan bilasiz.
+
+## Kirim qilish
+
+**Yaratish... → Kirim nakladnoyi...** (Создать → Приходная накладная) ni bosing.
+
+![Kirim nakladnoyi](../../../assets/nakladnoylar/kirim.png)
+
+1. **Yetkazib beruvchi** (Поставщик) ni tanlang.
+2. **Omborga kirim** (Оприходовать на склад) ga omborni tanlang.
+3. Jadvalda tovarni tanlang, miqdorini yozing. Narx oxirgi kirimdan o'zi chiqadi, o'zgargan bo'lsa tuzating. Keyingi tovar uchun pastdagi bo'sh qatorni ishlating.
+4. Yetkazib berish pulli bo'lsa, tepadagi **Yetkazish va to'lov** (Доставка и оплата) ga o'tib, summasini yozing. [Qayerga yozilishi pastda](#yetkazib-berish-va-boshqa-xarajatlar). Bepul bo'lsa, bu qadamni tashlab keting.
+5. **Umumiy summa** (Общая сумма) ni qog'ozdagi nakladnoy bilan solishtiring.
+6. **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+Raqam va vaqt o'zi qo'yiladi. **O'tkazish bilan** (с проведением) belgisi turgani uchun tovar darrov omborga kiradi.
+
+:::tip[Hali sanab bo'lmadingizmi?]
+**O'tkazish bilan** belgisini olib tashlab saqlang. Nakladnoy qoralama bo'lib turadi, omborga hech narsa kirmaydi. Keyin ochib, belgini qo'yib saqlaysiz.
+:::
+
+### Uchta miqdor ustuni
+
+| Ustun | Ma'nosi | Tuxum misolida |
+|---|---|---|
+| **Idishda** (В таре) | Nechta karobka yoki qop | 2 karobka |
+| **Birlikda** (В ед.) | Bu nechta dona yoki kg. Omborga shu kiradi | 60 dona |
+| **Haqiqiy** (Фактическое) | Sanaganda aslida qancha chiqdi | 60 dona |
+
+Karobkada kelgan tovar uchun avval **O'lchov birligi** (Ед. изм.) ustunidan «karobka»ni tanlang. Karobkada nechta borligi [tovar kartasida](../../malumotnomalar/tovarlar/) yoziladi.
+
+### Qo'shimcha maydonlar
+
+Hammasi ixtiyoriy:
+
+| Maydon | Qachon kerak |
+|---|---|
+| **Kiruvchi hujjat №** (Вход. документ №) | Yetkazib beruvchi qog'ozidagi raqam. Keyin solishtirish oson bo'ladi |
+| **Hisob-faktura, Yuk xati** (Счет-фактура, Товарно-транспортная накладная) | Buxgalteriya uchun |
+| **Xodimga hisoblash** (Зачесть сотруднику) | Xodim bozordan o'z puliga olib kelgan. Qarz yetkazib beruvchiga emas, xodimga yoziladi |
+| **Konsepsiya** (Концепция) | [Restoran ichida bir nechta yo'nalish](../../malumotnomalar/konsepsiyalar/) bo'lsa |
+
+## Tovar kam keldi
+
+Nakladnoyda 30 kg yozilgan, tarozida 28 kg chiqdi.
+
+1. **Birlikda** ustuniga qog'ozdagini yozing: 30.
+2. **Haqiqiy** ustuniga tarozidagini yozing: 28. Kataklar qizaradi.
+3. **Saqlash va yopish** ni bosing.
+
+:::caution[Ish hali tugamadi]
+Omborga baribir 30 kg kirdi va qarz ham 30 kg uchun yozildi. «Haqiqiy» ustuni farqni faqat eslab qoladi. Farqni yopish uchun davom eting.
+:::
+
+4. Nakladnoyni ro'yxatdan qayta oching.
+5. **Amallar** (Действия) dan birini tanlang:
+
+| Tugma | Qachon |
+|---|---|
+| **Miqdor farqiga qaytarma nakladnoy** (Возвратная накладная на разницу по количеству) | Aybdor yetkazib beruvchi. Qarzingiz 2 kg puliga kamayadi |
+| **Miqdor farqiga hisobdan chiqarish dalolatnomasi** (Акт списания на разницу по количеству) | Zarar sizniki: farqqa [hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/) ochiladi. Qarz o'zgarmaydi |
+
+6. Tayyor to'ldirilgan hujjat ochiladi. **Saqlash va yopish** ni bosing.
+
+![Farqqa tuzilgan qaytarma nakladnoy](../../../assets/nakladnoylar/farq.png)
+
+**Natija:** omborda 28 kg qoladi, yetkazib beruvchiga qarz 190 000 so'mga kamayadi.
+
+## Yetkazib berish va boshqa xarajatlar
+
+Yetkazib beruvchi tovardan tashqari yo'lkira uchun 90 000 so'm oldi. Bu ham mahsulotning narxi, chunki usiz tovar sizga kelmasdi.
+
+**Qayerga yoziladi:**
+
+1. Nakladnoy oynasining tepasida ikkita bo'lim bor. **Yetkazish va to'lov** (Доставка и оплата) ni bosing.
+2. **Qo'shimcha xarajatlar** (Доп. расходы) maydoniga 90000 yozing.
+3. Yonida **summa bo'yicha** (по сумме) degan yozuv chiqadi: xarajat qimmatroq tovarga ko'proq tushadi.
+4. **Umumiy summa** 90 000 ga oshganini ko'ring va saqlang.
+
+![Qo'shimcha xarajatlar maydoni](../../../assets/nakladnoylar/xarajat.png)
+
+Maydon bitta. Yo'lkira 90 000, yuk tushirish 20 000 bo'lsa, qo'shib **110000** yozing. Nimaligini **Izoh** (Комментарий) ga yozib qo'ying, u birinchi bo'limda.
+
+Saqlagandan keyin tizim xarajatni tovarlarga bo'lib beradi:
+
+![Yo'lkira tovarlarga taqsimlandi](../../../assets/nakladnoylar/yolkira.png)
+
+| Tovar | Narxi | Yo'lkira ulushi | Tannarxi |
+|---|---|---|---|
+| Tuxum | 1 500 | 2 755 / 60 dona | 1 545,92 so'm |
+| Mol go'shti | 95 000 | 87 245 / 30 kg | 97 908,16 so'm |
+
+Taqsimlash usulini nakladnoydagi **Amallar** (Действия) dan almashtirasiz: summa bo'yicha, miqdor bo'yicha yoki taqsimlamaslik.
+
+:::caution[Faqat yetkazib beruvchiga to'lanadigan xarajatni yozing]
+Bu summa yetkazib beruvchiga **qarzga ham qo'shiladi**. Haydovchiga pulni o'zingiz alohida bergan bo'lsangiz, bu yerga yozmang, aks holda ikki marta to'laysiz.
+:::
+
+:::note[Saqlagandan keyin narxlar qizarib qoldimi?]
+Yo'lkirali nakladnoyni qayta ochganda narx kataklari qizil ko'rinishi mumkin. Bu xato emas: tizim narxni yo'lkira qo'shilgan tannarx bilan solishtiryapti. E'tibor bermang.
+:::
+
+Shu bo'limda **To'lov muddati** (Срок оплаты) ham bor. U [yetkazib beruvchi](../../omborlar/yetkazib-beruvchilar/) kartasidagi kunlardan o'zi hisoblanadi.
+
+## Bitta mashina, ikkita ombor
+
+Go'sht yetkazuvchi 30 kg oshxonaga, 20 kg shashlikxonaga olib keldi. Ikkita nakladnoy yozish shart emas:
+
+1. **Omborga kirim** (Оприходовать на склад) ga asosiy omborni tanlang.
+2. Shu maydon **oldidagi belgini** olib tashlang.
+3. Go'shtni ikkita qatorga yozing: 30 kg va 20 kg.
+4. Jadvalni **o'ngga suring**, **Kirim ombori** (Оприходовать на склад) ustuni chiqadi. Ikkinchi qatorga shashlikxona omborini tanlang.
+
+## Xatoni tuzatish
+
+| Nima bo'ldi | Nima qilasiz |
+|---|---|
+| Miqdor yoki narxni xato yozdim | Nakladnoyni oching, **O'zgartirish** (Изменить) ni bosing, tuzatib saqlang. Qoldiq va tannarx qayta hisoblanadi |
+| Bu nakladnoy umuman kerak emas | Tanlab, **O'chirish** (Удалить) ni bosing. Tovar ombordan qaytib chiqadi |
+| Adashib o'chirdim | **O'chirilganlarni ko'rsatish** ni belgilang, nakladnoyni tanlang, **Amallar → Tiklash** (Действия → Восстановить) |
+| Vaqtincha hisobdan chiqarib turaman | **Amallar → O'tkazishni bekor qilish** (Отменить проведение). Nakladnoy qoralamaga aylanadi |
+
+:::caution[«Qoldiq minusga tushadi» degan ogohlantirish]
+30 kg go'sht kirim qilindi, 25 kg i ishlatib bo'lindi. Endi shu nakladnoyni o'chirsangiz, omborda −25 kg qoladi. Tizim buni oldindan aytadi: qaysi mahsulot qanchadan qanchaga tushishini ko'rsatadi. Ogohlantirish chiqsa, **o'chirmang**, xato miqdor yoki narxni tuzating.
+
+Minusga o'tkazish huquqi yo'q xodimga tizim bunga umuman ruxsat bermaydi.
+:::
+
+Eski kun tuzatilsa, o'sha kundan keyingi tannarxlar ham yangilanadi. [Yopilgan davr](../../omborlar/hisob-sozlamalari/#davrni-yopish)dagi nakladnoyni tuzatib bo'lmaydi.
+
+## Foydali amallar
+
+Nakladnoy ustida sichqonchaning **o'ng tugmasini** bosing:
+
+| Amal | Nima uchun |
+|---|---|
+| **Nusxa...** (Копия...) | Har hafta bir xil mahsulot kelsa, eskisidan nusxa olib, miqdorni o'zgartirasiz |
+| **Ichki ko'chirishga nusxalash** (Копировать во внутреннее перемещение) | Kelgan tovarni darrov [boshqa omborga o'tkazish](../ichki-kochirish/) |
+| **Chiqim nakladnoyiga nusxalash** (Копировать в расходную накладную) | Kelgan tovarni shu holicha sotib yuborish |
+| **Nakladnoyni to'lash** (Оплатить накладную) | To'laganingizni qayd etish. Pul o'tkazilmaydi, faqat yozib qo'yiladi |
+| **Chop etish** (Печать) | Qog'ozga chiqarish |
+
+Nakladnoy ichidagi **Amallar** da yana ikkitasi foydali: **Excel/PDF/Word** ga saqlash va **Qayta baholash** (Переоценка) — kassada sotiladigan tovar qimmatlashgan bo'lsa, sotuv narxini shu yerdan yangilash.
+
+**ТСД**, **ТОРГ-12**, **М-4** kabi kulrang tugmalar hozircha ishlamaydi.
+
+## Chiqim nakladnoyi
+
+Mahsulotni kassadan tashqari, boshqa korxonaga sotganda yoziladi.
+
+1. **Yaratish... → Chiqim nakladnoyi...** ni bosing.
+2. **Xaridor** (Покупатель) va **Qaysi ombordan chiqarilsin** (Отгрузить со склада) ni tanlang.
+3. Tovar, miqdor va sotuv narxini yozing. Narxni **Amallar** dan ham hisoblatish mumkin: ustama bo'yicha yoki tannarx bo'yicha.
+4. **Saqlash va yopish** ni bosing.
+
+Xaridor ro'yxatda bo'lmasa, uni avval [Yetkazib beruvchilar](../../omborlar/yetkazib-beruvchilar/) sahifasida oching: tizimda hamma korxona bitta ro'yxatda turadi.
+
+Pastdagi **Umumiy summa** bu yerda **tannarx**, sotuv puli emas. 10 kg guruch 12 000 dan sotilsa, jadvalda 120 000, pastda esa 80 000 turadi. Xaridorning qarzi 120 000 bo'ladi.
+
+Tovar qaytib kelsa, [Xaridordan qaytarish](../xaridordan-qaytarish/) ni yozing.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| **Saqlash** tugmasi kulrang | Pastdagi sariq yozuvni o'qing, nima yetishmasligi yozilgan: ombor tanlanmagan, miqdor yozilmagan |
+| Nakladnoy yozdim, qoldiq ko'paymadi | U qoralama (ko'k). Ochib, **O'tkazish bilan** belgisini qo'yib saqlang |
+| Kecha yozgan nakladnoyim ko'rinmayapti | **Davr** ni tekshiring. Sanasi boshqa kunga qo'yilgan bo'lishi mumkin |
+| Farq uchun hujjat tugmalari kulrang | Yangi nakladnoyni saqlab yopgandan keyin, ro'yxatdan qayta oching |
+| Jadvalda ko'p qator sig'mayapti | Jadval ostidagi kichik chiziqchani pastga torting, jadval cho'ziladi. Ikki marta bossangiz, avvalgi holiga qaytadi |
+| Narx katagi qizil | Narx kelishilganidan farq qiladi. Sichqonchani ustiga olib boring, kelishilgan narx chiqadi |
+| «Hujjat sanasi kelajakda» | Sanani tekshiring, yil xato yozilgan bo'lishi mumkin |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "karobkada nechta borligi shu yerda yoziladi", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "qarz va to'lovlar", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Yetkazib beruvchiga qaytarish", ru: "Возвраты поставщикам", izoh: "buzilgan yoki kam kelgan tovar", sahifa: "hujjatlar/yetkazib-beruvchiga-qaytarish" },
+  { nomi: "Ichki ko'chirishlar", ru: "Внутренние перемещения", izoh: "ombordan omborga o'tkazish", sahifa: "hujjatlar/ichki-kochirish" },
+  { nomi: "Ichki narxlar ro'yxati", ru: "Внутренний прайс-лист", izoh: "qimmat xariddan ogohlantirish", sahifa: "narxlar/ichki-narxlar-royxati" },
+]} />

@@ -1,0 +1,182 @@
+---
+title: Ajratish aktlari (Акты разбора)
+description: Bitta mahsulotni bir nechta qismga bo'lish va pulini qismlarga taqsimlash
+sidebar:
+  order: 10
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Qassobdan 10 kg suyakli mol go'shti keldi. Oshpaz uni bo'lakladi: lahm qovurmaga, suyak sho'rvaga, charvi oshga ketadi. Omborda esa hali ham bitta yozuv turibdi: «Mol go'shti, 10 kg».
+
+**Ajratish akti** — «mana buni mana shu qismlarga bo'ldim» degan yozuv. Shundan keyin har qism omborda alohida turadi va **o'z narxiga** ega bo'ladi.
+
+## Sizga kerakmi?
+
+| Holat | Nima qilasiz |
+|---|---|
+| Go'sht, tovuq yoki baliqni bo'laklaysiz va qismlari **har xil taomga** ketadi | Ajratish akti |
+| Sabzini archdingiz, po'chog'i tashlandi | Akt kerak emas. Chiqindi [texkartada](../../malumotnomalar/taomlar/#texnologik-karta-retsept) yoziladi |
+| Bir nechta mahsulotdan **bitta** narsa qildingiz | [Qayta ishlash akti](../qayta-ishlash-aktlari/) yoki [tayyorlash akti](../tayyorlash-aktlari/) |
+
+:::tip[Taom texkartasida nima turishi kerak]
+Go'shtni ajratsangiz, [qovurma texkartasiga](../../malumotnomalar/taomlar/#texnologik-karta-retsept) «Mol go'shti»ni emas, **«Lahm go'sht»ni** yozing. Aks holda lahm omborda yig'ilib boradi, butun go'sht esa ikki marta kamayadi: bir marta aktda, bir marta sotuvda.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Ajratish aktlari** (Товары и склады → Акты разбора).
+
+![Ajratish aktlari ro'yxati](../../../assets/ajratish/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi akt |
+| 2 | **Davr** (За период) | Qaysi kunlardagi aktlar |
+| 3 | **Qo'shimcha ma'lumot** (Доп. информация) | Birinchi turgani bo'lingan mahsulot, qolganlari undan chiqqan qismlar |
+| 4 | **Summa** (Сумма) | Bo'lingan mahsulotning tannarxi |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+## Akt yozish
+
+**Boshlashdan oldin:** har qism uchun alohida tovar kerak. [Tovarlar](../../malumotnomalar/tovarlar/) sahifasida «Lahm go'sht», «Suyak» va «Charvi»ni oching, o'lchovi kg.
+
+![To'ldirilgan ajratish akti](../../../assets/ajratish/akt.png)
+
+1. **Yaratish...** (Создать...) ni bosing.
+2. **Ombordan** (Со склада) va **Omborga** (На склад) ni tanlang. Qismlar o'sha joyda qolsa, ikkalasi bitta ombor.
+3. **Yuqoridagi jadvalga** bo'linadigan mahsulotni yozing: Mol go'shti, 10 kg. U faqat bitta bo'ladi.
+4. **Pastdagi jadvalga** (Ингредиенты) chiqqan qismlarni yozing: Lahm 7 kg, Suyak 2 kg, Charvi 0,8 kg. Tortib yozing.
+5. Har qismga **tannarx ulushini** (Процент себестоимости, %) qo'ying: 90, 4, 6.
+6. Ulushlar yig'indisi **100,00** bo'lganini tekshiring va **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+**Natija:** 979 082 so'mlik go'sht qismlarga bo'lindi:
+
+| Qism | Miqdor | Ulush | Jami | 1 kg narxi |
+|---|---|---|---|---|
+| Lahm go'sht | 7 kg | 90% | 881 173 so'm | **125 882 so'm** |
+| Suyak | 2 kg | 4% | 39 163 so'm | **19 582 so'm** |
+| Charvi | 0,8 kg | 6% | 58 745 so'm | **73 431 so'm** |
+
+Go'shtning o'zi kilosi 97 908 so'm edi. Endi ko'rinib turibdi: qovurmaga tushayotgan toza lahm aslida **125 882 so'm** ekan.
+
+## Tannarx ulushi nima?
+
+Butun go'shtga bitta summa to'langan. Tizim uning qanchasi lahmga, qanchasi suyakka tegishli ekanini bilmaydi. **Ulush** — shu summaning necha foizi qaysi qismga tushishi.
+
+Vaznga qarab bo'lmang: suyak 2 kg bo'lgani bilan lahmdek qimmat emas.
+
+### Ulushni qanday topaman?
+
+Har qism bozorda qancha turishini oling va hisoblang:
+
+| Qism | Bozor narxi | Hammasi | Ulush |
+|---|---|---|---|
+| Lahm, 7 kg | 130 000 | 910 000 | 910 000 ÷ 1 010 000 ≈ **90%** |
+| Suyak, 2 kg | 20 000 | 40 000 | 40 000 ÷ 1 010 000 ≈ **4%** |
+| Charvi, 0,8 kg | 75 000 | 60 000 | 60 000 ÷ 1 010 000 ≈ **6%** |
+| | | **1 010 000** | **100%** |
+
+Buni bir marta hisoblaysiz. Keyingi safar bir xil go'sht kelsa, eski aktni tanlab, **Nusxa...** (Копия...) ni bosing va faqat vaznlarni o'zgartiring.
+
+### Yig'indi 100% bo'lmasa
+
+![Ulushlar 100% bo'lmaganda ogohlantirish](../../../assets/ajratish/yuz-foiz.png)
+
+Yig'indi qizil bo'ladi, pastda «Tannarx ulushlari yig'indisi 100% bo'lishi kerak» (Сумма процентов себестоимости должна составлять 100%) chiqadi va saqlab bo'lmaydi. Aks holda pulning bir qismi yo'qolib qolardi.
+
+### Foiz o'rniga narx yozsam?
+
+Mumkin. Masalan, suyakni doim 10 000 so'mdan hisoblaysiz. **Birlik tannarxi** (Себестоимость ед.) katagiga 10 000 yozing, tizim ulushni o'zi topadi: 2,04%. Endi qolgan ulushlarni 100% ga to'g'rilang: masalan, lahmni 91,96% qiling.
+
+Foizga qaytish uchun yozgan narxingizni o'chiring.
+
+## Vazn farqi
+
+Jadval tagidagi **Vazn farqi** (Разница в весе) — yo'qolgan vazn. Bizda 10 kg kirdi, 9,8 kg chiqdi, farq **0,2 kg**: pay, qon, kesishdagi yo'qotish.
+
+- Uni alohida [hisobdan chiqarish](../hisobdan-chiqarish-aktlari/) **shart emas**: puli qismlarning ichiga kirib bo'lgan.
+- Farq katta bo'lsa, masalan 2 kg, bironta qismni yozishni unutgansiz yoki go'sht yo'qolgan.
+- **Minus** chiqsa, qismlar butunidan og'ir bo'lib qolgan. Vaznlarni qayta tekshiring.
+
+:::note
+[Qayta ishlash aktida](../qayta-ishlash-aktlari/) teskari: u yerda yo'qotish minus bilan ko'rsatiladi.
+:::
+
+## Texkartadan to'ldirish
+
+Bo'linadigan mahsulotning [texkartasi](../../malumotnomalar/taomlar/#texnologik-karta-retsept) bo'lsa, qismlarni qo'lda yozmasa ham bo'ladi. Yuqoriga mahsulot va miqdorni kiriting, keyin **Amallar** (Действия) ni oching:
+
+| Amal | Nima qo'yadi |
+|---|---|
+| **...miqdorni texkartaning birinchi darajasi bo'yicha** (Заполнить количество по первому уровню ТК) | Texkartada bevosita yozilgan mahsulotlar va miqdori. Ulushni o'zingiz yozasiz |
+| **...miqdor va tannarxni...** (Заполнить количество и себестоимость по первому уровню ТК) | Xuddi shu, ulushlari bilan. Qismlarning narxi hali noma'lum bo'lsa, ulushni vaznga qarab qo'yadi va ogohlantiradi: unda ulushlarni qo'lda to'g'rilang |
+| **...hisobdan chiqarish usuli bilan** (по ТК с учетом метода списания), 2 ta | Ichida yarim tayyor mahsulot bo'lsa, u ham [o'z sozlamasiga](../../malumotnomalar/yarim-tayyor-mahsulotlar/#qaysi-usulni-tanlash-kerak) qarab mahsulotlarga yoyiladi |
+
+![Qiyma texkartadan to'ldirilgan](../../../assets/ajratish/texkartadan.png)
+
+:::caution[Miqdorlarni albatta tekshiring]
+Texkartadan **tozalanmagan** vazn olinadi. Rasmda 2 kg qiyma 1,71 kg go'sht va 0,51 kg piyozga «qaytgan», jami 2,22 kg. Tashlab yuborilgan po'choq qaytib kelmaydi, shuning uchun miqdorlarni qo'lda to'g'rilang.
+
+Qiyma, sous kabi aralashtirilgan narsani umuman ajratib bo'lmaydi. Bu tugmalar to'plam kabi yig'ilgan mahsulotlar uchun qulay (3-misol).
+:::
+
+## Hayotiy misollar
+
+### 1. Butun tovuq
+
+Shashlikxonaga 10 ta tovuq keldi, 450 000 so'm. Oshpaz bo'lakladi:
+
+| Qism | Miqdor | Ulush | 1 kg narxi |
+|---|---|---|---|
+| File | 4 kg | 44% | 49 500 so'm |
+| Son | 6 kg | 42% | 31 500 so'm |
+| Qanot | 2 kg | 12% | 27 000 so'm |
+| Suyak | 3 kg | 2% | 3 000 so'm |
+
+**Natija:** qanot shashlikning tannarxi butun tovuq narxidan emas, qanotning o'zidan hisoblanadi. File tugab, son ortib qolsa, omborda darrov ko'rinadi.
+
+Bu yerda vazn farqiga qaramang: tovuq donada, qismlari kiloda.
+
+### 2. Qassob halolmi?
+
+Bir xil go'shtni ikki qassobdan olasiz. Har kelganda ajratish akti yozasiz:
+
+- Karim aka: 10 kg dan **7 kg** lahm chiqdi
+- Bozordagi qassob: kilosi 5 000 so'm arzon, lekin **6 kg** lahm chiqdi
+
+Karim akaning go'shti 100 000 so'mdan, bozorniki 95 000 so'mdan bo'lsin. Lahm ulushi ikkalasida 90%.
+
+**Natija:** Karim akada 1 kg lahm 900 000 ÷ 7 ≈ **128 571 so'm**, bozorda 855 000 ÷ 6 = **142 500 so'm**. Arzon go'sht qimmatga tushayotgan ekan.
+
+### 3. Sotilmagan bayram to'plami
+
+Hayit uchun 20 ta shirinlik to'plami yig'ildi: har birida 2 ta paxlava, 3 ta pechenye va quti. 5 tasi sotilmadi.
+
+1. Yuqoriga «Bayram to'plami», 5 dona yozing.
+2. **Amallar → Miqdor va tannarxni texkartaning birinchi darajasi bo'yicha to'ldirish** ni bosing.
+3. Ombordagi qutilar ezilgan bo'lsa, o'sha qatorni o'chiring va ulushlarni 100% ga to'g'rilang.
+
+**Natija:** 10 ta paxlava va 15 ta pechenye omborga qaytdi, ularni donalab sotsa bo'ladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Saqlash tugmasi kulrang | Pastdagi sariq yozuvni o'qing: ko'pincha ombor tanlanmagan yoki ulushlar 100% emas |
+| Yuqoriga ikkinchi mahsulot yozib bo'lmayapti | Bitta akt — bitta mahsulot. Ikkinchisiga alohida akt yozing |
+| «Bir tovar ham manba, ham qism bo'la olmaydi» | Yuqorida ham, pastda ham bitta mahsulot turibdi. Qismni boshqa nomda oching, masalan «Lahm go'sht» |
+| «Mahsulotning tannarxi noma'lum» | Narxni qo'lda yozgansiz, lekin go'sht hali kirim qilinmagan. Avval [nakladnoy](../nakladnoylar/) yozing |
+| «Amaldagi texkartasi yo'q» | Texkartadan to'ldirish faqat texkartasi bor mahsulotda ishlaydi. Qismlarni qo'lda yozing |
+| Suyakni tashlab yuboramiz, uni yozaymi? | Yozmasangiz ham bo'ladi, puli qolgan qismlarga o'tadi va vazn farqi kattaroq chiqadi |
+| Suyakka 0% qo'ysam? | Tavsiya qilmaymiz: suyakli sho'rva tannarxi kam ko'rinadi. Kichik bo'lsa ham haqiqiy ulush bering |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "butun go'shtni kirim qilish", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Qayta ishlash aktlari", ru: "Акты переработки", izoh: "ko'p mahsulotdan bitta qilish", sahifa: "hujjatlar/qayta-ishlash-aktlari" },
+  { nomi: "Tayyorlash aktlari", ru: "Акты приготовления", izoh: "texkarta bo'yicha tayyorlash", sahifa: "hujjatlar/tayyorlash-aktlari" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "qismlar uchun yangi tovar ochish", sahifa: "malumotnomalar/tovarlar" },
+]} />

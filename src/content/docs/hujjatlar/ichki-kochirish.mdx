@@ -1,0 +1,112 @@
+---
+title: Ichki ko'chirishlar (Внутренние перемещения)
+description: Mahsulotni bir ombordan boshqasiga o'tkazish
+sidebar:
+  order: 7
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Ertalab omborchi asosiy ombordan shashlikchiga 10 kg go'sht berdi. Go'sht restorandan chiqib ketmadi, faqat **boshqa joyga o'tdi**. Buni yozmasangiz:
+
+- shashlikxona omborida go'sht **minusga** tushadi, chunki shashlik sotilyapti, kirim esa yo'q;
+- asosiy omborda 10 kg **kamomad** chiqadi.
+
+**Ichki ko'chirish** — «shu ombordan olib, unisiga qo'ydim» degan yozuv.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Bitta omboringiz bor | Yo'q |
+| Bar, shashlikxona yoki nonvoyxonaning o'z ombori bor | Ha, deyarli har kuni |
+| Mahsulotni **boshqa filialga** yuborasiz | Bu sahifa emas. Yon paneldagi **Filiallararo ko'chirish** (Перемещение между филиалами) kerak |
+
+Omborlar [Omborlar](../../omborlar/omborlar/) sahifasida ochiladi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Ichki ko'chirishlar** (Товары и склады → Внутренние перемещения).
+
+![Ichki ko'chirishlar ro'yxati](../../../assets/kochirish/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi ko'chirish |
+| 2 | **Nusxa...** (Копия...) | Kechagi ko'chirishdan nusxa olish |
+| 3 | **Davr** (За период) | Qaysi kunlardagi ko'chirishlar |
+| 4 | **Ombordan** (Со склада) | Mahsulot qayerdan olingan |
+| 5 | **Omborga** (На склад) | Qayerga berilgan |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+## Ko'chirish
+
+![Yangi ichki ko'chirish](../../../assets/kochirish/oyna.png)
+
+1. **Yaratish...** (Создать...) ni bosing.
+2. **Ombordan** (Со склада): asosiy ombor.
+3. **Omborga** (На склад): shashlikxona ombori.
+4. Mahsulotni tanlab, **Miqdori** (Количество) ga 10 yozing.
+5. **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+**Natija:** asosiy omborda go'sht 10 kg kamaydi, shashlikxonada 10 kg ko'paydi. Tannarx o'zgarmaydi: go'sht qancha turgan bo'lsa, o'sha qiymatda o'tadi. Restoranning umumiy puli ham o'zgarmaydi.
+
+### Yetarmikan?
+
+Jadvalni **o'ngga suring**. Oxirgi ikki ustunda ikkala ombordagi qoldiq turadi:
+
+![Ikki ombordagi qoldiq](../../../assets/kochirish/qoldiq.png)
+
+Rasmda asosiy omborda 28 kg bor, shashlikxonada 0. Omborda borligidan ko'p yozsangiz, qator qizaradi.
+
+## Kirimdan to'g'ridan-to'g'ri
+
+Kelgan mahsulotning hammasi boshqa omborga o'tsa, qaytadan yozib o'tirmang:
+
+1. [Nakladnoylar](../nakladnoylar/) sahifasida kirimni tanlab, ustida sichqonchaning **o'ng tugmasini** bosing.
+2. **Ichki ko'chirishga nusxalash** (Копировать во внутреннее перемещение) ni tanlang.
+3. Mahsulot va miqdorlar tayyor turadi. Faqat **Omborga** ni tanlab, saqlang.
+
+Mahsulot kelgan zahoti ikki omborga bo'linsa, ko'chirish ham kerak emas: nakladnoyning o'zida [har qatorga alohida ombor](../nakladnoylar/#bitta-mashina-ikkita-ombor) tanlanadi.
+
+## Hayotiy misollar
+
+### 1. Shashlikxonaga har kuni ertalab beriladi
+
+Omborchi har kuni 15 kg go'sht, 3 kg piyoz beradi.
+
+1. Bir marta to'liq yozing.
+2. Ertasiga ro'yxatdan kechagisini tanlab, **Nusxa...** (Копия...) ni bosing.
+3. Miqdorlarni bugungisiga to'g'rilab saqlang.
+
+**Natija:** bir daqiqada tayyor. Kechqurun shashlikxonada go'sht kam chiqsa, savol shashlikchiga beriladi, omborchiga emas.
+
+### 2. Kechqurun ortgani qaytdi
+
+Shashlikxonada 4 kg go'sht qoldi, muzlatgich uchun asosiy omborga qaytarildi.
+
+Yangi ko'chirish yozing, faqat **teskari**: shashlikxona omboridan asosiy omborga, 4 kg.
+
+:::caution[Ertalabki ko'chirishni kamaytirib qo'ymang]
+15 kg ni 11 kg qilib tuzatish osonroq tuyuladi. Lekin unda ertalab aslida qancha berilgani yo'qoladi va kamomadni topib bo'lmaydi. Berish va qaytarish alohida yozilsin.
+:::
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Jo'natuvchi va qabul qiluvchi ombor har xil bo'lishi kerak» | Ikkala maydonda bitta ombor tanlangan |
+| Ro'yxatda faqat bitta ombor bor | Ikkinchisini [Omborlar](../../omborlar/omborlar/) sahifasida oching |
+| Ko'chirdim, lekin shashlik baribir asosiy ombordan ayrilyapti | [Otdeleniyelar](../../omborlar/otdeleniyelar/) sozlanmagan |
+| Adashib boshqa omborga o'tkazdim | Hujjatni ochib, **O'zgartirish** (Изменить) bilan omborni tuzating |
+| Vaqt muhimmi? | Ha. Mahsulot sotilishidan **oldin** ko'chirilgan bo'lsin. Kechqurun yozsangiz, vaqtini ertalabkiga to'g'rilang |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Omborlar", ru: "Склады", izoh: "yangi ombor ochish", sahifa: "omborlar/omborlar" },
+  { nomi: "Otdeleniyelar", ru: "Отделения", izoh: "taom qaysi ombordan ayrilishi", sahifa: "omborlar/otdeleniyelar" },
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "kirimni darrov ko'chirish", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Inventarizatsiyalar", ru: "Инвентаризации", izoh: "har omborni alohida sanash", sahifa: "hujjatlar/inventarizatsiyalar" },
+]} />

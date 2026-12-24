@@ -1,0 +1,161 @@
+---
+title: O'lchov birliklari (Единицы измерения)
+description: Kilogramm, litr, dona va o'z birliklaringiz ro'yxati, asosiy va kasr belgilari
+sidebar:
+  order: 10
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**O'lchov birligi** — mahsulotni nimada o'lchashimiz: guruch kilogrammda, yog' litrda, tuxum donada.
+
+Bu sahifada shu birliklarning ro'yxati turadi. Ombordagi qoldiq, kirim va retseptlar shulardan foydalanadi.
+
+## Sizga kerakmi?
+
+Eng kerakli 11 ta birlik tayyor turadi, ko'p oshxonalarga shu yetadi. Bu sahifaga ikki holatda kirasiz:
+
+- ro'yxatda yo'q birlik kerak bo'lsa: banka, bog'lam, rulon;
+- yangi tovarga kilogramm emas, boshqa birlik o'zi qo'yilishini istasangiz.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → O'lchov birliklari** (Товары и склады → Единицы измерения).
+
+![O'lchov birliklari ro'yxati](../../../assets/olchov-birliklari/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi birlik qo'shadi |
+| 2 | **Amallar** (Действия) | Tahrirlash, o'chirish, tiklash va Excel'ga yuklash |
+| 3 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan birliklar ham chiqadi |
+| 4 | **Asosiy** (Основная) | Yangi tovarga o'zi qo'yiladigan birlik. [Pastda](#asosiy-belgisi) |
+| 5 | **Kod** (Код) | Birlikning rasmiy raqami |
+| 6 | **Kasr** (Дробное) | 1,5 kabi miqdor yozish mumkinmi. [Pastda](#kasr-belgisi) |
+
+### Tayyor birliklar
+
+| Ekranda | O'zbekcha | Kasr | Odatda nima uchun |
+|---|---|---|---|
+| грамм (г) | gramm | Ha | Ziravorlar |
+| килограмм (кг) | kilogramm | Ha | Go'sht, guruch, sabzavot |
+| литр (л) | litr | Ha | Yog', sut |
+| миллилитр (мл) | millilitr | Ha | Sirop, sous |
+| штука (шт) | dona | Yo'q | Tuxum, non, shisha ichimlik |
+| порция (порц) | porsiya | Yo'q | Taomlar |
+| мешок | qop | Yo'q | Un, shakar qopi |
+| коробка | quti | Yo'q | Qutidagi mahsulot |
+| упаковка | pachka | Yo'q | Choy, makaron |
+| ящик | yashik | Yo'q | Ichimlik, meva |
+| контейнер | idish | Yo'q | Idishdagi mahsulot |
+
+Bu birliklarni o'chirib bo'lmaydi, lekin nomini o'zbekchaga o'zgartirish mumkin.
+
+## Birlik qo'shish
+
+![Yangi birlik oynasi](../../../assets/olchov-birliklari/oyna.png)
+
+| Maydon | Nima yoziladi | Majburiymi |
+|---|---|---|
+| **Nomi** (Название) | To'liq nomi: «Banka» | Ha |
+| **Qisqa nomi** (Краткое название) | Jadval va hujjatlarda chiqadigan nom: «banka» | Ha |
+| **Kod** (Код) | Birlikning rasmiy raqami, faqat raqamlar. Bilmasangiz, bo'sh qoldiring | Yo'q |
+| **Asosiy** (Основная) | Yangi tovarga o'zi qo'yilsinmi | Yo'q |
+| **Kasr miqdor** (Дробное количество) | 1,5 kabi yozish mumkinmi. Boshida belgilangan turadi | Yo'q |
+
+:::tip
+«Banka», «rulon» kabi bo'linmaydigan narsalarda **Kasr miqdor** belgisini olib tashlang.
+:::
+
+## Belgilar nimaga ta'sir qiladi
+
+### Asosiy belgisi
+
+Yangi tovar ochganingizda shu birlik o'zi qo'yiladi. Boshida bu kilogramm.
+
+- Asosiy birlik doim **bitta** bo'ladi. Boshqasini belgilasangiz, eskisidan belgi o'zi olinadi.
+- Belgini shunchaki olib tashlab bo'lmaydi, boshqa birlikni asosiy qilish kerak.
+- Avval yaratilgan tovarlar o'zgarmaydi.
+
+### Kasr belgisi
+
+| | Belgi bor | Belgi yo'q |
+|---|---|---|
+| Miqdor | 1,5 kg mumkin | Faqat butun son: 1, 2, 3 |
+| Misol | kg, litr | dona, qop, banka |
+
+Belgi yo'q bo'lsa, tizim xatodan saqlaydi: kirimda 2,5 qop yoki retseptda 0,5 dona yozishga yo'l qo'ymaydi.
+
+:::caution[Tuxum va shunga o'xshash mahsulotlar]
+10 ta manti uchun 1 ta tuxum ketsa, retseptni 1 porsiyaga emas, **10 porsiyaga** yozing. Aks holda 0,1 dona chiqadi va tizim uni qabul qilmaydi.
+:::
+
+## Birlik va qadoq farqi
+
+Bu ikkisini ko'p adashtirishadi:
+
+| | O'lchov birligi | Qadoq (Фасовка) |
+|---|---|---|
+| Nima | Nimada o'lchaymiz | Bitta idishda qancha bor |
+| Misol | kg, banka | «Banka 0,8 kg» |
+| Qayerda | Shu sahifada, hamma tovar uchun | Tovar kartasida, faqat shu tovar uchun |
+
+Tomat pastasi 0,8 kg lik bankada keladi. Ombor hisobi kilogrammda yuritiladi, banka esa qadoq bo'ladi:
+
+![Tovar kartasidagi qadoq](../../../assets/olchov-birliklari/qadoq.png)
+
+1. [Tovarlar](../tovarlar/) da «Tomat pastasi»ni oching.
+2. **O'lchov birliklari** (Единицы измерения) bo'limiga o'ting.
+3. Bazaviy birlik **кг** bo'lsin.
+4. Birinchi jadvaldagi «Yangi qadoq kiritish uchun...» (Используйте это поле...) qatorini bosing.
+5. Qadoq nomi «Banka 0,8 kg», birligi «banka», **Qadoqdagi miqdor** (Кол-во в фасовке) 0,8.
+6. Saqlang.
+
+Shunda 1 banka 0,8 kg deb hisoblanadi: 10 banka kirim qilsangiz, omborga 8 kg tushadi.
+
+Tuxum karobkada, limon kilogrammda olinib, donalab sotilsa nima qilish kerak? Tayyor yechimlar: [Olish va sotish birligi har xil bo'lsa](../tovarlar/#olish-va-sotish-birligi-har-xil-bolsa).
+
+## Hayotiy misollar
+
+### 1. Ko'katlar bog'lamda keladi
+
+Bozordan kashnich bog'lamda olinadi, ro'yxatda esa bunday birlik yo'q.
+
+1. **Qo'shish...** ni bosing.
+2. Nomi «Bog'lam», qisqa nomi «bog'lam», **Kasr miqdor** belgisini oling.
+3. «Kashnich» kartasida bazaviy birlik qilib tanlang.
+
+**Natija:** ombor qoldig'i bog'lamda chiqadi: 12 bog'lam.
+
+### 2. Ichimlik do'koni
+
+Hamma tovar donada sotiladi, har safar kilogrammni donaga almashtirish charchatadi.
+
+1. «штука» qatorini tanlang, **Amallar → Tahrirlash...** ni bosing.
+2. **Asosiy** ni belgilab, saqlang.
+
+**Natija:** yangi tovarlarga dona o'zi qo'yiladi.
+
+## Muhim
+
+:::caution[Tovarning birligini boshida to'g'ri tanlang]
+Tovarda qoldiq yoki hujjat paydo bo'lgandan keyin uning bazaviy birligini o'zgartirib bo'lmaydi. Xato bo'lsa, to'g'ri birlik bilan yangi tovar yaratiladi.
+:::
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| **O'chirish** kulrang turibdi | Bu tayyor yoki asosiy birlik, ular o'chirilmaydi. O'zingiz qo'shganini o'chira olasiz |
+| «Bunday nomli o'lchov birligi allaqachon mavjud» | Ro'yxatda bor, o'shani ishlating |
+| Kodni qayerdan olaman? | Shart emas. Kerak bo'lsa buxgalterdan so'rang: masalan kg 166, dona 796 |
+| Kg va gramm uchun alohida tovar kerakmi? | Yo'q. Bitta tovarni kg'da yuriting, 200 g ni 0,2 deb yozing |
+| Har filialda alohidami? | Yo'q, hamma filial uchun bitta ro'yxat |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "birlik va qadoq tanlanadigan karta", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "retseptdagi miqdorlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "mahsulot kirimi", sahifa: "hujjatlar/nakladnoylar" },
+]} />

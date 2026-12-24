@@ -1,0 +1,30 @@
+---
+// Sahifa matni + skrinshotni bosib kattalashtirish.
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+---
+
+<Default><slot /></Default>
+<dialog id="katta-rasm" aria-label="Kattalashtirilgan rasm"><img alt="" /></dialog>
+
+<script>
+  const oyna = document.querySelector<HTMLDialogElement>('#katta-rasm');
+  const rasm = oyna?.querySelector('img');
+  if (oyna && rasm) {
+    document.querySelectorAll<HTMLImageElement>('.sl-markdown-content img').forEach((i) => {
+      if (i.closest('a, dialog')) return;
+      i.tabIndex = 0;
+      i.setAttribute('role', 'button');
+      i.title = 'Kattalashtirish uchun bosing';
+      const och = () => { rasm.src = i.currentSrc || i.src; rasm.alt = i.alt; oyna.showModal(); };
+      i.addEventListener('click', och);
+      i.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); och(); } });
+    });
+    oyna.addEventListener('click', () => oyna.close());
+  }
+</script>
+
+<style is:global>
+  #katta-rasm { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 94vh; margin: auto; cursor: zoom-out; }
+  #katta-rasm img { display: block; max-width: 96vw; max-height: 94vh; border-radius: 0.75rem; box-shadow: 0 30px 80px rgb(0 0 0 / 0.5); }
+  #katta-rasm::backdrop { background: rgb(17 22 31 / 0.78); backdrop-filter: blur(4px); }
+</style>

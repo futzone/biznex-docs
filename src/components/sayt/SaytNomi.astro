@@ -1,0 +1,24 @@
+---
+import oq from '../../assets/brend/biznex-wordmark-white.svg?url';
+import toq from '../../assets/brend/biznex-wordmark-dark.svg?url';
+import belgi from '../../assets/brend/biznex-icon.svg?url';
+const { siteTitleHref } = Astro.locals.starlightRoute;
+---
+
+<a href={siteTitleHref} class="nom" aria-label="Biznex qo'llanma, bosh sahifa">
+  <img class="belgi" src={belgi} alt="" width="30" height="30" />
+  <img class="soz dark:sl-hidden" src={toq} alt="" width="77" height="19" />
+  <img class="soz light:sl-hidden" src={oq} alt="" width="77" height="19" />
+  <span>Qo'llanma</span>
+</a>
+
+<style>
+  .nom { display: flex; align-items: center; gap: 0.5rem; text-decoration: none; min-width: 0; }
+  .belgi { width: 1.875rem; height: 1.875rem; border-radius: 0.5rem; }
+  .soz { height: 1.1875rem; width: auto; }
+  span {
+    margin-inline-start: 0.125rem; padding: 0.125rem 0.5rem; border-radius: 99px; font-size: 0.75rem; font-weight: 600;
+    color: var(--brend-matn); background: var(--brend-och); white-space: nowrap;
+  }
+  @media (max-width: 24rem) { span { display: none; } }
+</style>

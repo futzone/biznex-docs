@@ -1,0 +1,25 @@
+---
+import { Moon, Sun } from '@lucide/astro';
+---
+
+<button type="button" class="mavzu" aria-label="Yorug' yoki qorong'i ko'rinish" title="Yorug' yoki qorong'i ko'rinish">
+  <Sun size={17} class="light:sl-hidden" aria-hidden="true" />
+  <Moon size={17} class="dark:sl-hidden" aria-hidden="true" />
+</button>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.mavzu').forEach((tugma) =>
+    tugma.addEventListener('click', () => {
+      const yangi = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+      document.documentElement.dataset.theme = yangi;
+      localStorage.setItem('starlight-theme', yangi);
+    }));
+</script>
+
+<style>
+  .mavzu {
+    display: grid; place-items: center; width: 2.25rem; height: 2.25rem; border-radius: 0.5rem; cursor: pointer;
+    border: 1px solid var(--chiziq); background: transparent; color: var(--matn-ikkinchi); transition: 0.15s;
+  }
+  .mavzu:hover { color: var(--brend); border-color: var(--brend); }
+</style>

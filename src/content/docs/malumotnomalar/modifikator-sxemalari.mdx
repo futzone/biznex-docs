@@ -1,0 +1,136 @@
+---
+title: Modifikator sxemalari (Схемы модификаторов)
+description: Bir xil qo'shimchalarni ko'p taomga birdan berish va yarimta-yarimta taomlar
+sidebar:
+  order: 16
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Modifikator sxemasi** — qo'shimchalarning **tayyor to'plami**. Uni bir marta tuzasiz va xohlagancha taomga berasiz.
+
+Masalan, osh, manti va lag'monga bir xil qo'shimchalar kerak: qo'shimcha go'sht va salat. Har taomda alohida sozlash o'rniga bitta sxema tuziladi. Keyin sxemani o'zgartirsangiz, **uchala taomda birdan o'zgaradi**.
+
+[Modifikator](../modifikatorlar/) nimaligini hali o'qimagan bo'lsangiz, avval o'sha sahifadan boshlang.
+
+## Sizga kerakmi?
+
+| Holat | Nima qilish kerak |
+|---|---|
+| Qo'shimcha faqat 1–2 ta taomda | Sxema shart emas, taom kartasida qo'shing |
+| Bir xil qo'shimchalar 3 va undan ko'p taomda | **Sxema tuzing** |
+| Pitsaning yarmi bir xil, yarmi boshqa xil sotiladi | **Sxema shart** |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Modifikator sxemalari** (Товары и склады → Схемы модификаторов). Boshida ro'yxat bo'sh bo'ladi.
+
+![Modifikator sxemalari ro'yxati](../../../assets/sxemalar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish** (Создать) | Yangi sxema ochadi |
+| 2 | **Tiklash** (Восстановить) | O'chirilgan sxemani qaytaradi |
+| 3 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 4 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan sxemalar ham chiqadi |
+
+Tahrirlash uchun sxemani ikki marta bosing. O'chirish uchun ochilgan oynada **O'chirilgan** (Удалена) ni belgilab saqlang.
+
+## Sxema tuzish
+
+Avval qo'shimchalarning o'zi [Modifikatorlar](../modifikatorlar/) sahifasida yaratilgan bo'lishi kerak.
+
+1. **Yaratish** ni bosing va nom bering: «Milliy taom qo'shimchalari».
+2. **Qo'shish...** (Добавить...) ni bosib, qo'shimchani tanlang.
+3. Butun guruhni qo'shish uchun o'sha oynada **Guruhli modifikator qo'shish** (Добавить групповой модификатор) ni belgilang va guruhni tanlang.
+4. Har qatorda qoidalarni yozing.
+5. **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+![Sxema oynasi](../../../assets/sxemalar/oyna.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Nomi** (Наименование) | Sxema nomi |
+| 2 | [**O'lcham shkalasi**](../olcham-shkalalari/) (Шкала размеров) | Ixtiyoriy. Tanlansa, taomning o'lchamlari ham shu yerdan belgilanadi |
+| 3 | **Taomni bo'lish mumkin** (Блюдо можно разделить) | Yarimta-yarimta sotish uchun. [Pastda](#yarimta-yarimta-taom) |
+| 4 | **Min, Standart, Maks** | Kamida nechta, boshida nechta, ko'pi bilan nechta |
+| 5 | **Majburiy** (Обязательный) | Tanlamaguncha buyurtma o'tmaydi |
+| 6 | **Bepul soni** (Бесплатные) | Nechtasi tekin |
+| 7 | Strelkalar | Qatorlar tartibini o'zgartiradi |
+
+Rasmda go'sht pullik va ixtiyoriy, salatdan esa bittasi bepul. Qoidalarning to'liq izohi [Modifikatorlar](../modifikatorlar/#tanlash-qoidalari) sahifasida.
+
+## Taomga berish
+
+1. [Taomlar](../taomlar/) da taomni oching.
+2. **Modifikatorlar sxemasi** (Схема модификаторов) maydonidan sxemani tanlang.
+3. Saqlang.
+
+![Lag'mon kartasida sxema tanlangan](../../../assets/sxemalar/taomda.png)
+
+O'ng tomonda sxemadagi qo'shimchalar chiqadi. Ko'p maydon kulrang bo'ladi, chunki ular sxemadan boshqariladi. Shu taomning o'zida faqat ikkita narsa o'zgaradi: **Standart** (По умолчанию) va **Bepul** (Бесплатные).
+
+:::caution[Taomda o'z qo'shimchalari bo'lsa]
+Sxema tanlansa, taomning qo'shimchalari sxemadan olinadi. Avval qo'lda qo'shganlaringiz ham kerak bo'lsa, ularni sxemaga kiriting.
+:::
+
+## Sxemani o'zgartirish
+
+Sxemani oching, kerakli joyini o'zgartiring va saqlang. O'zgarish shu sxema berilgan **hamma taomga** darhol o'tadi, taomlarni ochish shart emas.
+
+:::note
+Bitta taomga boshqacha qoida kerak bo'lsa, umumiy sxemani o'zgartirmang. O'sha taomdan sxemani **×** bilan olib tashlang yoki unga alohida sxema tuzing.
+:::
+
+## Yarimta-yarimta taom
+
+Mijoz «yarmi go'shtli, yarmi pishloqli pitsa» so'raydi. Buning uchun:
+
+1. Pitsalar uchun sxema tuzing va **Taomni bo'lish mumkin** ni belgilang.
+2. Har yarimga alohida solinadigan qo'shimchalarda **Bo'lish mumkin** (Можно разделить) ni belgilang. Belgilanmaganlari butun pitsaga solinadi.
+3. Shu sxemani hamma pitsalarga bering.
+
+Kassir pitsani bosganda ikki yarim uchun oyna ochiladi. Ikkinchi yarimga **shu sxemadagi** boshqa pitsa tanlanadi.
+
+**Narxi** har pitsa narxining yarmidan yig'iladi: 60 000 va 80 000 so'mlik pitsalar yarimta-yarimta 30 000 + 40 000 = **70 000 so'm**.
+
+:::caution[O'lchamli pitsa bo'linmaydi]
+Pitsaga [o'lcham shkalasi](../olcham-shkalalari/) berilgan bo'lsa (25 sm, 30 sm), uni hozircha yarimta-yarimta sotib bo'lmaydi. Yarimta sotiladigan pitsani o'lchamsiz, alohida taom qilib oching: «Margarita 30 sm».
+:::
+
+## Hayotiy misollar
+
+### 1. Uch taomga bitta qo'shimchalar to'plami
+
+1. Sxema: «Qo'shimcha go'sht» va «Osh uchun salat» guruhi, salatdan 1 ta bepul.
+2. Uni osh, manti va lag'monga bering.
+
+**Natija:** keyin «Qo'shimcha go'sht»dan 2 tagacha olishga ruxsat bermoqchi bo'lsangiz, sxemada **Maks** ni 2 qilasiz. Uchala taomda ham o'zgaradi.
+
+### 2. Yangi sous chiqdi
+
+Sousni 12 ta fast-fud taomga qo'shish kerak, hammasida bitta sxema.
+
+1. Sousni [Modifikatorlar](../modifikatorlar/) da yarating.
+2. Sxemaga qo'shib, saqlang.
+
+**Natija:** 12 ta taomni ochmasdan, sous hammasida paydo bo'ladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Sxemani o'chirib bo'lmayapti | U taomlarda ishlatilyapti. Avval taomlardan olib tashlang |
+| Taomda qo'shimchani o'zgartirib bo'lmayapti | Taomga sxema berilgan. Sxemaning o'zini tahrirlang |
+| «Min ≤ Standart ≤ Maks...» | Sonlar tartibi noto'g'ri. Masalan, Maks 1 bo'lsa, Standart 2 bo'lolmaydi |
+| «Majburiy guruhda Min kamida 1...» | Majburiy qatorda Min ga 1 yozing |
+| Ikkinchi yarimga pitsa chiqmayapti | U boshqa sxemada, sotuvdan olingan yoki unda o'lchamlar bor |
+| Taomning o'lchamini o'zgartirib bo'lmayapti | [O'lcham shkalasi](../olcham-shkalalari/) sxemada tanlangan. Uni sxemadan o'zgartiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Modifikatorlar", ru: "Модификаторы", izoh: "qo'shimchalarni yaratish va qoidalar izohi", sahifa: "malumotnomalar/modifikatorlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "sxema beriladigan karta", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "O'lcham shkalalari", ru: "Шкалы размеров", izoh: "kichik, o'rta va katta porsiya", sahifa: "malumotnomalar/olcham-shkalalari" },
+]} />

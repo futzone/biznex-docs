@@ -1,0 +1,170 @@
+---
+title: Ishni boshlash
+description: Biznex o'rnatilgan kuni birinchi chekkacha. Faqat sotuvga kerakli qadamlar, tartib bilan.
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Bugun oshxonangizga Biznex o'rnatilyapti. Kechgacha hamma narsani o'rganish shart emas: **birinchi chekni urish uchun 6 ta ish yetadi**. Ombor, retsept va hisobotlarni keyingi kunlarda qo'shasiz.
+
+## Biznex uch qismdan iborat
+
+| Qism | Qayerda | Kim ishlatadi |
+|---|---|---|
+| **Boshqaruv paneli** (back-office) | Brauzerda, istalgan kompyuterdan | Rahbar va menejer: menyu, xodimlar, hisobotlar |
+| **Biznex Server** | Restorandagi bitta kompyuterda, doim yoniq | Hech kim. U kassalarni, printerlarni va internetni bog'lab turadi |
+| **Kassa** | Kassadagi monoblok yoki planshetda | Kassir va ofitsiant |
+
+Internet uzilsa ham kassa ishlayveradi: u restoran ichidagi serverga ulangan. Internet kelgach, sotuvlar o'zi yuboriladi.
+
+## Kim nima qiladi?
+
+| Siz | Biznex mutaxassisi |
+|---|---|
+| Menyu va narxlarni aytasiz | Server va kassani o'rnatadi |
+| Stollar va xodimlar ro'yxatini berasiz | Printer va fiskal modulni ulaydi |
+| Sinov sotuvini **o'zingiz** qilib ko'rasiz | Yoningizda turib yordam beradi |
+
+**Oldindan tayyorlab qo'ying:** menyu narxlari bilan, xodimlar ismi va telefoni, stollar soni, Wi-Fi paroli.
+
+## Yo'l xaritasi: «Ishga tushirish» sahifasi
+
+Boshqaruv panelida [bo.biznex.uz](https://bo.biznex.uz) ga email va parolingiz bilan kiring. Yon panelda eng birinchi turgan **Ishga tushirish** (Запуск филиала) ni oching. Nima tayyor va nima qolganini shu sahifa ko'rsatib turadi.
+
+![Ishga tushirish sahifasi](../../../assets/boshlash/ishga-tushirish.png)
+
+| № | Ekranda | Nima bildiradi |
+|---|---|---|
+| 1 | **Majburiy qadamlar** (Обязательные шаги) | Sotuv uchun shart bo'lgan ishlardan nechtasi tayyor |
+| 2 | **Keyingi qadam** (Следующий шаг) | Hozir aynan nima qilish kerak |
+| 3 | Bo'sh doira yoki yashil belgi | Qilinmagan yoki tayyor. Sariq belgi: kamchiligi bor, qulf: avval boshqa qadam kerak |
+| 4 | **Ochish** (Открыть) | Shu ish qilinadigan sahifaga olib boradi |
+
+«Ixtiyoriy» (по желанию) deb yozilgan qadamni **Kerak emas** (Не нужно) bilan o'tkazib yuborsa bo'ladi.
+
+:::note[Sizda «Ishga tushirish» yo'qmi?]
+Bu sahifa yangi versiyada qo'shilgan. Usiz ham quyidagi qadamlar o'sha-o'sha, ularni yon paneldan ochasiz.
+:::
+
+## 1. Stollar
+
+Olib ketish yoki fast-fud bo'lsangiz, bu qadamni tashlab keting.
+
+[**Stollar**](../../kundalik/stollar/) **→ Stollar boshqaruvi** (Столы → Управление столами) da **Stol qo'shish** (Добавить стол) ni bosing.
+
+![Yangi stol oynasi](../../../assets/boshlash/stol.png)
+
+1. **Joylashuv** (Локация): stol qaysi zalda.
+2. Zal hali yo'qmi? Shu yerning o'zida **Yangi zal** (Новый зал) ni bosing: «Asosiy zal».
+3. **Nechta yaratish** (Сколько создать): 10 yozsangiz, 10 ta stol birdan ochiladi.
+4. **Maksimal sig'im** (Макс. вместимость): bitta stolga necha kishi sig'adi, masalan 4.
+
+## 2. Xodimlar
+
+Kassaga **PIN-kod** bilan kiriladi, shuning uchun kamida bitta kassir kerak.
+
+**Xodimlar → Xodim qo'shish** (Сотрудники → Добавить сотрудника):
+
+1. Ismini yozing va **lavozimini** (Должность) tanlang: Kassir.
+2. Pastga tushib, **PIN-kod** ga 4–6 ta raqam yozing yoki o'zi yaratsin (Сгенерировать).
+3. **Qo'shish** (Добавить) ni bosing va PIN'ni xodimning o'ziga ayting.
+
+![Xodimga PIN-kod berish](../../../assets/boshlash/pin.png)
+
+:::caution[Har kimga o'z PIN'i]
+Hamma bitta PIN bilan ishlasa, kamomad yoki xato chek kimniki ekanini bilib bo'lmaydi.
+:::
+
+Ofitsiantlarni ham shu yerda qo'shasiz. Oshpazga kassa PIN'i kerak emas.
+
+## 3. Menyu
+
+Avval **eng ko'p sotiladigan 10–15 ta taomni** kiriting, qolganini keyin qo'shasiz.
+
+1. **Ishga tushirish** sahifasida «Kategoriyalar» yonidagi **Ochish** ni bosib, menyu bo'limlarini oching: «Milliy taomlar», «Ichimliklar».
+2. «Mahsulotlar» yonidagi **Ochish** orqali taomlarni qo'shing: nomi, bo'limi va **narxi**.
+
+Hozircha retsept yozish **shart emas**, usiz ham sotsa bo'ladi. Taomni to'liq sozlash: [Taomlar](../../malumotnomalar/taomlar/).
+
+:::tip[Menyu Excel'da bormi?]
+Uni bittalab yozmang: menyu sahifasidagi Excel yuklash bo'limlarni ham, taomlarni ham birdan ochadi.
+:::
+
+## 4. Server, printer va kassa
+
+Bu qismni odatda **Biznex mutaxassisi** qiladi. Keyin muammo chiqsa tushunishingiz uchun nima bo'layotganini bilib qo'ying.
+
+![Qurilmalar va sinov bosqichi](../../../assets/boshlash/qurilmalar.png)
+
+| Ish | Nima qilinadi | Tayyorligini qanday bilasiz |
+|---|---|---|
+| **Server ilovasi** (Приложение Server) | Kompyuterga o'rnatiladi, email va parol bilan kiriladi, filial tanlanadi | Tepada **Cloud online** yozuvi turadi |
+| **Printerlar** (Принтеры) | Server ilovasida printer guruhlari ochiladi: biri **kassa cheki** uchun, biri oshxona uchun. Taomlar guruhga biriktiriladi | **Test chop** (Тест печати) dan keyin ikkala printerdan qog'oz chiqadi |
+| **Kassa ilovasi** (Приложение кассы) | Kassa serverni o'zi topadi. Topmasa, serverdagi QR-kod skanerlanadi | Kassada xodimlar yoki PIN oynasi chiqadi |
+| **Fiskal modul** (Фискальный модуль) | Soliq cheki kerak bo'lsa, server kompyuteriga ulanadi | Sinov cheki soliqqa yetib boradi |
+
+:::caution[Server kompyuterini o'chirmang]
+U o'chsa, kassalar va printerlar ishlamaydi. Yoniga «O'chirilmasin» deb yozib qo'ying. Kassa va server **bitta Wi-Fi yoki kabelda** bo'lishi shart.
+:::
+
+## 5. Sinov sotuvi
+
+Birinchi mehmondan oldin o'zingiz bitta sotuv qilib ko'ring. Kassada:
+
+1. PIN bilan kiring.
+2. **Smena oching** (Открыть смену). **Boshlang'ich kassa** (Касса на начало) ga yashikdagi mayda pulni yozing, masalan 200 000.
+3. Buyurtma turini tanlang: **Zalda** (В зале), keyin stolni.
+4. Bitta osh va bitta choy qo'shib, **Saqlash** (Сохранить) ni bosing. Oshxona printeridan chek chiqishi kerak.
+5. **To'lash** (Оплатить) ni bosing, naqdni tanlang va yakunlang. Mijoz cheki chiqadi.
+6. **Smenani yoping** (Закрыть смену): yashikdagi pulni sanab yozing.
+
+**Natija:** ikki joydan qog'oz chiqdi, smena farqsiz yopildi. Boshqaruv panelidagi [Buyurtmalar](../../kundalik/buyurtmalar/) da chek ham ko'rinadi. Demak, hammasi ulangan.
+
+:::note[Smena nima?]
+Kassirning ish vaqti. Ochilganda yashikda qancha pul borligi, yopilganda qancha bo'lgani yoziladi. Kamomad bo'lsa, qaysi smenada chiqqani darrov ko'rinadi. Smena ochilmaguncha sotib bo'lmaydi.
+:::
+
+## 6. Haqiqiy ish kuni
+
+| Vaqt | Kim | Nima qiladi |
+|---|---|---|
+| Ertalab | Kassir | PIN bilan kiradi, smenani ochadi |
+| Kun bo'yi | Kassir, ofitsiant | Buyurtma oladi, to'lovni qabul qiladi |
+| Kechqurun | Kassir | Pulni sanaydi, smenani yopadi |
+| Kechqurun | Rahbar | [Dashboard](../../kundalik/dashboard/) da kunlik savdoni ko'radi |
+
+Shu ishlab ketsa, siz tayyorsiz. Birinchi haftada boshqa hech narsa qo'shmasangiz ham bo'ladi.
+
+## Keyin nimani qo'shasiz?
+
+Hammasini birdan boshlamang. Har hafta bittadan qo'shsangiz, xodimlar ham o'rganib boradi.
+
+| Qachon | Nima | Nima beradi |
+|---|---|---|
+| 2-hafta | [Tovarlar](../../malumotnomalar/tovarlar/) va [nakladnoylar](../../hujjatlar/nakladnoylar/) | Nima keldi, kimga qancha qarzsiz |
+| 3-hafta | [Retseptlar](../../malumotnomalar/taomlar/#texnologik-karta-retsept) | Har taom sizga qanchaga tushishi |
+| 1 oydan keyin | [Inventarizatsiya](../../hujjatlar/inventarizatsiyalar/) | Omborda nima kam chiqayotgani |
+
+## Birinchi kun muammolari
+
+| Muammo | Sababi va yechimi |
+|---|---|
+| Kassa «Server topilmadi» deyapti | Server kompyuteri yoniqmi? Ikkalasi bitta tarmoqdami? **Qaytadan qidirish** (Повторить поиск) ni bosing yoki QR-kodni skanerlang |
+| PIN noto'g'ri | Xodim kartasida PIN'ni yangilang. Internet bo'lsa, kassaga o'zi yetib boradi |
+| Sotib bo'lmayapti, «Avval smena oching» | Smena ochilmagan. **Smena ochish** ni bosing |
+| Oshxonaga chek chiqmayapti | Taom printer guruhiga biriktirilmagan yoki qog'oz tugagan |
+| Yangi taom kassada yo'q | Narxi yozilganini va serverda **Cloud online** turganini tekshiring |
+| To'lov «Chek chiqmaydi» deb to'xtadi | Kassa printeri o'chiq, qog'ozi tugagan yoki qopqog'i ochiq |
+
+Hal bo'lmasa, Biznex qo'llab-quvvatlash xizmatiga yozing va ekranni suratga olib yuboring.
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Dashboard", ru: "Дашборд", izoh: "kunlik savdoni ko'rish", sahifa: "kundalik/dashboard" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "menyu, narx va retseptlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Modifikatorlar", ru: "Модификаторы", izoh: "taomga qo'shimchalar", sahifa: "malumotnomalar/modifikatorlar" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "omborni boshlaganda birinchi qadam", sahifa: "malumotnomalar/tovarlar" },
+]} />

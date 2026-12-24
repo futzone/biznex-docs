@@ -1,0 +1,160 @@
+---
+title: Otdeleniyelar (Отделения)
+description: Oshxona, shashlikxona va nonvoyxona masallig'ini alohida omborlardan ayirish
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Tasavvur qiling, restoranda uchta joyda ovqat tayyorlanadi: **oshxona, shashlikxona va nonvoyxona**. Mehmon bitta stolga osh, shashlik va non buyurtma qildi.
+
+| Sotildi | Kim tayyorladi | Nima ishlatildi | Qaysi ombordan ayrilishi kerak |
+|---|---|---|---|
+| Osh | Oshpaz | Guruch, sabzi, go'sht | Oshxona ombori |
+| Qo'y shashlik | Shashlikchi | Qo'y go'shti, piyoz | Shashlikxona ombori |
+| Tandir non | Nonvoy | Un, xamirturush | Nonvoyxona ombori |
+
+Tizim buni o'zi bilmaydi. Shu sahifada unga bir marta tushuntirasiz.
+
+**Otdeleniye** — taom tayyorlanadigan joy. Bizning misolda uchta otdeleniye bor va har birining o'z ombori bor.
+
+## Nega kerak?
+
+Oy oxirida 5 kg go'sht kam chiqdi. Hamma mahsulot bitta omborda bo'lsa, oshpaz «shashlikchi olgan» deydi, shashlikchi «oshpaz olgan» deydi. Omborlar alohida bo'lsa, kamomad kimda ekani darrov ko'rinadi.
+
+**Bitta omboringiz bormi?** Unda bu sahifa kerak emas. Tizim o'zi bitta otdeleniye ochib qo'ygan, hammasi shundan ishlaydi.
+
+:::caution[Sahifada shunday xabar turibdimi?]
+**«Карта сохраняется, но пока не влияет на продажи»** — bu imkoniyat sizning tizimingizda hali yoqilmagan degani. Siz noto'g'ri qilgan narsa yo'q va uni o'zingiz yoqa olmaysiz: Biznex qo'llab-quvvatlash xizmatiga yozing.
+
+Yoqilguncha hamma taom masallig'i bitta asosiy ombordan ayriladi.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Otdeleniyelar** (Товары и склады → Отделения).
+
+![Otdeleniyelar sahifasi: oshxona, shashlikxona va nonvoyxona](../../../assets/otdeleniyelar/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Otdeleniye qo'shish** (Добавить отделение) | Yangi otdeleniye ochadi |
+| 2 | Ro'yxat | Qaysi otdeleniye qaysi ombor bilan ishlashi |
+| 3 | **Otdeleniye** (Отделение) | Tanlangan otdeleniyening nomi va ombori |
+| 4 | **Saqlash** va **O'chirish** (Сохранить, Удалить) | Otdeleniyeni saqlaydi yoki o'chiradi |
+| 5 | **Tayyorlash kartasi** (Карта приготовления) | «Shashlik — shashlikxonada, non — nonvoyxonada» degan jadval |
+| 6 | **Satr qo'shish** va **Saqlash** (Добавить строку, Сохранить) | Jadvalga qator qo'shadi va jadvalni saqlaydi |
+
+Ikkita **Saqlash** bor: yuqoridagisi otdeleniye uchun, pastdagisi jadval uchun.
+
+## Sozlash: 4 qadam
+
+Boshlashdan oldin [Omborlar](../omborlar/) sahifasida «Shashlikxona ombori» va «Nonvoyxona ombori»ni oching. Oshxona uchun mavjud asosiy ombor qoladi.
+
+### 1-qadam. Tayyorlash joylarini yozing
+
+[**Oshxona → Guruhlar**](../../kundalik/oshxona/) (Кухня → Группы) ga kiring va **Guruh qo'shish** (Добавить группу) bilan ikkita guruh oching: «Shashlikxona» va «Nonvoyxona».
+
+![Oshxona guruhlari](../../../assets/otdeleniyelar/stansiya.png)
+
+Oshxona uchun guruh shart emas: ombor hisobida guruhi yo'q taom o'zi oshxonaga tushadi. Oshpazlar **ekran** (KDS) bilan ishlasa, unga ham guruh oching, aks holda taomlari ekranda chiqmaydi.
+
+### 2-qadam. Otdeleniyelarni oching
+
+**Otdeleniyelar** sahifasida:
+
+1. **Otdeleniye qo'shish** ni bosing. Nomi: «Shashlikxona», ombor: «Shashlikxona ombori». **Saqlash**.
+2. Yana qo'shing. Nomi: «Nonvoyxona», ombor: «Nonvoyxona ombori». **Saqlash**.
+3. Oldindan turgan **«Основное отделение»** — bu sizning oshxonangiz. Tushunarli bo'lishi uchun nomini «Oshxona»ga o'zgartirib saqlang.
+
+### 3-qadam. Tayyorlash kartasini to'ldiring
+
+1. Ro'yxatdan **Oshxona**ni tanlang. Yonida **(standart)** (по умолчанию) yozuvi bor.
+2. Pastdagi jadvalga ikkita qator qo'shing:
+
+| Tayyorlash joyi turi (Тип места приготовления) | Qayerda tayyorlanadi (Где готовить) |
+|---|---|
+| Shashlikxona | Shashlikxona |
+| Nonvoyxona | Nonvoyxona |
+
+3. Pastdagi **Saqlash** ni bosing.
+
+Nega ikki tomonda bir xil nom? Chapdagisi — taomga yopishtiriladigan **yorliq**, o'ngdagisi — ombori bor **joy**.
+
+:::caution[Jadvalni faqat «(standart)» otdeleniyeda to'ldiring]
+Shashlikxonaning o'zini tanlab yozsangiz, qatorlar saqlanadi, lekin ishlamaydi.
+:::
+
+### 4-qadam. Taomlarga yorliq qo'ying
+
+Shashlik kartasini oching ([Taomlar](../../malumotnomalar/taomlar/)), **Tayyorlash joyi turi** (Тип места приготовления) ga «Shashlikxona»ni tanlab saqlang. Nonlarga «Nonvoyxona»ni tanlang.
+
+![Qo'y shashlik kartasida tayyorlash joyi turi](../../../assets/otdeleniyelar/taom.png)
+
+Osh, manti, lag'monga hech narsa qilmang: yorlig'i yo'q taom oshxona omboridan ayriladi.
+
+:::caution[Yorliqni aynan taom kartasida qo'ying]
+**Oshxona** bo'limidagi **Taomlarni biriktirish** (Прикрепить блюда) taomni faqat oshpaz ekraniga chiqaradi. Ombor uni ko'rmaydi: shashlik go'shti oshxona omboridan ayrilaveradi.
+:::
+
+## Hayotiy misollar
+
+### 1. Shashlikxonada go'sht minusga tushdi
+
+Shashlik sotilyapti, lekin «Shashlikxona ombori»da go'sht −12 kg.
+
+**Sababi:** go'sht hamon oshxona omboriga kirim qilinyapti, shashlikxonaga esa hech narsa o'tkazilmagan.
+
+**Yechim:** ertalab shashlikchiga berilgan go'shtni [**Ichki ko'chirish**](../../hujjatlar/ichki-kochirish/) hujjati bilan yozing: oshxona omboridan shashlikxona omboriga, 20 kg.
+
+**Natija:** kechqurun qoldiq haqiqatga mos. Omborda 8 kg ko'rinsa, muzlatgichda ham 8 kg bo'lishi kerak.
+
+### 2. Yozda somsaxona ham ochildi
+
+Somsa endi oshxonada emas, alohida tandirda yopiladi.
+
+1. «Somsaxona ombori», «Somsaxona» guruhi va «Somsaxona» otdeleniyesini oching.
+2. Tayyorlash kartasiga uchinchi qatorni qo'shing (pastdagi eslatmani o'qing).
+3. Somsalar kartasida yorliqni «Somsaxona»ga almashtiring.
+
+**Natija:** shu kundan boshlab somsa masallig'i somsaxona omboridan ayriladi. Oldingi sotuvlar o'zgarmaydi.
+
+:::note[Saqlangan jadvalga qator qo'shganda xato chiqsa]
+Tizim hozircha «Это значение уже занято» deb saqlamasligi mumkin. Unda:
+
+1. Jadvaldagi hamma qatorni o'chirib, **Saqlash** ni bosing.
+2. Eski va yangi qatorlarni qaytadan yozib, yana **Saqlash** ni bosing.
+
+Bu orada sotuv bo'lsa, u oshxona omboridan ayriladi. Shuning uchun kassa yopiq paytda qiling.
+:::
+
+## Otdeleniye maydonlari
+
+| Maydon | Ma'nosi |
+|---|---|
+| **Nomi** (Название) | Bir filialda takrorlanmaydi |
+| **Kod** (Код) | Ixtiyoriy |
+| **Tayyorlash joyi hisoblanadi** (Является местом приготовления) | Bu yerda ovqat tayyorlanadi. Belgi tursa, ombor ko'rsatish shart |
+| **Ombor** (Склад) | Masalliq shu ombordan ayriladi |
+| **Standart buyurtma turi** (Тип заказа по умолчанию) | Hozircha hech narsaga ta'sir qilmaydi, bo'sh qoldiring |
+| **Standart otdeleniye** (Отделение по умолчанию) | Yorlig'i yo'q hamma taom shu yerga tushadi. Filialda bitta bo'ladi |
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hammasini sozladim, shashlik baribir oshxona omboridan ayrilyapti | Tekshiring: sahifada ogohlantirish yo'qmi; shashlik kartasida yorliq bormi; jadval «(standart)» otdeleniyeda to'ldirilganmi; Shashlikxonaga to'g'ri ombor berilganmi |
+| Tayyorlash joyi turi ro'yxati bo'sh | 1-qadam qilinmagan: avval **Oshxona** bo'limida guruh oching |
+| Bitta taom ikki joyda tayyorlansa-chi? | Bitta taomga bitta yorliq qo'yiladi. Masalliq ko'proq ketadigan joyni tanlang |
+| Oshxona otdeleniyesini o'chirib bo'lmayapti | U standart. Avval boshqasiga **Standart otdeleniye** belgisini qo'ying |
+| Shashlikxonani o'chirsam nima bo'ladi? | Jadvaldagi qatori ham o'chadi, shashliklar oshxona omboridan ayriladi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Omborlar", ru: "Склады", izoh: "shashlikxona va nonvoyxonaga ombor ochish", sahifa: "omborlar/omborlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "yorliq shu yerda, taom kartasida qo'yiladi", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Ichki ko'chirishlar", ru: "Внутренние перемещения", izoh: "go'shtni shashlikxonaga o'tkazish", sahifa: "hujjatlar/ichki-kochirish" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "har omborda nima qolganini ko'rish", sahifa: "hisobotlar/ombor-qoldiqlari" },
+]} />

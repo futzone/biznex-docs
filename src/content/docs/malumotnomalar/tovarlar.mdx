@@ -1,0 +1,397 @@
+---
+title: Tovarlar (Товары)
+description: Tovarlar ro'yxati, tugmalari, ustunlari va kundalik ishda qo'llanishi
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+import KartaAtamalari from '../../../components/KartaAtamalari.mdx';
+
+**Tovar** — siz sotib oladigan narsa: guruch, go'sht, shakar, Coca-Cola, salfetka. «Tovarlar» sahifasi shu narsalarning ro'yxati. Har tovar shu yerda bir marta yaratiladi, keyin [kirim](../../hujjatlar/nakladnoylar/), [taom retsepti](../taomlar/#texnologik-karta-retsept), [inventarizatsiya](../../hujjatlar/inventarizatsiyalar/) va hisobotlarda ishlatiladi.
+
+:::note[Muhim]
+Bu sahifada tovarning **o'zi** yaratiladi, **miqdori** emas. Yangi tovar doim 0 qoldiq bilan paydo bo'ladi. Miqdor [nakladnoy](../../hujjatlar/nakladnoylar/) (kirim hujjati) bilan keladi.
+:::
+
+## Tovarmi yoki boshqa narsa?
+
+| Savol | Bo'lim | Misol |
+|---|---|---|
+| Sotib olamizmi? | **Tovarlar** (Товары) | Guruch, piyoz, suv |
+| Oshxonada oldindan tayyorlab qo'yamizmi? | [Yarim tayyor mahsulotlar](../yarim-tayyor-mahsulotlar/) (Заготовки) | Qiyma, sous |
+| Tayyorlab, mijozga sotamizmi? | [Taomlar](../taomlar/) (Блюда) | Osh, lag'mon |
+
+Coca-Cola kabi tayyor holda sotiladigan narsa ham tovar. Uni kassada sotish uchun kartasida narx va sotuv nuqtasi beriladi.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Tovarlar** (Товары и склады → Товары).
+
+![Tovarlar ro'yxati, raqamlar bilan belgilangan](../../../assets/tovary/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish ...** (Добавить ...) | Yangi tovar kartasini ochadi |
+| 2 | **Guruh qo'shish ...** (Добавить группу ...) | Tovarlarni tartiblash uchun papka yaratadi |
+| 3 | **Amallar** (Действия) | Tanlangan tovar bilan bajariladigan ishlar |
+| 4 | **Ko'rinish** (Вид) | Ro'yxat qanday ko'rinishini sozlaydi |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 6 | **Excel'dan yuklash** (Загрузить из Excel) | Ko'p tovarni birdaniga kiritadi |
+| 7 | **Qidiruv** (Поиск) | Nomi, artikuli yoki kodi bo'yicha topadi |
+| 8 | Yashil strelkalar va ✕ | Topilganlar orasida yuradi, ✕ qidiruvni tozalaydi |
+| 9 | Guruh | Papka. Yonidagi uchburchak uni ochadi va yopadi |
+| 10 | Tovar | Ikki marta bossangiz, kartasi ochiladi |
+| 11 | Ustun nomi | Bossangiz, ro'yxat shu ustun bo'yicha saralanadi |
+
+Pastdagi **Soni** (Кол-во) nechta tovar ko'rinib turganini aytadi.
+
+## Tovar qo'shish
+
+1. **Qo'shish ...** ni bosing.
+2. **Nomini** yozing (1). Aniq yozing: «Yog'» emas, «Kungaboqar yog'i».
+3. **Nomenklatura turi** «Tovar» bo'lib turganini tekshiring (2). Saqlangandan keyin tur o'zgarmaydi.
+4. **Ota guruhni** tanlang (3). Tanlamasangiz, tovar «Guruhsiz» (Без группы) ga tushadi.
+5. [**O'lchov birliklari**](../olchov-birliklari/) bo'limida (4) asosiy birlikni tekshiring: kg, litr yoki dona.
+6. **Saqlash va yopish** ni bosing (5).
+
+![Yangi tovar kartasi](../../../assets/tovary/yangi-tovar.png)
+
+Artikul va tez terish kodini tizim o'zi beradi.
+
+:::caution[Asosiy birlikni boshidan to'g'ri tanlang]
+Tovarda qoldiq yoki hujjat paydo bo'lgach, asosiy birlik o'zgarmaydi. Xato bo'lsa, to'g'ri birlikda yangi tovar yaratishga to'g'ri keladi.
+:::
+
+**Shu nomli tovar bor bo'lsa,** tizim ogohlantiradi. Odatda **Bekor qilish** (Отмена) ni bosib, mavjud tovardan foydalanish to'g'ri. Aks holda bitta mahsulotning qoldig'i ikki joyga bo'linib ketadi.
+
+![Bir xil nom haqida ogohlantirish](../../../assets/tovary/bir-xil-nom.png)
+
+### Kartadagi atamalar
+
+Yuqoridagi qadamlar tovar yaratishga yetadi. Qolgan maydonlar nima ekanini shu jadvaldan bilib oling:
+
+<KartaAtamalari />
+
+## Olish va sotish birligi har xil bo'lsa
+
+Un qopda olinadi, kilogrammda sarflanadi. Tuxum karobkada olinadi, donalab qovuriladi. Limon kilogrammda olinadi, donalab sotiladi. Bularning hammasi **bitta tovar** bilan hal bo'ladi. «Un (qop)» va «Un (kg)» deb ikkita tovar ochish shart emas.
+
+**Qoida oddiy:** asosiy birlik — **sarflaydigan yoki sotadigan** eng kichik birligingiz. Olish birligi esa alohida maydonga yoziladi.
+
+| Tovar | Olasiz | Sarflaysiz yoki sotasiz | Asosiy birlik | Xarid birligi | Undagi miqdor |
+|---|---|---|---|---|---|
+| Un | Qopda, 50 kg | Kilogrammda | kg | qop (мешок) | 50 |
+| Tuxum | Karobkada, 30 ta | Donalab | dona (шт) | quti (коробка) | 30 |
+| Limon | Kilogrammda | Donalab | dona (шт) | kg (кг) | 8 |
+| Coca-Cola | Yashikda, 12 ta | Donalab | dona (шт) | yashik (ящик) | 12 |
+
+### Kartada qayerga yoziladi
+
+Tovar kartasida **O'lchov birliklari** (Единицы измерения) bo'limini oching:
+
+![Tuxum kartasidagi birliklar](../../../assets/tovary/birlik-tuxum.png)
+
+| № | Maydon | Tuxum uchun |
+|---|---|---|
+| 1 | **Bazaviy o'lchov birligi** (Базовая единица измерения) | шт |
+| 2 | **1 o'lchov birligi vazni, kg** (Вес 1 единицы измерения) | 0,05. Donalab hisoblanadigan tovarda taxminiy vaznini yozing, retseptda kerak bo'ladi |
+| 3 | **Xarid birligi** (Единица закупки) | коробка |
+| 4 | **Xarid birligidagi miqdor** (Кол-во в единице закупки) | 30 |
+
+### Kirim qilganda
+
+[Nakladnoyda](../../hujjatlar/nakladnoylar/#kirim-qilish) tovarni tanlagach, **O'lchov birligi** (Ед. изм.) ustunida birlik avval **asosiy** bo'lib turadi. Uni **xarid birligiga almashtiring**, keyin miqdor va narxni yozing.
+
+![Kirim nakladnoyi: karobka va kilogramm](../../../assets/tovary/birlik-kirim.png)
+
+**Idishda** (В таре) — nechta karobka yoki kg oldingiz. **Birlikda** (В ед.) — tizim o'zi hisoblagan dona. Rasmda 2 karobka tuxum 60 dona, 10 kg limon 80 dona bo'lgan. Narx ham bitta karobka yoki 1 kg uchun yoziladi.
+
+:::caution[Eng ko'p uchraydigan xato]
+Birlikni almashtirmay 2 deb yozsangiz, omborga 2 karobka emas, **2 dona** tuxum tushadi. Saqlashdan oldin **Birlikda** (В ед.) ustunini tekshiring.
+:::
+
+Buni oldindan hal qilsa ham bo'ladi: tovarni [«Ichki narxlar ro'yxati»](../../narxlar/ichki-narxlar-royxati/)ga (Внутренний прайс-лист) xarid birligi bilan kiritib qo'ysangiz, nakladnoyda birlik ham, narx ham o'zi to'g'ri chiqadi.
+
+Hujjat o'tkazilgach, qoldiq ham, tannarx ham donada chiqadi:
+
+![Limon va tuxum qoldig'i donada](../../../assets/tovary/birlik-qoldiq.png)
+
+### 1-holat. Un: qopda olinadi, kg da sarflanadi
+
+1. Kartada: asosiy birlik kg, xarid birligi qop, miqdori 50.
+2. Kirimda: 3 qop, qopi 250 000 so'm.
+3. Retseptda odatdagidek kg yozing: 0,6 kg.
+
+**Natija:** omborda 150 kg un bo'ladi, 1 kg tannarxi 5 000 so'm.
+
+### 2-holat. Tuxum: karobkada olinadi, qovurib sotiladi
+
+Mijoz tuxumning o'zini emas, **tayyorlangan taomni** oladi. Shuning uchun ikkita yozuv kerak: tovar «Tuxum» va taom «Qovurilgan tuxum».
+
+1. «Tuxum» kartasida: asosiy birlik dona, xarid birligi quti, miqdori 30.
+2. Kirimda: 2 karobka, karobkasi 45 000 so'm. Omborga 60 dona tushadi, donasi 1 500 so'mdan.
+3. [Taomlar](../taomlar/) da «Qovurilgan tuxum» yarating, narxi 5 000 so'm.
+4. Retseptiga 1 dona tuxum va 0,01 kg yog' yozing.
+
+![Qovurilgan tuxum retsepti](../../../assets/tovary/birlik-retsept.png)
+
+**Natija:** bitta porsiya tannarxi 1 680 so'm. 3 porsiya sotilsa, ombordan 3 dona tuxum va 0,03 kg yog' ayriladi. Ikki tuxumli porsiya uchun retseptga 2 dona yozing.
+
+### 3-holat. Limon: kg da olinadi, donalab sotiladi
+
+10 kg limon olindi, kilosi 16 000 so'm. Donasi 3 000 so'mdan sotiladi, qayta ishlanmaydi. Bunda taom ochish shart emas, tovarning o'zi sotiladi.
+
+1. **1 kg da nechta chiqishini aniqlang.** Bir marta 1 kg tortib, sanang: masalan, 8 ta.
+2. Kartada: asosiy birlik dona, vazni 0,125, xarid birligi kg, miqdori 8.
+3. **Asosiy xususiyatlar** (Основные свойства) bo'limining pastida narxga 3 000 yozing va sotuv nuqtalarini belgilang. Yonida «за 1 шт.» deb turishini tekshiring.
+
+![Limon narxi va sotuv nuqtalari](../../../assets/tovary/limon-narx.png)
+
+4. Kirimda: 10 kg, narxi 16 000 so'm.
+
+**Natija:** omborga 80 dona limon tushadi, donasi 2 000 so'mdan. Har sotilgan limondan 1 000 so'm qoladi.
+
+**Limonlar har xil kattalikda-ku?** To'g'ri, 8 — o'rtacha son. Aniqroq yuritishning ikki yo'li bor:
+
+- **Kirimda sanash.** 84 ta chiqdimi? Birlikni dona (шт) qoldirib, 84 yozing, narxini esa jami summani 84 ga bo'lib kiriting: 160 000 ÷ 84 ≈ 1 905 so'm.
+- **Vaqti-vaqti bilan [inventarizatsiya qilish](../../hujjatlar/inventarizatsiyalar/).** Ombordagi limonni sanab kiritasiz, tizim farqni tuzatadi.
+
+:::caution
+Nakladnoydagi **Haqiqiy** (Фактическое) ustuniga sanalgan sonni yozish yordam bermaydi: u qoldiqni o'zgartirmaydi.
+:::
+
+**Limon oshxonada ham ishlatilsa,** retseptda donani emas, vaznini yozing: **Brutto, kg** (Брутто, кг) ustuniga 0,03 kg. Vazn kartada ko'rsatilgani uchun tizim uni donaga o'zi aylantiradi.
+
+**Limon asosan oshxonaga ketsa,** teskarisi qulay: asosiy birlikni kg qiling va «Limon (dona)» nomli taom yarating, narxi 3 000 so'm, retseptida 0,125 kg limon.
+
+### Qaysi yo'lni tanlash kerak?
+
+| Holat | Yechim |
+|---|---|
+| O'zi sotiladi, tayyorlanmaydi (limon, Coca-Cola) | Tovarning o'ziga narx qo'ying |
+| Tayyorlab sotiladi (qovurilgan tuxum) | Taom yarating, tovarni retseptga yozing |
+| Faqat retseptda ishlatiladi (un, yog') | Narx kerak emas, birliklarning o'zi yetadi |
+| Bitta tovar har xil qadoqda keladi (25 va 50 kg lik qop) | Shu bo'limdagi jadvalga har qadoqni alohida qator qilib qo'shing |
+
+## Guruhlar
+
+Guruh — papka: «Quruq mahsulotlar», «Ichimliklar», «Go'sht». Guruh ichida yana guruh bo'lishi mumkin.
+
+**Yaratish.** **Guruh qo'shish ...** ni bosing, nomini yozing va **OK** ni bosing. Qolgan maydonlar ixtiyoriy.
+
+![Guruh yaratish oynasi](../../../assets/tovary/guruh.png)
+
+| Maydon | Oddiy tilda |
+|---|---|
+| **Artikul** (Номенклатурный код) | Guruhning ichki raqami. Bo'sh qoldirsa bo'ladi |
+| **Ota guruh** (Родительская номенклатурная группа) | Shu guruh qaysi katta guruh ichida turishi. Masalan, «Mol go'shti» uchun ota guruh «Go'sht». «(корень)» — hech qaysi guruh ichida emas |
+| **Mahsulot kategoriyasi** (Категория продукта) | [«Taom va tovar toifalari»](../taom-va-tovar-toifalari/) ro'yxatidan belgi. Guruhdan farqli, papka emas |
+| **Buxgalteriya kategoriyasi** (Бухгалтерская категория) | [Buxgalter uchun belgi](../buxgalteriya-kategoriyalari/). Qoldiq va tannarxga ta'sir qilmaydi |
+| **Tez terish kodi** (Код быстрого набора на кассе) | Kassada raqam bilan tez topish uchun |
+| **Standart soliq kategoriyasi** (Налоговая категория по умолчанию) | Guruhdagi tovarlar uchun [QQS stavkasi](../soliq-kategoriyalari/) |
+| **Ustama** (Наценка) | Tannarx ustiga qo'yiladigan foiz |
+| **Zaxira darajalari** (Уровни запасов) | Omborda eng kami va eng ko'pi qancha bo'lishi kerak |
+
+Kulrang maydonlar (**Классификатор видов продукции**, **Курс по умолчанию**) hozircha ishlamaydi.
+
+**Tovarni guruhga ko'chirish.** Tovarni sichqoncha bilan guruh ustiga sudrang va tasdiqlang. Yoki tovarni tanlab, **Amallar → Ko'chirish...** (Переместить...) ni bosing, guruhni tanlang va **OK** ni bosing. Bir nechta tovarni birdan ko'chirsa ham bo'ladi.
+
+![Guruhga ko'chirish oynasi](../../../assets/tovary/kochirish.png)
+
+**Guruh ustida o'ng tugma** qo'shimcha amallarni ochadi. Eng foydalisi — **Guruhli qayta ishlash...** (Групповая обработка...): guruh kartasidagi soliq, ustama, kategoriya va zaxira darajalarini ichidagi hamma tovarga tarqatadi.
+
+## «Amallar» menyusi
+
+Avval tovarni tanlang. Bir nechtasini tanlash uchun Ctrl (Mac'da ⌘) bosib turib belgilang, ketma-ket qatorlar uchun Shift ishlating.
+
+![Amallar menyusi](../../../assets/tovary/amallar.png)
+
+| Amal | Nima qiladi |
+|---|---|
+| **Nusxalash...** (Копировать...) | O'xshash tovar uchun to'ldirilgan karta ochadi. Saqlamaguningizcha hech narsa yaratilmaydi |
+| **Tahrirlash...** (Редактировать...) | Tovar kartasini ochadi |
+| **Ko'chirish...** (Переместить...) | Boshqa guruhga o'tkazadi |
+| **Foydalanuvchi xossalarini tahrirlash...** (Редактировать пользовательские свойства...) | [O'zingiz yaratgan qo'shimcha maydonlarni](../foydalanuvchi-xossalari/) to'ldiradi |
+| **O'chirish** (Удалить) | Ro'yxatdan olib tashlaydi, keyin tiklash mumkin |
+| **Tiklash** (Восстановить) | O'chirilgan tovarni qaytaradi |
+| **Kategoriyalar ro'yxatini tahrirlash** (Редактировать список категорий) | [«Taom va tovar toifalari»](../taom-va-tovar-toifalari/) ro'yxatini ochadi |
+| **Excelga eksport** (Экспортировать в Excel) | Ro'yxatni faylga saqlaydi |
+| **Hammasini ochish / yig'ish** (Раскрыть / Свернуть все) | Barcha guruhlarni ochadi yoki yopadi |
+| **Taomlarga kirishi bo'yicha hisobot** (Отчет по вхождению в блюда) | Tovar qaysi taomlarda ishlatilishini ko'rsatadi |
+| **Tovar harakati** (Движение товара) | Kirim, chiqim va qoldiq tarixini ko'rsatadi |
+| **Sotuvlar hisoboti** (Отчет о продажах) | Kassada sotilgan tovar bo'yicha hisobot |
+| **Chop etish** bandlari (Печать ...) | Ozuqa qiymati hisoboti va texnologik kartalar ro'yxati |
+
+**Nega ba'zi amallar kulrang?**
+- Tovar tanlanmagan.
+- Amal faqat taomlar uchun: **Modifikatorlarni tahrirlash** va **Preyskurantni o'zgartirish buyrug'i**.
+- **Tiklash** faqat o'chirilgan tovar tanlanganda ishlaydi.
+- Sizda huquq yo'q. Rahbaringizga murojaat qiling.
+
+### Ko'p tovarni birdaniga o'zgartirish
+
+1. **Ko'rinish → Jadval** (Вид → Таблица) ni tanlang.
+2. Kerakli tovarlarni belgilang.
+3. **Amallar → Nomenklatura elementlarini tahrirlash...** (Редактирование элементов номенклатуры...) ni bosing.
+4. O'zgartiriladigan maydon oldiga belgi qo'ying va qiymatini kiriting. Belgilanmagan maydonlar o'zgarmaydi.
+
+![Ommaviy tahrirlash oynasi](../../../assets/tovary/ommaviy-tahrir.png)
+
+## «Ko'rinish» menyusi
+
+![Ko'rinish menyusi](../../../assets/tovary/korinish.png)
+
+| Band | Nima qiladi |
+|---|---|
+| **Daraxt** (Дерево) | Tovarlar guruhlar ichida turadi |
+| **Jadval** (Таблица) | Hammasi bitta tekis ro'yxatda |
+| **Filtrlar** (Фильтры) | Element turi bo'yicha ajratadi |
+| **Muharrirni ko'rsatish** (Показывать редактор) | Pastda tanlangan tovarning qisqa ma'lumoti chiqadi |
+| **Bo'sh guruhlarni ko'rsatish** (Показывать пустые группы) | Ichida tovari yo'q guruhlar ham chiqadi |
+| **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilganlar ustidan chizilgan holda chiqadi |
+| **Avtomatik yangilash** (Автоматически обновлять данные) | Ro'yxat har daqiqada o'zi yangilanadi |
+| **Ustunlar sozlamasi** (Настройки колонок) | Ustunlarni yoqadi va o'chiradi |
+
+**Pozitsiyalarni ko'rsatish** (Показывать позиции) va **Guruhlash panelini ko'rsatish** (Показывать панель группировки) hozircha ishlamaydi.
+
+## Ustunlar
+
+| Ustun | Ma'nosi |
+|---|---|
+| **Nomi** (Название) | Tovar nomi. Bu ustunni o'chirib bo'lmaydi |
+| **Artikul** va **Kod** (Артикул, Код) | Tovarning ichki raqami va kassadagi tez terish kodi |
+| **Turi** (Тип) | Bu sahifada doim «Tovar» |
+| **Hisobdan chiqarish usuli** (Метод списания) | Tovarda odatda bo'sh turadi |
+| **Qoldiq** (Остаток) | Hozir omborda qancha bor |
+| **O'lchov birligi** (Ед. измерения) | kg, litr, dona |
+| **Narxi** (Цена) | Kassadagi sotuv narxi. Tovar o'zi sotilmasa, 0 bo'ladi |
+| **Tannarx** (Себестоимость) | Bitta birlik sizga necha pulga tushgani |
+| **Tannarx, %** (Себестоимость, %) | Tannarx sotuv narxining necha foizi. Tannarx 7 000, narx 10 000 bo'lsa, 70% |
+| **Sotuv nuqtalari** (Места продаж) | Tovar qayerda sotiladi: zal, olib ketish, yetkazib berish |
+| **Tugma rangi** (Цвет кнопки) | Kassadagi tugma rangi |
+| **Tayyorlash vaqti** (Время пригот.) | Asosan taomlar uchun |
+
+Boshqa ustunlarni **Ko'rinish → Ustunlar sozlamasi** dan yoqing. Omborchiga **Minimum**, **Maksimum**, **Shtrixkod** va **Oxirgi kirim narxi** (СПП) foydali. Kulrang ustunlar hali tayyor emas, yoqilsa ham bo'sh turadi. Dastlabki holatga **Standart** (По умолчанию) qaytaradi.
+
+## O'chirish va tiklash
+
+**O'chirish.** Tovarni tanlab, **Amallar → O'chirish** ni bosing va tasdiqlang. Tovar kassada sotilayotgan bo'lsa, u yerdan ham olinadi.
+
+Omborda qoldiq bo'lsa yoki tovar retseptda ishlatilsa, tizim ogohlantiradi:
+
+![Qoldiq borligi haqida ogohlantirish](../../../assets/tovary/qoldiq-ogohlantirish.png)
+
+:::caution
+Bunday ogohlantirish chiqsa, avval **Bekor qilish** ni bosing. Qoldiqni [hisobdan chiqaring](../../hujjatlar/hisobdan-chiqarish-aktlari/), retseptlarda tovarni boshqasiga almashtiring, shundan keyin o'chiring.
+:::
+
+**Tiklash.**
+
+1. **Ko'rinish → O'chirilganlarni ko'rsatish** ni yoqing.
+2. Ustidan chizilgan tovarni o'ng tugma bilan bosing.
+3. **Tiklash** (Восстановить) ni tanlang.
+
+![O'chirilgan tovar menyusi](../../../assets/tovary/tiklash.png)
+
+**Butunlay o'chirish** (Удалить навсегда) shu menyuda. Uni qaytarib bo'lmaydi. Hujjat, retsept yoki qoldiqda qatnashgan tovarni tizim butunlay o'chirishga ruxsat bermaydi.
+
+**Guruhni** faqat bo'sh bo'lsa o'chirish mumkin.
+
+## Excel'dan yuklash
+
+Ko'p tovarni bittalab kiritmaslik uchun:
+
+1. **Excel'dan yuklash** ni bosing va **Shablonni yuklab olish** (Скачать шаблон) ni tanlang.
+2. Faylni to'ldiring. Uchta ustun majburiy: **Ingredient nomi**, **Asosiy birlik**, **Xarid birligi**.
+3. Faylni shu oynaga yuklang. Tizim har qatorni tekshirib, nechta qo'shilishi va qayerda xato borligini ko'rsatadi.
+4. Natija to'g'ri bo'lsa, yuklashni tasdiqlang.
+
+![Excel'dan yuklash oynasi](../../../assets/tovary/excel.png)
+
+Yuklashdan oldingi tekshiruv shunday ko'rinadi:
+
+![Yuklashdan oldingi tekshiruv](../../../assets/tovary/excel-tekshiruv.png)
+
+- **Guruh** va kategoriyalar oldindan yaratilgan bo'lishi kerak. Yuklash yangi guruh ochmaydi.
+- **Xarid birligi** asosiy birlikdan boshqa bo'lsa, konversiya koeffitsiyentini yozing. Masalan, 1 qop = 50 kg bo'lsa, 50.
+- Nomi va kategoriyasi bir xil tovar bor bo'lsa, qator o'tkazib yuboriladi.
+- Fayl miqdor kiritmaydi. Qoldiq [nakladnoy bilan](../../hujjatlar/nakladnoylar/#kirim-qilish) keladi.
+- Fayl orqali kiritilgan tovarda artikul va kod bo'sh qoladi. Kerak bo'lsa, ularni tovar kartasida yozing.
+
+## Hayotiy misollar
+
+### 1. Birinchi marta shakar olib kelindi
+
+Yetkazib beruvchi 50 kg shakar olib keldi, ro'yxatda esa shakar yo'q.
+
+1. Qidiruvga «shakar» deb yozing va haqiqatan yo'qligini tekshiring.
+2. **Qo'shish ...** ni bosing: nomi «Shakar», guruhi «Quruq mahsulotlar», birligi kg.
+3. **Saqlash va yopish** ni bosing. Ro'yxatda shakar 0 qoldiq bilan chiqadi.
+4. [**Nakladnoylar**](../../hujjatlar/nakladnoylar/) bo'limida 50 kg kirim qiling va hujjatni o'tkazing.
+
+**Natija:** qoldiq 50 kg bo'ladi, tannarx nakladnoydagi narxdan olinadi.
+
+### 2. «Guruch qayerga ketdi?»
+
+Rahbar guruch qoldig'i nega bunchaligini so'radi.
+
+1. «Guruch» ni tanlang va **Amallar → Tovar harakati** ni bosing.
+2. Davr va omborni tanlang.
+
+![Guruch harakati](../../../assets/tovary/harakat.png)
+
+**Natija:** har kirim va chiqim sanasi, hujjat raqami va o'sha paytdagi qoldiq bilan ko'rinadi. Rasmda 22-dekabrda 200 kg guruch 8 000 so'mdan kirim qilingan.
+
+### 3. Yangi filialga 80 ta tovar kiritish
+
+1. Avval guruhlarni yarating: «Go'sht», «Sabzavot», «Ichimliklar».
+2. Excel shablonini yuklab olib, 80 qatorni to'ldiring.
+3. Faylni yuklang, xato qatorlarni tuzating va tasdiqlang.
+
+**Natija:** hamma tovar o'z guruhida paydo bo'ladi. Keyin birinchi qoldiqni [nakladnoy bilan](../../hujjatlar/nakladnoylar/#kirim-qilish) kiritasiz.
+
+### 4. Bitta mahsulot ikki marta kiritilgan
+
+Ro'yxatda «Piyoz» va «Piyoz (yangi)» bor, qoldiq ikkalasiga bo'lingan.
+
+1. Qaysi biri qolishini hal qiling.
+2. Ortiqchasini tanlab, **Taomlarga kirishi bo'yicha hisobot** ni oching. Retseptlarda bo'lsa, asosiysiga almashtiring.
+3. Ortiqchasining qoldig'ini asosiysiga o'tkazing: [qayta ishlash akti](../../hujjatlar/qayta-ishlash-aktlari/) yozib, yuqoriga «Piyoz», pastga «Piyoz (yangi)» ni bir xil miqdorda qo'ying. Puli ham birga o'tadi.
+4. Bo'shab qolgan «Piyoz (yangi)» ni o'chiring.
+
+**Natija:** qoldiq va tannarx bitta tovarda to'g'ri yuritiladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Qopda olaman, kg da sarflayman. Ikkita tovar kerakmi? | Yo'q. [Bitta tovar yetadi](#olish-va-sotish-birligi-har-xil-bolsa) |
+| Karobka kirim qildim, qoldiq juda kam | Kirimda birlik donada qolib ketgan. [Nakladnoyni oching](../../hujjatlar/nakladnoylar/), **O'zgartirish** (Изменить) ni bosing va birlikni karobkaga almashtiring. Qoldiq qayta hisoblanadi |
+| Tovar yaratdim, qoldig'i 0 | To'g'ri. Miqdor [nakladnoy bilan](../../hujjatlar/nakladnoylar/#kirim-qilish) keladi |
+| Yangi guruh ko'rinmay qoldi | U bo'sh. **Ko'rinish → Bo'sh guruhlarni ko'rsatish** ni yoqing |
+| Tovarni topa olmayapman | Qidiruvni ✕ bilan tozalang, **Filtrlar** ni tekshiring. O'chirilgan bo'lishi ham mumkin |
+| Asosiy birlikni o'zgartirib bo'lmayapti | Tovarda qoldiq yoki hujjat bor. Kerakli birlikda yangi tovar yarating |
+| Guruhni o'chirib bo'lmayapti | Ichida tovar yoki boshqa guruh bor. Avval ularni ko'chiring |
+| «Yozuv boshqa foydalanuvchi tomonidan o'zgartirildi» | Kimdir shu tovarni sizdan oldin saqladi. Sahifani yangilab, qayta kiriting |
+| Tugmalar kulrang | Rolingizda **Ingredientlar** bo'yicha yaratish, tahrirlash yoki o'chirish huquqi yo'q |
+
+## Tezkor tugmalar
+
+| Tugma | Vazifasi |
+|---|---|
+| Enter | Tanlangan tovar kartasini ochadi |
+| Insert | Yangi tovar |
+| Delete | O'chirish (tasdiq so'raydi) |
+| Ctrl+F yoki ⌘F | Qidiruv maydoniga o'tadi |
+| ↑ va ↓ | Qatorlar bo'ylab yuradi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "tovarni omborga kirim qilish", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Yarim tayyor mahsulotlar", ru: "Заготовки", izoh: "oshxonada oldindan tayyorlanadigan narsalar", sahifa: "malumotnomalar/yarim-tayyor-mahsulotlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "tovarlardan tayyorlanib sotiladigan narsalar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "buzilgan yoki yo'qolgan tovarni chiqarish", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "hamma tovar qoldig'i, istalgan sanaga", sahifa: "hisobotlar/ombor-qoldiqlari" },
+]} />

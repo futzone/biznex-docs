@@ -1,0 +1,95 @@
+---
+title: Sizda qaysi ko'rinish?
+description: Nega menyuda ba'zi bo'limlar yo'q - sodda va kengaytirilgan ko'rinish farqi
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Qo'llanmada «Ajratish akti» haqida o'qidingiz, lekin ekranda bunday band yo'q. Xato emas: Biznex har restoranga **keragicha** ochiladi. Kichik choyxonaga 45 ta ombor sahifasi kerak emas.
+
+## Yon panelga qarang
+
+![Chapda sodda, o'ngda kengaytirilgan ko'rinish](../../../assets/menyu-turi/ikkala.png)
+
+| Yon panelda | Sizda |
+|---|---|
+| **Ombor** (Склад) va **Menyu** (Меню) alohida turibdi | **Sodda** ko'rinish (rasmda chapda) |
+| **Tovarlar va omborlar** (Товары и склады) turibdi. Bossangiz, ichidagi sahifalar ochiladi | **Kengaytirilgan** ko'rinish (rasmda o'ngda) |
+
+Farq faqat ombor va menyuda. Buyurtmalar, Oshxona, Moliya, Xodimlar, Stollar va boshqalar **ikkalasida ham bor**.
+
+## Qaysi biri kimga?
+
+| Restoran | Nima yetadi |
+|---|---|
+| Omborni umuman yuritmaydi, faqat sotadi | **Sodda**, faqat Menyu. «Ombor» bandi ko'rinmaydi |
+| Bitta ombor: qoldiq, retsept va yetkazib beruvchi kerak | **Sodda**, Ombor va Menyu |
+| Bir nechta ombor: oshxona, shashlikxona, nonvoyxona alohida hisobda | **Kengaytirilgan** |
+| Buxgalter hujjat, akt va hisobotlarni to'liq yuritadi | **Kengaytirilgan** |
+
+:::tip[Shubhada bo'lsangiz]
+Soddasidan boshlang. Keyin kengaytirsa bo'ladi.
+:::
+
+## Sodda ko'rinishda nima bor?
+
+**Menyu** da taomlar, kategoriyalar va narxlar turadi:
+
+![Sodda ko'rinishdagi Menyu](../../../assets/menyu-turi/menyu-sodda.png)
+
+**Ombor** bitta sahifa, ichida bo'limlari bor:
+
+![Sodda ko'rinishdagi Ombor bo'limlari](../../../assets/menyu-turi/ombor-sodda.png)
+
+Sizga ochilgan qismiga qarab, bu bo'limlarning bir nechtasi ko'rinmasligi mumkin.
+
+| Ish | Sodda ko'rinishda | Kengaytirilganda |
+|---|---|---|
+| Taom va narx qo'shish | Menyu → Mahsulotlar (Товары) | [Taomlar](../../malumotnomalar/taomlar/) |
+| Go'sht, sabzi kabi masalliqlar | Ombor → Ingredientlar (Ингредиенты) | [Tovarlar](../../malumotnomalar/tovarlar/) |
+| Tayyor sotiladigan narsa: suv, cola | Ombor → Tovarlar (Товары) | [Tovarlar](../../malumotnomalar/tovarlar/) |
+| Retsept | Menyu → Texnologik kartalar (Тех. карты) | [Taomlar](../../malumotnomalar/taomlar/) |
+| Yetkazib beruvchilar | Ombor → Yetkazib beruvchilar va PO (Поставщики и PO) | [Yetkazib beruvchilar](../../omborlar/yetkazib-beruvchilar/) |
+| Chirigan, to'kilgan mahsulot | Ombor → Chiqindi nazorati | [Hisobdan chiqarish](../../hujjatlar/hisobdan-chiqarish-aktlari/) |
+| Omborni sanash | Ombor → Inventarizatsiya (Инвентаризация) | [Inventarizatsiyalar](../../hujjatlar/inventarizatsiyalar/) |
+
+**PO** — yetkazib beruvchiga beriladigan buyurtma.
+
+:::note[Qo'llanmaning qaysi qismi sizga?]
+«Tovarlar va omborlar» ostidagi sahifalar **kengaytirilgan** ko'rinish uchun yozilgan. Qolganlari ikkalasiga ham to'g'ri keladi. Sodda Ombor va Menyu uchun alohida sahifalar tayyorlanmoqda.
+:::
+
+## Ko'rinishni qanday almashtiraman?
+
+Buni o'zingiz qila olmaysiz: Biznex xodimi har filial uchun alohida sozlaydi. Qo'ng'iroq qilib, **nima yuritmoqchi ekaningizni** ayting: «Shashlikxona omborini alohida hisoblamoqchiman».
+
+## Hayotiy misollar
+
+### 1. Kichik somsaxona
+
+Bir tandir, bitta kassir. Egasi un va go'shtni o'zi oladi, daftarga yozadi.
+
+**Natija:** unga faqat Menyu yetadi. Ombor ko'rinmaydi va xodimni chalg'itmaydi.
+
+### 2. Restoranga shashlikxona qo'shildi
+
+Go'sht ikki joyda turadi, kamomad kimdan chiqqani bilinmayapti.
+
+**Natija:** Biznexga murojaat qilib kengaytirilgan ko'rinishni ochtiradi, keyin [omborlarni ajratadi](../../omborlar/otdeleniyelar/).
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hamkasbimda bor bo'lim menda yo'q | Bu huquq masalasi ham bo'lishi mumkin: lavozimiga qarab bo'limlar yopiladi. Rahbardan so'rang |
+| Ikki filialimda menyu har xil | Shunday bo'lishi mumkin, har filial alohida sozlanadi |
+| Omborni yoqmasam, sotuv ishlaydimi? | Ha. Faqat qoldiq va taom tannarxi hisoblanmaydi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Ishni boshlash", ru: "Запуск филиала", izoh: "birinchi chekkacha 6 ta ish", sahifa: "boshlash/ishni-boshlash" },
+  { nomi: "Omborlar", ru: "Склады", izoh: "bitta yoki bir nechta ombor", sahifa: "omborlar/omborlar" },
+]} />

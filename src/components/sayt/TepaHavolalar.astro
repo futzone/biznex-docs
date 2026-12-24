@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import { Sparkles } from '@lucide/astro';
+const bor = (await getCollection('docs', ({ id, data }) => id === 'yangiliklar/biznex' && !(import.meta.env.PROD && data.draft))).length > 0;
+const asos = import.meta.env.BASE_URL.replace(/\/$/, '');
+---
+
+{bor && <a href={`${asos}/yangiliklar/biznex/`}><Sparkles size={15} aria-hidden="true" />Yangiliklar</a>}
+
+<style>
+  a {
+    display: flex; align-items: center; gap: 0.4375rem; padding: 0.4375rem 0.75rem; border-radius: 0.5rem;
+    font-size: 0.875rem; font-weight: 500; color: var(--matn-ikkinchi); text-decoration: none; transition: 0.15s;
+  }
+  a:hover { color: var(--sl-color-white); background: var(--ustida); }
+  a :global(svg) { color: var(--brend); }
+</style>

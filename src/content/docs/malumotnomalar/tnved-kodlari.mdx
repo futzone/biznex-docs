@@ -1,0 +1,118 @@
+---
+title: TN VED kodlari (Справочник кодов ТН ВЭД ЕАЭС)
+description: Bojxona kodlari ro'yxati nima, kimga kerak va tovarga qanday ulanadi
+sidebar:
+  order: 7
+  label: TN VED kodlari (ТН ВЭД)
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**TN VED kodi** (ТН ВЭД) — tovarning **bojxona raqami**. Chet eldan mol kirganda bojxona hujjatida har tovar shu raqam bilan yoziladi: 1701 shakar, 0406 pishloq, 2201 suv.
+
+Bu sahifa sizga kerak bo'ladigan kodlar ro'yxati. Kodni bir marta shu yerga yozasiz, keyin tovar kartasida ro'yxatdan tanlaysiz.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Oddiy oshxona, kafe, choyxona | **Yo'q.** Bu sahifani o'tkazib yuboring |
+| Mahsulotni chet eldan o'zingiz olib kelasiz | Ha |
+| Buxgalteringiz tovarda bojxona kodi turishini so'radi | Ha |
+
+Kod faqat ma'lumot uchun: narx, qoldiq, tannarx va sotuvga ta'sir qilmaydi.
+
+### IKPU bilan adashtirmang
+
+| | TN VED | IKPU (MXIK) |
+|---|---|---|
+| Kim uchun | Bojxona | Soliq |
+| Qayerda chiqadi | Import hujjatlarida | Soliq chekida |
+| Uzunligi | Odatda 4–10 xona | 17 xona |
+| Oshxonaga kerakmi | Odatda yo'q | Soliq cheki yoqilgan bo'lsa, ha |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → TN VED EAEU kodlari ma'lumotnomasi** (Товары и склады → Справочник кодов ТН ВЭД ЕАЭС).
+
+![TN VED kodlari ro'yxati](../../../assets/tnved/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi kod qo'shadi |
+| 2 | **Tahrirlash...** (Редактировать...) | Bitta tanlangan kodni ochadi |
+| 3 | **Guruh bo'yicha tahrirlash...** (Групповое редактирование...) | Ikki yoki undan ko'p kodning belgilarini birdan o'zgartiradi |
+| 4 | **O'chirish** (Удалить) | Tanlangan kodni ro'yxatdan oladi |
+| 5 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilganlar ham chiqadi. Tiklash uchun ustiga o'ng tugmani bosing |
+| 6 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 7 | **Marka kiritishni so'rash** (Запрашивать ввод марки) | [Pastda](#marka-belgilari) tushuntirilgan |
+
+Ro'yxatda bir nechta kod oldindan bor: sut mahsulotlari, sharbat, suv va boshqalar.
+
+## Kod qo'shish
+
+![Kod qo'shish oynasi](../../../assets/tnved/oyna.png)
+
+1. **Qo'shish...** ni bosing.
+2. **Kod** (Код): bojxona hujjatidagi raqam, masalan 1701.
+3. **Nomi** (Название): o'zingizga tushunarli nom.
+4. **OK** ni bosing.
+
+Kodni taxminan yozmang. Uni bojxona hujjatidan, yetkazib beruvchidan yoki buxgalterdan oling. Bir xil kodni ikki marta qo'shib bo'lmaydi.
+
+## Tovarga ulash
+
+1. [Tovarlar](../tovarlar/) da tovarni oching, masalan «Shakar».
+2. **TN VED kodi** (Код ТН ВЭД ЕАЭС) maydoniga kod yoki nomini yozib, ro'yxatdan tanlang.
+3. Saqlang.
+
+![Tovar kartasida kodni tanlash](../../../assets/tnved/tovarda.png)
+
+Maydon tovar va taomda ishlaydi. Yarim tayyor mahsulot va modifikatorda kulrang turadi.
+
+## Marka belgilari
+
+Ba'zi mahsulotlarda (suv, sut, sigaret) qadoqda maxsus kvadrat kod, ya'ni **markirovka** bo'ladi. Oynadagi ikki belgi shunga tegishli:
+
+- **Sotuvda marka kiritishni so'rash** (Запрашивать ввод марки при продаже);
+- **Marka skanerlashni o'tkazib yuborish mumkin** (Можно пропускать сканирование марки).
+
+:::caution[Bu belgilar hozircha kassaga ta'sir qilmaydi]
+Belgilab qo'ysangiz saqlanadi, lekin kassa shu belgiga qarab marka so'ramaydi. Markirovka kerak bo'lsa, qo'llab-quvvatlash xizmatiga murojaat qiling.
+:::
+
+## Hayotiy misollar
+
+### 1. Import qilingan pishloq
+
+Restoran pishloqni chet eldan o'zi olib keladi, buxgalter hujjat uchun kod so'radi.
+
+1. Bojxona hujjatidagi kodni oling, masalan 0406.
+2. U ro'yxatda bor-yo'qligini qarang. Bo'lmasa, qo'shing.
+3. «Pishloq» kartasida shu kodni tanlang.
+
+**Natija:** buxgalter [**Tovarlar**](../tovarlar/) ro'yxatida **TN VED** ustunini yoqib, hamma kodni birga ko'radi va Excel'ga chiqaradi.
+
+### 2. Oddiy choyxona
+
+Mahsulot bozordan olinadi, import yo'q.
+
+**Natija:** hech narsa qilish shart emas. Maydonni bo'sh qoldiring, tizim to'liq ishlaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| To'ldirmasam, nimadir ishlamay qoladimi? | Yo'q |
+| «Bunday TN VED kodi allaqachon bor» | Shu kod ro'yxatda turibdi. Topib, o'shani ishlating |
+| Kodni o'chirsam, tovarlar nima bo'ladi? | Tovarlar o'chmaydi. Faqat o'chirilgan kodni yangi tovarga tanlab bo'lmaydi |
+| Tahrirlash tugmasi kulrang | Bitta qatorni tanlang. Bir nechta tanlansa, **Guruh bo'yicha tahrirlash** ishlaydi |
+| Kerakli kodni qayerdan topaman? | Bojxona hujjati, yetkazib beruvchi yoki buxgalterdan |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "kod tanlanadigan tovar kartasi", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Ishlab chiqaruvchilar", ru: "Производители", izoh: "mahsulot qaysi mamlakatdan ekani", sahifa: "malumotnomalar/ishlab-chiqaruvchilar" },
+  { nomi: "Soliq kategoriyalari", ru: "Налоговые категории", izoh: "QQS stavkalari", sahifa: "malumotnomalar/soliq-kategoriyalari" },
+]} />

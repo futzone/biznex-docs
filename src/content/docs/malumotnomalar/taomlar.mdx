@@ -1,0 +1,261 @@
+---
+title: Taomlar (Блюда)
+description: Taom yaratish, narx qo'yish, texnologik karta (retsept) tuzish va tannarxni o'qish
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+import KartaAtamalari from '../../../components/KartaAtamalari.mdx';
+
+**Taom** — oshxonada tayyorlab, mijozga sotadigan narsa: osh, lag'mon, salat. «Taomlar» sahifasida taom yaratiladi, narxi qo'yiladi va **texnologik kartasi** (retsepti) yoziladi.
+
+Texnologik karta eng muhim qism. Unda bitta osh uchun qancha guruch va go'sht ketishi yoziladi. Shundan keyin tizim ikki ishni o'zi qiladi:
+
+- osh sotilganda guruch, go'sht va boshqalarni ombordan ayiradi;
+- oshning **tannarxini** hisoblaydi, ya'ni bir porsiya sizga necha pulga tushishini ko'rsatadi.
+
+:::note[Avval tovarlar, keyin taom]
+Retseptdagi har narsa oldin [Tovarlar](../tovarlar/) bo'limida bo'lishi kerak: guruch, go'sht, yog'.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Taomlar** (Товары и склады → Блюда).
+
+![Taomlar ro'yxati, raqamlar bilan belgilangan](../../../assets/taomlar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish ...** (Добавить ...) | Yangi taom kartasini ochadi |
+| 2 | **Guruh qo'shish ...** (Добавить группу ...) | Menyu bo'limini yaratadi: «Milliy taomlar», «Salatlar» |
+| 3 | **Amallar** (Действия) | Tanlangan taom bilan bajariladigan ishlar |
+| 4 | **Ko'rinish** (Вид) | Ro'yxat ko'rinishini sozlaydi |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 6 | **Qidiruv** (Поиск) | Nomi, artikuli yoki kodi bo'yicha topadi |
+| 7 | **«!»** belgisi | Taomning texnologik kartasi yo'q. Belgi guruhda ham chiqadi |
+| 8 | Belgisiz taom | Texnologik kartasi bor |
+
+«Ko'rinish» menyusi, qidiruv va tezkor tugmalar [Tovarlar](../tovarlar/#korinish-menyusi) sahifasidagi kabi ishlaydi.
+
+### Tovarlar sahifasidan farqi
+
+- **Qoldiq** ustuni yo'q: odatda taom emas, uning ingredientlari omborda turadi.
+- **Guruh** — kassadagi menyu bo'limi. Har taom biror guruhda bo'lishi shart.
+- **Excel'dan yuklash** tugmasi yo'q.
+- Coca-Cola kabi tayyor sotiladigan narsa bu yerda emas, [«Tovarlar»](../tovarlar/)da turadi.
+
+## Taom yaratish
+
+### 1-qadam. Guruh
+
+Kerakli guruh bo'lmasa, **Guruh qo'shish ...** ni bosing, nomini yozing va **OK** ni bosing. Tugma rangi kassa uchun, ixtiyoriy.
+
+![Guruh yaratish oynasi](../../../assets/taomlar/guruh.png)
+
+| Maydon | Oddiy tilda |
+|---|---|
+| **Guruh nomi** (Название номенклатурной группы) | Menyu bo'limining nomi: «Milliy taomlar» |
+| **Ota guruh** (Родительская номенклатурная группа) | Shu guruh qaysi katta guruh ichida turishi. Masalan, «Issiq ichimliklar» va «Sovuq ichimliklar» uchun ota guruh «Ichimliklar» bo'ladi. «(корень)» — hech qaysi guruh ichida emas, alohida turadi. Ko'p hollarda shuni qoldiring |
+| **Tugma rangi** (Цвет кнопки) | Kassadagi guruh tugmasining rangi |
+
+### 2-qadam. Taom kartasi
+
+**Qo'shish ...** ni bosing. Guruh nomi ustida o'ng tugmani bosib, **Qo'shish ...** ni tanlasangiz, guruh o'zi to'ldiriladi.
+
+![Yangi taom kartasi](../../../assets/taomlar/karta.png)
+
+1. **Nomi** (1): «Osh».
+2. **Nomenklatura turi** (2): «Taom» (Блюдо). Saqlangandan keyin o'zgarmaydi.
+3. **Ota guruh** (3): «Milliy taomlar».
+4. **Restoran preyskurantidagi narx** (4): sotuv narxi, masalan 35 000.
+5. **Saqlash** (Сохранить) ni bosing (6). Shundan keyin **Texnologik kartalar** bo'limida (5) retsept yozish mumkin.
+
+Artikul va tez terish kodini tizim o'zi beradi. Soliq cheki yoqilgan bo'lsa, **IKPU** va **qadoq kodi** ham kerak.
+
+### Kartadagi atamalar
+
+Yuqoridagi besh qadam taom yaratishga yetadi. Qolgan maydonlar nima ekanini shu jadvaldan bilib oling:
+
+<KartaAtamalari />
+
+**Asosiy taom bilan birga tayyorlash** (Готовить вместе с основным блюдом) belgisi taom boshqa taomga qo'shimcha bo'lib sotilganda kerak. Bilmasangiz, belgini o'z holida qoldiring.
+
+### Qayerda sotiladi
+
+Narx ostidagi ro'yxatda taom sotiladigan joylar belgilanadi: zal, olib ketish, yetkazib berish va boshqalar. Belgi olib tashlansa, taom o'sha joyda sotilmaydi.
+
+![Narx va sotuv joylari](../../../assets/taomlar/narx.png)
+
+**Erkin narx** (Свободная цена) belgilansa, narxni har safar kassir yozadi. Bunday taomning ingredientlari ombordan **avtomatik ayrilmaydi**.
+
+## Texnologik karta (retsept)
+
+Misol: 10 porsiya osh uchun retsept.
+
+![Texnologik kartani to'ldirish](../../../assets/taomlar/texkarta.png)
+
+1. **Texnologik kartalar** bo'limini oching va **Amallar → Yangi tex. karta yaratish** (Создать новую тех. карту) ni bosing (1).
+2. **Mahsulot nomi** ustunida (2) nomini yozib, ro'yxatdan tanlang: Guruch.
+3. **Brutto** (3) ga tozalanmagan holdagi miqdorni yozing: 1,2 kg.
+4. **Yo'qotish** foizlarini tekshiring (4 va 5). Ular tovar kartasidan o'zi keladi, kerak bo'lsa o'zgartiring.
+5. Qolgan ingredientlarni ham shunday qo'shing.
+6. **Qo'yish normasi** (Норма закладки) ga retsept necha porsiya uchun ekanini yozing (6): 10.
+7. [**Hisobdan chiqarish usulini**](#hisobdan-chiqarish-usuli) tanlang (7), odatda «Ingredientlarni yechish».
+8. Yuqoridagi **Saqlash** ni bosing (8).
+
+:::caution[Eng ko'p qilinadigan xato — norma]
+10 porsiyalik miqdorlarni yozib, normani 1 qoldirsangiz, tizim **har bir** osh uchun 1,2 kg guruch ayiradi. Miqdor va norma doim bir xil porsiya soniga tegishli bo'lsin.
+:::
+
+### Brutto, netto va chiqish
+
+| So'z | Ma'nosi | Go'sht misolida |
+|---|---|---|
+| **Brutto** (Брутто) | Ombordan olingan miqdor | 1 kg |
+| **Sovuq ishlovda yo'qotish** (Потери при холодной обработке) | Tozalash, artish, kesish | 10% |
+| **Netto** (Нетто) | Qozonga tushadigan miqdor | 0,9 kg |
+| **Issiq ishlovda yo'qotish** (Потери при горячей обработке) | Pishirish, qovurish | 30% |
+| **Tayyor mahsulot chiqimi** (Выход) | Likopchaga tushadigan miqdor | 0,63 kg |
+
+Sotuvda ombordan **brutto** ayriladi.
+
+### Hisobdan chiqarish usuli
+
+| Usul | Qachon tanlanadi | Sotilganda nima ayriladi |
+|---|---|---|
+| **Ingredientlarni yechish** (Списывать ингредиенты) | Taom buyurtma bo'yicha tayyorlanadi. Ko'p hollarda shu | Retseptdagi ingredientlar |
+| **Tayyor taomni yechish** (Списывать готовое блюдо) | Taom oldindan ko'p tayyorlab qo'yiladi: tort, somsa | Tayyor taomning o'zi |
+
+«Tayyor taomni yechish» tanlansa, tayyorlangan taomni [**Tayyorlash akti**](../../hujjatlar/tayyorlash-aktlari/) (Акт приготовления) bilan omborga kiritish shart. Aks holda qoldiq minusga ketadi.
+
+### Tannarxni o'qish
+
+![Osh tannarxi](../../../assets/taomlar/tannarx.png)
+
+Rasmdagi osh misolida:
+
+- **Chakana narx** (Розничная цена): 35 000 so'm.
+- **Tannarx**: bir porsiyaga 11 630 so'm.
+- **33,23%**: tannarx narxning uchdan biri. Bu son qancha past bo'lsa, taom shuncha foydali.
+- **(200,95%)**: ustama, ya'ni tannarx ustiga qo'yilgan foiz.
+
+Qisqartmalar tannarx qaysi narxdan hisoblanganini bildiradi:
+
+| Belgi | Ma'nosi |
+|---|---|
+| **ССН** | Ingredientlarning ombordagi o'rtacha narxi bo'yicha. Kundalik ishda shunga qarang |
+| **ССНПП** | Ingredientlarning oxirgi kirim narxi bo'yicha |
+| **ССС** | Taomning o'z o'rtacha tannarxi |
+| **СПП** | Oxirgi kirim bo'yicha tannarx |
+
+**Yulduzcha (\*)** — taxminiy qiymat: ingredient hali omborga kirim qilinmagan.
+
+### Retsept o'zgarganda
+
+Eski retseptni tahrirlash o'rniga yangisini yarating: **Amallar → Yangi tex. karta yaratish**. **Amal boshlanishi** (Начало действия) ga yangi retsept kuchga kiradigan sanani yozing. Shu sanagacha bo'lgan sotuvlar eski retsept bilan qoladi. Hamma retsept **Texnologik kartalar tarixi** da saqlanadi.
+
+### Boshqa bo'limlar
+
+- **Texnologiya** (Технология): tayyorlash tartibi va taom rasmi.
+- **Ishlab chiqish dalolatnomasi** (Акт проработки): sinov pishirishda o'lchangan haqiqiy yo'qotishlar.
+- [**Allergenlar**](../allergen-guruhlari/) (Аллергены): taomdagi allergenlar.
+- **Chop etish** (Печать): kartani qog'ozga chiqarish.
+
+## «Amallar» menyusi
+
+Avval taomni tanlang.
+
+![Amallar menyusi](../../../assets/taomlar/amallar.png)
+
+| Amal | Nima qiladi |
+|---|---|
+| **Nusxalash...** (Копировать...) | O'xshash taom uchun to'ldirilgan karta ochadi. Saqlanganda retsept va modifikatorlar ham ko'chadi |
+| **Tahrirlash...** (Редактировать...) | Taom kartasini ochadi |
+| **Ko'chirish...** (Переместить...) | Boshqa guruhga o'tkazadi |
+| **Modifikatorlarni tahrirlash...** (Редактировать модификаторы...) | [Qo'shimchalarni](../modifikatorlar/) bir necha taomga birdan sozlaydi |
+| **Foydalanuvchi xossalarini tahrirlash...** (Редактировать пользовательские свойства...) | [O'zingiz yaratgan qo'shimcha maydonlar](../foydalanuvchi-xossalari/) |
+| **O'chirish** va **Tiklash** (Удалить, Восстановить) | Pastda alohida yozilgan |
+| **Ozuqa qiymatini qayta hisoblash** (Пересчитать пищевую ценность) | Kaloriya, oqsil, yog' va uglevodni retsept bo'yicha hisoblaydi |
+| **Sotuvlar hisoboti** (Отчет о продажах) | Taom qancha sotilganini ko'rsatadi |
+| **Preyskurantni o'zgartirish buyrug'i** (Приказ об изменении прейскуранта) | Bir yoki ko'p taom narxini o'zgartiradi |
+| **Chop etish** va **Hisobot** (Печать, Отчет) | Ozuqa qiymati va retseptlarni chop etish, hisobotlar |
+
+**Tovar harakati** (Движение товара) oddiy taomda kulrang turadi, chunki uning o'zi omborda saqlanmaydi.
+
+### Ko'p taom narxini birdan o'zgartirish
+
+1. Taomlarni belgilang (Ctrl yoki ⌘ bosib turib).
+2. **Amallar → Preyskurantni o'zgartirish buyrug'i** ni bosing.
+3. Foizni yozib, **Qo'llash** ni bosing yoki har biriga yangi narxni qo'lda yozing.
+4. «Yangi narx» ustunini tekshiring va **OK** ni bosing.
+
+![Narxni 10 foizga oshirish](../../../assets/taomlar/narx-ozgartirish.png)
+
+Yangi narx **OK** bosilishi bilan kuchga kiradi. **Ustama bo'yicha hisoblash...** (Расчет по наценке...) narxni tannarx va ustamadan chiqarib beradi.
+
+## O'chirish va tiklash
+
+Taom o'chirilsa, retsepti ham u bilan birga olinadi. Tiklansa, retsept ham qaytadi.
+
+1. **O'chirish:** taomni tanlab, **Amallar → O'chirish** ni bosing va tasdiqlang.
+2. **Tiklash:** **Ko'rinish → O'chirilganlarni ko'rsatish** ni yoqing, ustidan chizilgan taomni o'ng tugma bilan bosib, **Tiklash** ni tanlang.
+
+Taomni butunlay o'chirib bo'lmaydi, u tarixda qoladi.
+
+:::caution[Guruhni o'chirishdan oldin]
+Avval ichidagi taomlarni boshqa guruhga ko'chiring. Guruhi o'chirilgan taom o'chirilsa, uni guruh tiklanmaguncha qaytarib bo'lmaydi.
+:::
+
+## Hayotiy misollar
+
+### 1. Menyuga osh qo'shish
+
+Oshpaz 10 porsiya oshga 1,2 kg guruch, 1 kg go'sht, 1 kg sabzi, 300 g piyoz va 250 g yog' ketishini aytdi.
+
+1. «Milliy taomlar» guruhida «Osh» ni 35 000 so'm narx bilan yarating.
+2. Texnologik kartaga beshta ingredientni kiriting, normani 10 qiling.
+3. Saqlang.
+
+**Natija:** tannarx 11 630 so'm chiqadi. Bitta osh sotilganda ombordan 120 g guruch, 100 g go'sht, 100 g sabzi, 30 g piyoz va 25 g yog' ayriladi.
+
+### 2. Go'sht qimmatladi, narxni oshirish kerakmi?
+
+1. «Osh» kartasida **Texnologik kartalar** ni oching.
+2. **ССНПП** ga qarang: u oxirgi xarid narxi bo'yicha hisoblaydi. Tannarx 15 000 so'mga chiqqan bo'lsa, bu 35 000 so'mlik narxning 43 foizi.
+3. Ko'p bo'lsa, **Preyskurantni o'zgartirish buyrug'i** bilan narxni oshiring.
+
+**Natija:** qaror taxminga emas, aniq raqamga asoslanadi.
+
+### 3. Sotuv bor, ingredient kamaymayapti
+
+Kechqurun 40 ta lag'mon sotilgan, lekin un qoldig'i o'zgarmagan. Retsepti yo'q taom sotilsa, tizim ingredientni emas, **taomning o'zini** ayiradi va u minusga tushadi.
+
+1. «Taomlar»da lag'mon yonida **«!»** bor-yo'qligini qarang. Bo'lsa, retsepti yo'q: uni yozing va **Amal boshlanishi** ga lag'mon birinchi sotilgan kunni qo'ying.
+2. Retsepti bo'lsa, **Amal boshlanishi** sanasi sotuv kunidan keyin emasligini tekshiring.
+3. **Erkin narx** belgilanmaganini tekshiring.
+
+**Natija:** oldingi 40 ta lag'mon ham qayta hisoblanadi, un ombordan ayriladi. Keyingi sotuvlar to'g'ri ketaveradi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Retsept yozib bo'lmayapti | Avval taomni **Saqlash** bilan saqlang |
+| Retsept saqladim, ro'yxatda tannarx 0 | **Yangilash** ni bosing |
+| Tannarx juda katta chiqdi | Normani tekshiring: 10 porsiyalik retseptda norma 10 bo'lsin |
+| Tannarx yonida yulduzcha bor | Ba'zi ingredientlar hali kirim qilinmagan, qiymat taxminiy |
+| «Ota guruhni tanlang» deyapti | Taom guruhsiz saqlanmaydi |
+| Hisobdan chiqarish usulini o'zgartirib bo'lmayapti | Bu retsept bo'yicha sotuv bor. Yangi texnologik karta yarating |
+| «Texkarta tarixi faqat ochiq davrda o'zgartiriladi» | [Hisob davri yopilgan](../../omborlar/hisob-sozlamalari/#davrni-yopish). Yangi retseptni ochiq davrdagi sanadan boshlang |
+| 1 birlik vazni 0 degan ogohlantirish | Taomni saqlashga xalaqit bermaydi. Taom boshqa retseptga kirsa, vaznini [**O'lchov birliklari**](../olchov-birliklari/) bo'limida yozing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "retsept uchun ingredientlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Yarim tayyor mahsulotlar", ru: "Заготовки", izoh: "retseptga kiradigan qiyma, sous, xamir", sahifa: "malumotnomalar/yarim-tayyor-mahsulotlar" },
+  { nomi: "Modifikatorlar", ru: "Модификаторы", izoh: "taomga qo'shimchalar", sahifa: "malumotnomalar/modifikatorlar" },
+  { nomi: "Tayyorlash aktlari", ru: "Акты приготовления", izoh: "oldindan tayyorlangan taomni omborga kiritish", sahifa: "hujjatlar/tayyorlash-aktlari" },
+  { nomi: "Sotuv aktlari", ru: "Акты реализации", izoh: "sotilgan taomlar bo'yicha ombordan nima ayrilgani", sahifa: "hujjatlar/sotuv-aktlari" },
+]} />

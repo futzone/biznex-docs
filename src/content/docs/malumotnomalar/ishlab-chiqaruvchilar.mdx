@@ -1,0 +1,137 @@
+---
+title: Ishlab chiqaruvchilar (Производители)
+description: Mahsulot kelib chiqqan mamlakatlar ro'yxati va uni tovarga ulash
+sidebar:
+  order: 9
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Bu sahifada mahsulotlaringiz **qaysi mamlakatda ishlab chiqarilgani** yoziladi. Mamlakatni bir marta qo'shasiz, keyin tovar kartasida ro'yxatdan tanlaysiz: «Un» — Qozog'iston, «Shakar» — O'zbekiston.
+
+:::note[Nomi chalg'itmasin]
+Sahifa «Ishlab chiqaruvchilar» deb atalsa ham, bu yerga zavod yoki firma emas, **mamlakat** kiritiladi. Qo'shish oynasining nomi ham «Yangi mamlakat» (Новая страна). Mahsulotni sizga sotadigan firma [boshqa joyda](#uch-xil-tushuncha) yoziladi.
+:::
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Oddiy oshxona, kafe, choyxona | **Yo'q**, o'tkazib yuboring |
+| Import mahsulot olasiz va qayerdan kelganini yozib borasiz | Ha |
+| Buxgalter yoki rahbar tovarda mamlakat ko'rsatilishini so'radi | Ha |
+
+Mamlakat faqat ma'lumot uchun: narx, qoldiq, tannarx va sotuvga ta'sir qilmaydi.
+
+### Uch xil tushuncha
+
+| Nima | Savol | Misol | Qayerda yoziladi |
+|---|---|---|---|
+| Ishlab chiqaruvchi | Qaysi mamlakatniki? | Qozog'iston | Shu sahifada |
+| Yetkazib beruvchi | Kimdan sotib olamiz? | Bozordagi un do'koni, ulgurji firma | [«Yetkazib beruvchilar»](../../omborlar/yetkazib-beruvchilar/) (Поставщики) da |
+| TN VED kodi | Bojxona raqami qanday? | 1701 | [TN VED kodlari](../tnved-kodlari/) da |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Ishlab chiqaruvchilar** (Товары и склады → Производители). Boshida ro'yxat bo'sh bo'ladi.
+
+![Ishlab chiqaruvchilar ro'yxati](../../../assets/ishlab-chiqaruvchilar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi mamlakat qo'shadi |
+| 2 | **Amallar** (Действия) | Tanlangan qator bilan ishlash menyusi, pastda tushuntirilgan |
+| 3 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilgan mamlakatlar ham chiqadi |
+
+### Amallar menyusi
+
+Avval qatorni tanlang, keyin **Amallar** ni bosing. Qator ustiga o'ng tugmani bossangiz ham ochiladi.
+
+![Amallar menyusi](../../../assets/ishlab-chiqaruvchilar/amallar.png)
+
+| Ekranda | Nima qiladi |
+|---|---|
+| **Tahrirlash...** (Редактировать...) | Nomi yoki kodlarini o'zgartiradi |
+| **O'chirish** (Удалить) | Ro'yxatdan oladi |
+| **Tiklash** (Восстановить) | O'chirilganini qaytaradi. Avval **O'chirilganlarni ko'rsatish** ni belgilang |
+| **Excel'ga eksport qilish** (Экспортировать в Excel) | Ro'yxatni Excel faylga yuklab beradi |
+
+## Mamlakat qo'shish
+
+![Yangi mamlakat oynasi](../../../assets/ishlab-chiqaruvchilar/oyna.png)
+
+To'rtala maydon ham majburiy. Kodlar xalqaro standartdan olinadi, ularni o'zingiz o'ylab topmaysiz: pastdagi jadvaldan ko'chiring.
+
+| Maydon | Nima yoziladi |
+|---|---|
+| **Raqamli kod** (Цифровой код) | Mamlakat raqami, faqat raqamlar |
+| **2 harfli kod** (2-х буквенный код) | Aynan 2 ta lotin harfi |
+| **3 harfli kod** (3-х буквенный код) | Aynan 3 ta lotin harfi |
+| **Nomi** (Наименование) | Mamlakat nomi |
+
+### Tayyor kodlar
+
+| Mamlakat | Raqamli | 2 harfli | 3 harfli |
+|---|---|---|---|
+| O'zbekiston | 860 | UZ | UZB |
+| Qozog'iston | 398 | KZ | KAZ |
+| Rossiya | 643 | RU | RUS |
+| Qirg'iziston | 417 | KG | KGZ |
+| Tojikiston | 762 | TJ | TJK |
+| Belarus | 112 | BY | BLR |
+| Turkiya | 792 | TR | TUR |
+| Xitoy | 156 | CN | CHN |
+| Hindiston | 356 | IN | IND |
+| Eron | 364 | IR | IRN |
+
+Boshqa mamlakat kerak bo'lsa, internetdan «ISO 3166» va mamlakat nomini qidiring.
+
+## Tovarga ulash
+
+1. [Tovarlar](../tovarlar/) da mahsulotni oching, masalan «Un».
+2. **Ishlab chiqaruvchi / importchi** (Производитель/импортер) maydoniga mamlakat nomini yozib, ro'yxatdan tanlang.
+3. Saqlang.
+
+![Un kartasida mamlakatni tanlash](../../../assets/ishlab-chiqaruvchilar/kartada.png)
+
+Tanlovni olib tashlash uchun maydon yonidagi **×** ni bosing.
+
+:::caution[Hozircha faqat kartada ko'rinadi]
+[Tovarlar ro'yxatida](../tovarlar/), [nakladnoy](../../hujjatlar/nakladnoylar/) va [inventarizatsiyada](../../hujjatlar/inventarizatsiyalar/) shu nomli ustun bor, lekin u hozircha **bo'sh** turadi. Mamlakatni ko'rish uchun tovar kartasini oching.
+:::
+
+## Hayotiy misollar
+
+### 1. Un Qozog'istondan keladi
+
+1. Shu sahifada Qozog'istonni qo'shing: 398, KZ, KAZ.
+2. «Un» kartasida Qozog'istonni tanlang.
+
+**Natija:** un qayerdan ekani kartada yozilib turadi, yangi xodim ham so'ramasdan biladi.
+
+### 2. Bir xil mahsulot ikki mamlakatdan
+
+Siz ham mahalliy, ham Turkiya makaronini olasiz, narxi ham har xil. Bitta tovarga faqat bitta mamlakat tanlanadi.
+
+1. Ikkita tovar yarating: «Makaron mahalliy» va «Makaron Turkiya».
+2. Har biriga o'z mamlakatini tanlang.
+
+**Natija:** qoldiq va narx ham alohida yuradi, ikkalasi aralashib ketmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Zavod nomini yozsam bo'ladimi? | Bu yer mamlakat uchun. Zavod nomini tovar nomiga qo'shing, masalan «Un (zavod nomi)» |
+| «Bunday kodli ishlab chiqaruvchi allaqachon mavjud» | Shu mamlakat ro'yxatda bor. Topib, o'shani tanlang |
+| «Aynan 2 ta lotin harfini kiriting» | Kodda raqam yoki kirill harfi bor. Jadvaldan ko'chiring |
+| O'chirsam, tovarlar nima bo'ladi? | Tovarlar qoladi, faqat bu mamlakat yangi tovarga tanlanmaydi |
+| Har filialda alohidami? | Yo'q, hamma filial uchun bitta ro'yxat |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "mamlakat tanlanadigan tovar kartasi", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "TN VED kodlari", ru: "Справочник кодов ТН ВЭД ЕАЭС", izoh: "import tovarning bojxona kodi", sahifa: "malumotnomalar/tnved-kodlari" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "mahsulotni sizga sotadigan firmalar", sahifa: "omborlar/yetkazib-beruvchilar" },
+]} />

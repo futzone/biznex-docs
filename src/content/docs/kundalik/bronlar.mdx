@@ -1,0 +1,146 @@
+---
+title: Bronlar (Брони)
+description: Stolni oldindan band qilish, mehmon kelganda va kelmaganda nima qilish
+sidebar:
+  order: 5
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Jasur aka qo'ng'iroq qildi: «Ertaga soat yettida 8 kishi boramiz, tug'ilgan kun». Siz «xo'p» dedingiz va daftarga yozdingiz. Ertasi kuni boshqa administrator smenada edi, daftarni ko'rmadi va stolga boshqa mehmon o'tqazdi.
+
+**Bron** — stolni oldindan band qilib qo'yish. Yozib qo'ysangiz, kassadagi odam ham ko'radi va o'sha vaqtga stolni ikki kishiga berib bo'lmaydi.
+
+## Sahifa ko'rinishi
+
+![Bronlar ro'yxati](../../../assets/bronlar/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yangi bron** (Новая бронь) | Stolni band qilish |
+| 2 | Kartalar | Jami, bugungi, kutilayotgan va tasdiqlangan bronlar |
+| 3 | Qidiruv | Mehmon ismi yoki telefoni bo'yicha |
+| 4 | Holat filtri | Masalan, faqat hali tasdiqlanmaganlar |
+| 5 | Sana filtri | Bugun, ertaga, shu hafta |
+| 6 | **Status** (Статус) | Bron qaysi bosqichda |
+| 7 | Ko'z | Bron kartasini ochish |
+| 8 | Qalam | O'zgartirish |
+| 9 | Savatcha | O'chirish |
+
+## Bron yozish
+
+**Yangi bron** ni bosing.
+
+![Yangi bron oynasi](../../../assets/bronlar/yangi-bron.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Ism** (Имя) * | Mehmon ismi |
+| 2 | **Telefon** (Телефон) | Kechiksa qo'ng'iroq qilasiz. Majburiy emas, lekin doim yozing |
+| 3 | **Sana** (Дата) * | Qaysi kun |
+| 4 | **Vaqt** (Время) * | Soat nechada keladi |
+| 5 | **Mehmonlar soni** (Количество гостей) * | Tanlangan stollarga sig'ishi kerak |
+| 6 | **Davomiylik** (Длительность) | Necha **daqiqa** o'tiradi. 3 soat bo'lsa 180 |
+| 7 | **Stollar** (Выбор столов) * | Bitta yoki bir nechta. Qavsdagi son nechta joyligi |
+| 8 | **Eslatma** (Заметки) | «Tort bo'ladi», «bolalar stuli kerak» |
+
+:::caution[6-maydonga qarang]
+Yangi oynada **60 daqiqa** turadi. Tug'ilgan kun uchun bu kam: bir soatdan keyin shu stolni boshqaga ham bron qilib berish mumkin bo'lib qoladi. Kamida 120–180 yozing.
+:::
+
+### Stol band bo'lsa
+
+Avval sana va vaqtni yozing (1). O'sha paytga bron qilingan stolda **BAND** (ЗАНЯТ) yozuvi chiqadi (2) va uni tanlab bo'lmaydi.
+
+![3-stol soat 20:00 ga band](../../../assets/bronlar/band-stol.png)
+
+Rasmda Jasur aka 3-stolni 19:00 dan 22:00 gacha olgan. Soat 20:00 ga boshqa bron yozmoqchi bo'lsangiz, 3-stol berilmaydi. 22:00 ga esa beriladi.
+
+## Bron qanday o'tadi?
+
+![Bron kartasi](../../../assets/bronlar/karta.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | Holati | Hozir **Kutilmoqda** |
+| 2 | Eslatma | Mehmonning iltimosi |
+| 3 | **Tasdiqlash** (Подтвердить) | Mehmon bilan kelishildi |
+| 4 | **Tahrirlash** (Редактировать) | Vaqt, stol yoki sonini o'zgartirish |
+| 5 | **Bekor qilish** (Отменить) | Mehmon kelmaydigan bo'ldi, stol bo'shaydi |
+
+| Holat | Ma'nosi | Stol |
+|---|---|---|
+| **Kutilmoqda** (В ожидании) | Yozildi, hali tasdiqlanmagan | band |
+| **Tasdiqlangan** (Подтверждено) | Aniq kelishadi | band |
+| **Keldi** (Пришёл) | Mehmon restoranda, hali o'tirmagan | band |
+| **Stolda** (За столом) | O'tirdi | band |
+| **Tugallangan** (Завершено) | Ketdi | bo'sh |
+| **Bekor qilingan** (Отменено) | Oldindan bekor qildi | bo'sh |
+| **Kelmadi** (Не пришёл) | Vaqti o'tdi, kelmadi | bo'sh |
+
+Oxirgi uchtasi yakuniy: ulardan boshqa holatga qaytarib bo'lmaydi. Kerak bo'lsa, yangi bron yozing.
+
+**Kutilmoqda** ham stolni band qiladi. Tasdiqlash faqat sizga belgi: mehmonga SMS yoki xabar **bormaydi**, o'zingiz qo'ng'iroq qilasiz.
+
+## Kassada nima ko'rinadi?
+
+| Vaqt | Kassada |
+|---|---|
+| Bronga 30 daqiqadan ko'p | Stol oddiy, mehmon o'tqazsa bo'ladi |
+| 30 daqiqa yoki kamroq qoldi | Stolda bron vaqti yozilgan ogohlantirish chiqadi |
+| Vaqti keldi | Stolni bossa, ikki tanlov chiqadi: **Buyurtma yaratish** (Создать заказ) yoki **Stolni bo'shatish** (Освободить стол) |
+
+Mehmon kelsa, kassir **Buyurtma yaratish** ni bosadi. Hisob yopilgach, stol o'zi bo'shaydi.
+
+**Mehmon kelmasa,** davomiyligi tugaganidan keyin 10 daqiqa ichida bron o'zi **Kelmadi** bo'ladi va stol bo'shaydi. Kutib o'tirmasangiz, bronni o'zingiz bekor qiling.
+
+## Oldindan to'lov (depozit)
+
+Bu oynada depozit maydoni yo'q. Uni ikki joyda yozsa bo'ladi: kassadagi bron oynasida yoki **Stollar → Narxlar va qoidalar → Bronlar** (Столы → Цены и правила → Брони) da.
+
+:::danger[Depozit hisobdan o'zi ayrilmaydi]
+U faqat **eslatma** sifatida turadi: kassadagi pulga ham, mehmonning hisobiga ham o'zi qo'shilmaydi. Mehmon 200 000 so'm bergan bo'lsa, kassirga ayting: yakuniy hisobda buni o'zi hisobga olsin. Aks holda mehmon ikki marta to'laydi.
+:::
+
+## Hayotiy misollar
+
+### 1. Tug'ilgan kun, 8 kishi
+
+1. **Yangi bron**: Jasur aka, telefoni, ertaga 19:00, 8 kishi, 180 daqiqa.
+2. 10 kishilik 3-stolni tanlang, eslatmaga «Tort bo'ladi» deb yozing.
+3. Ertalab qo'ng'iroq qiling. «Boramiz» desa, **Tasdiqlash** ni bosing.
+
+**Natija:** kim smenada bo'lsa ham, 18:30 dan stol yonida bron vaqti turadi.
+
+### 2. 18 kishi, bitta stolga sig'maydi
+
+Yangi bronda ikkita yonma-yon stolni tanlang: 1-stol va 2-stol, jami 20 joy.
+
+**Natija:** ikkala stol ham band bo'ladi. Birining hisobi yopilsa, faqat o'sha bo'shaydi, ikkinchisida o'tirganlar bemalol davom etadi.
+
+### 3. Mehmon 40 daqiqa kechikdi
+
+Bron 19:00–21:00. Soat 19:40, mehmon yo'q, eshikda esa boshqa oila kutyapti.
+
+1. Telefon qiling. Kelmasa, **Bekor qilish** ni bosing.
+2. Kutayotgan oilani o'tqazing.
+
+**Natija:** stol 21:00 gacha bo'sh turib qolmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| **Saqlash** bosilmayapti | Ism, sana, vaqt, son va stol to'ldirilganini tekshiring. Mehmonlar stolga sig'masa ham saqlanmaydi |
+| «O'tgan sana yoki vaqt tanlab bo'lmaydi» | Vaqt o'tib ketgan. Kelgan mehmonga bron emas, darhol buyurtma oching |
+| Stollar ro'yxati bo'sh | Avval [Stollar](../stollar/) da stol qo'shing |
+| O'chirish va bekor qilish farqi nima? | Bekor qilingan bron ro'yxatda qoladi, o'chirilgani yo'qoladi. Mehmon kelmaydigan bo'lsa, **bekor qiling** |
+| Mehmon o'zi internetdan bron qila oladimi? | Bu sahifada bronni xodim yozadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Stollar", ru: "Столы", izoh: "zallar, stollar va xona narxi", sahifa: "kundalik/stollar" },
+  { nomi: "Dashboard", ru: "Дашборд", izoh: "nechta stol band", sahifa: "kundalik/dashboard" },
+  { nomi: "Mijozlar", ru: "Клиенты", izoh: "doimiy mehmonlar", sahifa: "kundalik/mijozlar" },
+]} />

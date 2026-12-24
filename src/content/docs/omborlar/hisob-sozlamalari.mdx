@@ -1,0 +1,169 @@
+---
+title: Hisob sozlamalari (Настройки учета)
+description: QQS, davrni yopish, tannarxni qayta hisoblash va hujjat vaqtlari
+sidebar:
+  order: 4
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Bu sahifada ombor hisobining **umumiy qoidalari** turadi: narxlar QQS bilanmi, eski oyni kim o'zgartira oladi, hujjatlarga qaysi vaqt qo'yiladi.
+
+Bir marta sozlanadi, keyin kamdan-kam ochiladi. Sozlamalar tanlangan **filial** uchun ishlaydi.
+
+## Sizga kerakmi?
+
+Ko'p restoranga standart sozlama yetadi. Uchta holatda bu yerga kirasiz:
+
+| Holat | Qaysi qism |
+|---|---|
+| Oy hisobi topshirildi, endi hech kim o'zgartirmasin | [Davrni yopish](#davrni-yopish) |
+| Tannarx noto'g'ri ko'rinyapti | [Tannarxni qayta hisoblash](#tannarxni-qayta-hisoblash) |
+| QQS to'lovchisiz | [QQS](#qqs) |
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Hisob sozlamalari** (Товары и склады → Настройки учета).
+
+![Hisob sozlamalari sahifasi](../../../assets/hisob-sozlamalari/sahifa.png)
+
+| № | Ekranda | Nima uchun |
+|---|---|---|
+| 1 | **Saqlash** (Сохранить) | O'zgarishlarni saqlaydi. Usiz hech narsa kuchga kirmaydi |
+| 2 | **Umumiy** (Общие) | QQS, qo'shimcha xarajat, kelajak sanasi |
+| 3 | **Hisob kuni** (Учетный день) | Ish kuni qachon boshlanib, qachon tugashi |
+| 4 | **Davrni yopish** (Закрытие периода) | Eski sanalarni qulflash |
+| 5 | **Tannarxni qayta hisoblash** (Пересчет себестоимости) | Tannarxni tanlangan sanadan yangilash |
+
+Eng pastda **Hujjatlarning standart vaqti** (Время документов по умолчанию) jadvali bor.
+
+**Kulrang maydonlar** hali ishlamaydi, ularga e'tibor bermang.
+
+## Umumiy
+
+### QQS
+
+| Sozlama | Belgilangan bo'lsa | Belgilanmagan bo'lsa |
+|---|---|---|
+| **Nakladnoyda narxlar QQS bilan** (Цены в накладных указываются с НДС) | Yozgan narxingiz ichida QQS bor | Narx QQSsiz yoziladi, QQS ustiga qo'shiladi: 100 000 → 112 000 |
+| **QQSni tannarxdan ajratish** (Выделять сумму НДС из себестоимости) | Mahsulot omborga QQSsiz narxda tushadi: 112 000 emas, 100 000 | Omborga QQS bilan tushadi |
+
+QQS to'lovchi bo'lmasangiz, ikkalasiga tegmang. To'lovchi bo'lsangiz, ikkinchisini buxgalteringiz bilan kelishib belgilang.
+
+O'zgarish yangi hujjatlarga ta'sir qiladi. Yetkazib beruvchiga qarz har doim QQS bilan hisoblanadi.
+
+### Qo'shimcha xarajatlar
+
+**Qo'shimcha xarajatlarni taqsimlash usuli** (Алгоритм распределения доп. расходов) — [nakladnoydagi yo'lkira](../../hujjatlar/nakladnoylar/#yetkazib-berish-va-boshqa-xarajatlar) kabi xarajat mahsulotlar tannarxiga qanday bo'linishi:
+
+- **summa bo'yicha** (по сумме): qimmat mahsulotga ko'proq tushadi. Ko'pchilikka shu mos;
+- **miqdor bo'yicha** (по количеству): ko'p miqdordagi mahsulotga ko'proq tushadi;
+- **taqsimlanmaydi** (не распределяются): tannarxga qo'shilmaydi.
+
+Bu faqat standart qiymat. Har nakladnoyda boshqasini tanlash mumkin.
+
+### Kelajak sanasi
+
+**Sana bugungidan ko'p oshmasligi kerak** (Дата не может превышать текущую более чем на) sanani yozishdagi xatodan saqlaydi. Kimdir 2026 o'rniga 2027 yozsa, tizim «Hujjat sanasi kelajakda» deb so'raydi.
+
+Bu taqiq emas: tasdiqlansa, hujjat saqlanadi. **1 kun** qoldiring.
+
+## Hisob kuni
+
+Kassa smenasi **qaysi sanaga** yozilishini belgilaydi. Tungacha ishlaydigan joylar uchun muhim.
+
+| Ish vaqti | Boshlanishi | Tugashi | Natija |
+|---|---|---|---|
+| Kunduzgi kafe | 06:00 | 23:00 | 23:00 dan keyin ochilgan smena ertangi kunga yoziladi |
+| Tungi 03:00 gacha | 10:00 | 03:00 | 01:00 da ochilgan smena kechagi kunga yoziladi |
+
+Ochilgan smenaning sanasi keyin o'zgarmaydi. Bu maydonlar umumiy **Sozlamalar** bo'limida ham bor, ikkalasi bitta sozlama.
+
+## Davrni yopish
+
+**Davrni yopish** — eski sanalarni qulflash. Oy hisoboti topshirilgach, kimdir o'tgan oyga nakladnoy qo'shsa, raqamlar o'zgarib ketadi. Yopilgan davrga hujjat qo'shib ham, undagini o'zgartirib ham bo'lmaydi.
+
+![Davrni yopish](../../../assets/hisob-sozlamalari/davr.png)
+
+| Maydon | Kim uchun yopiq |
+|---|---|
+| **Dastlabki yopilish sanasi** (Предварительное закрытие по) | Hammaga, faqat **«Yopilgan davrda tahrirlash»** (Правка в закрытом периоде) huquqi borlarga ochiq |
+| **Yakuniy yopilish sanasi** (Окончательное закрытие по) | Hammaga, rahbarga ham |
+
+Ko'rsatilgan kunning o'zi ham yopiladi: 30-noyabr yozilsa, 30-noyabr ham qulflanadi.
+
+**Tartibi:**
+
+1. Oy tugadi: **dastlabki** sanaga oyning oxirgi kunini yozing. Buxgalter xatolarni tuzatadi.
+2. Hisobot topshirildi: **yakuniy** sanaga ham shu kunni yozing.
+3. Har safar **Saqlash** ni bosing.
+
+Dastlabki sana yakuniydan oldin bo'la olmaydi. Kassadagi sotuvlar to'xtamaydi, ular har doim yoziladi.
+
+:::tip[Xato yopib qo'ydingizmi?]
+Sanani o'chirib yoki orqaga surib saqlang, davr yana ochiladi. Shuning uchun bu sahifani tahrirlash huquqini faqat ishonchli odamga bering.
+:::
+
+## Tannarxni qayta hisoblash
+
+Tizim tannarxni odatda o'zi yangilab turadi. Raqam shubhali ko'rinsa, qo'lda qayta hisoblatasiz.
+
+1. **Tannarxni qaysi sanadan qayta hisoblash** (Пересчитать себестоимость с даты) ga sanani yozing.
+2. **Tannarxni qayta hisoblash** (Пересчитать себестоимость) ni bosib, tasdiqlang.
+
+Tugagach, natija chiqadi: «omborlar 1, tovarlar 4, o'zgargan hujjatlar 0». **0** bo'lsa, tannarx avvaldan to'g'ri bo'lgan.
+
+Miqdorlar o'zgarmaydi, faqat pul qiymati yangilanadi. Sana yopilgan davrga tushsa, tizim rad etadi. Davr yopilganidan **keyingi** kunni yozing.
+
+## Hujjatlarning standart vaqti
+
+Yangi hujjat ochilganda vaqt shu jadvaldan qo'yiladi.
+
+![Hujjatlarning standart vaqti](../../../assets/hisob-sozlamalari/vaqtlar.png)
+
+**Nega muhim?** Tizim bir kundagi hujjatlarni vaqt bo'yicha ketma-ket hisoblaydi. Kirim 09:00 da, [inventarizatsiya](../../hujjatlar/inventarizatsiyalar/) 23:59 da turgani uchun, avval mahsulot keladi, sanash esa kun oxirida bo'ladi.
+
+| Vaqt | Ma'nosi |
+|---|---|
+| **Belgilangan** (Заданное) | Har doim yozilgan soat |
+| **Joriy** (Текущее) | Hujjat ochilgan payt |
+| **Smena yopilish vaqti** (Время закрытия смены) | Hozircha 23:59 |
+
+Standart vaqtlar to'g'ri tanlangan, sababsiz o'zgartirmang. Bitta hujjatning vaqtini uning o'zida o'zgartirish mumkin.
+
+## Hayotiy misollar
+
+### 1. O'tgan oyning foydasi o'zgarib ketdi
+
+Noyabr hisoboti topshirilgan edi. Dekabrda omborchi yangi nakladnoyga adashib 25-noyabr sanasini qo'ydi va noyabr raqamlari o'zgardi.
+
+**Yechim:** ikkala yopilish sanasiga 30.11.2026 yozing.
+
+**Natija:** endi shunday sana qo'yilsa, tizim «Davr yakuniy yopilgan» deb saqlamaydi.
+
+### 2. Kafe tungi soat 2 gacha ishlaydi
+
+Yarim tundan keyin ochilgan smena ertangi kunga yozilib, kunlik savdo chalkashyapti.
+
+**Yechim:** hisob kunini 10:00 – 03:00 qiling.
+
+**Natija:** soat 01:00 da ochilgan smena kechagi kun hisobiga tushadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Davr … gacha yakuniy yopilgan» | Hujjat sanasi yopilgan davrda. Sanani tekshiring yoki rahbardan davrni ochishni so'rang |
+| Ombor minusga tushishini qanday taqiqlayman? | Bu yerda emas: xodim rolidan **«Minusga o'tkazish»** (Проведение в минус) huquqini oling. U holda hujjat faqat qoralama bo'lib saqlanadi |
+| Davrni avtomatik yopsa bo'ladimi? | Hozircha yo'q, faqat qo'lda |
+| QQS sozlamasini o'zgartirsam, eski nakladnoylar o'zgaradimi? | O'z-o'zidan yo'q. Lekin eski nakladnoyni qayta o'tkazsangiz, tannarxi yangi qoida bilan hisoblanadi |
+| Xatoni kim qilganini qayerdan bilaman? | Hujjat ro'yxatidagi [O'zgarishlarni ko'rsatish](../../hujjatlar/nakladnoylar/#hamma-hujjatda-bor-tugmalar) tugmasidan |
+| O'zgartirdim, lekin ishlamadi | Yuqoridagi **Saqlash** ni bosganingizni va to'g'ri filial tanlanganini tekshiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "QQS va qo'shimcha xarajatlar shu yerda ishlaydi", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Soliq kategoriyalari", ru: "Налоговые категории", izoh: "QQS stavkalari", sahifa: "malumotnomalar/soliq-kategoriyalari" },
+  { nomi: "Omborlar", ru: "Склады", izoh: "omborlar ro'yxati", sahifa: "omborlar/omborlar" },
+]} />

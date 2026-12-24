@@ -1,0 +1,42 @@
+---
+// Changelog bandi. Sarlavha markdown'da (`## ...`) turadi, shunda u mundarijaga tushadi.
+import { CalendarDays, FlaskConical, CircleCheck } from '@lucide/astro';
+interface Props { sana: string; holat?: 'sinov' | 'ishda'; yangi?: string[]; yaxshilandi?: string[]; tuzatildi?: string[] }
+const { sana, holat, yangi, yaxshilandi, tuzatildi } = Astro.props;
+const guruhlar = [
+  { tur: 'yangi', nomi: 'Yangi', bandlar: yangi },
+  { tur: 'yaxshilandi', nomi: 'Yaxshilandi', bandlar: yaxshilandi },
+  { tur: 'tuzatildi', nomi: 'Tuzatildi', bandlar: tuzatildi },
+].filter((g) => g.bandlar?.length);
+---
+
+<div class="reliz not-content">
+  <p class="meta">
+    <span><CalendarDays size={14} aria-hidden="true" />{sana}</span>
+    {holat === 'ishda' && <span class="holat ishda"><CircleCheck size={13} aria-hidden="true" />Ishga tushgan</span>}
+    {holat === 'sinov' && <span class="holat sinov"><FlaskConical size={13} aria-hidden="true" />Sinovda</span>}
+  </p>
+  {guruhlar.map((g) => (
+    <div class="guruh">
+      <span class:list={['yorliq', g.tur]}>{g.nomi}</span>
+      <ul>{g.bandlar!.map((b) => <li set:html={b} />)}</ul>
+    </div>
+  ))}
+</div>
+
+<style>
+  .reliz { margin-top: 0.875rem; padding: 1.125rem 1.25rem; border: 1px solid var(--chiziq); border-radius: 0.875rem; background: var(--karta); display: flex; flex-direction: column; gap: 1rem; }
+  .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.625rem; font-size: 0.8125rem; color: var(--matn-sokin); }
+  .meta span { display: inline-flex; align-items: center; gap: 0.375rem; }
+  .holat, .yorliq { font-size: 0.75rem; font-weight: 600; padding: 0.1875rem 0.5625rem; border-radius: 99px; }
+  .ishda, .yangi { background: var(--brend-och); color: var(--brend-matn); }
+  .sinov, .tuzatildi { background: var(--sariq-och); color: var(--sariq-matn); }
+  .yaxshilandi { background: var(--kok-och); color: var(--kok-matn); }
+  .guruh { display: grid; grid-template-columns: 6.5rem 1fr; gap: 0.75rem; align-items: start; }
+  .yorliq { justify-self: start; }
+  ul { padding-inline-start: 1.125rem; display: flex; flex-direction: column; gap: 0.4375rem; font-size: 0.9375rem; line-height: 1.55; color: var(--matn-ikkinchi); }
+  li::marker { color: var(--matn-sokin); }
+  li :global(b) { color: var(--sl-color-white); font-weight: 600; }
+  li :global(a) { color: var(--brend-matn); }
+  @media (max-width: 40rem) { .guruh { grid-template-columns: 1fr; gap: 0.5rem; } }
+</style>

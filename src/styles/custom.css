@@ -1,0 +1,162 @@
+/*
+  Biznex palitrasi: ilovadagi yashil (#38A169 va uning to'q-och tuslari) hamda ko'k-kulrang (#1A202C … #F7FAFC).
+  Manba: biznex-cloud apps/_shared-ui/index.css. Yangi rang o'ylab topilmaydi, shu yerdan olinadi.
+*/
+:root {
+  --sl-font: 'Inter Variable';
+  --brend: #38a169;
+  --sl-content-width: 48rem;
+  --sl-sidebar-width: 18.5rem;
+  --sl-line-height: 1.7;
+  --sl-text-h2: 1.5rem;
+  --sl-text-h3: 1.1875rem;
+  --sl-text-h4: 1.0625rem;
+
+  /* Qorong'i */
+  --sl-color-white: #f7fafc;
+  --sl-color-gray-1: #edf2f7;
+  --sl-color-gray-2: #cbd5e0;
+  --sl-color-gray-3: #a0aec0;
+  --sl-color-gray-4: #718096;
+  --sl-color-gray-5: #2d3748;
+  --sl-color-gray-6: #1a202c;
+  --sl-color-black: #12161f;
+  --sl-color-accent-low: #163527;
+  --sl-color-accent: #38a169;
+  --sl-color-accent-high: #9ae6b4;
+  --sl-color-text-accent: #68d391;
+  --sl-color-bg-nav: rgb(18 22 31 / 0.85);
+  --sl-color-bg-sidebar: #151a24;
+  --sl-color-hairline: #232b39;
+  --sl-color-hairline-light: #232b39;
+  --sl-color-hairline-shade: #232b39;
+  --matn-ikkinchi: #cbd5e0;
+  --matn-sokin: #8a98ad;
+  --chiziq: #283244;
+  --karta: #171d28;
+  --ustida: rgb(255 255 255 / 0.055);
+  --brend-och: rgb(56 161 105 / 0.17);
+  --brend-matn: #8be0ab;
+  --sariq-och: rgb(214 158 46 / 0.16);
+  --sariq-matn: #f6d47a;
+  --kok-och: rgb(66 153 225 / 0.16);
+  --kok-matn: #90cdf4;
+  --qizil-och: rgb(229 62 62 / 0.16);
+  --qizil-matn: #feb2b2;
+}
+:root[data-theme='light'] {
+  --sl-color-white: #1a202c;
+  --sl-color-gray-1: #1a202c;
+  --sl-color-gray-2: #2d3748;
+  --sl-color-gray-3: #4a5568;
+  --sl-color-gray-4: #718096;
+  --sl-color-gray-5: #cbd5e0;
+  --sl-color-gray-6: #edf2f7;
+  --sl-color-gray-7: #f7fafc;
+  --sl-color-black: #ffffff;
+  --sl-color-accent-low: #c6f6d5;
+  --sl-color-accent: #2f855a;
+  --sl-color-accent-high: #22543d;
+  --sl-color-text-accent: #276749;
+  --sl-color-bg-nav: rgb(255 255 255 / 0.85);
+  --sl-color-bg-sidebar: #fafbfc;
+  --sl-color-hairline: #e2e8f0;
+  --sl-color-hairline-light: #e2e8f0;
+  --sl-color-hairline-shade: #e2e8f0;
+  --matn-ikkinchi: #4a5568;
+  --matn-sokin: #647187;
+  --chiziq: #e2e8f0;
+  --karta: #ffffff;
+  --ustida: rgb(26 32 44 / 0.05);
+  --brend-och: #e6f6ec;
+  --brend-matn: #276749;
+  --sariq-och: #fef6dc;
+  --sariq-matn: #7b5310;
+  --kok-och: #e8f3fc;
+  --kok-matn: #2a5f8f;
+  --qizil-och: #fdecec;
+  --qizil-matn: #9b2c2c;
+}
+
+/* Ramka */
+header.header { backdrop-filter: blur(10px); }
+.sidebar-content { padding: 1rem 0.875rem 2rem; }
+site-search button[data-open-modal] { border-radius: 0.625rem; border-color: var(--chiziq); background: var(--karta); }
+site-search button[data-open-modal]:hover { border-color: var(--brend); }
+.content-panel + .content-panel { border-top: 0; }
+.content-panel:first-of-type { padding-bottom: 0.5rem; }
+::selection { background: rgb(56 161 105 / 0.28); }
+
+/* Mundarija */
+starlight-toc h2 { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em; color: var(--matn-sokin); margin-bottom: 0.5rem; }
+starlight-toc ul { border-inline-start: 1px solid var(--chiziq); }
+starlight-toc a { font-size: 0.8125rem; color: var(--matn-sokin); border-inline-start: 2px solid transparent; margin-inline-start: -1px; transition: color 0.15s; }
+starlight-toc a:hover { color: var(--sl-color-white); }
+starlight-toc a[aria-current='true'] { color: var(--brend-matn); border-inline-start-color: var(--brend); font-weight: 550; }
+
+/* Matn */
+.sl-markdown-content { color: var(--matn-ikkinchi); }
+.sl-markdown-content strong { color: var(--sl-color-white); font-weight: 600; }
+.sl-markdown-content :is(h2, h3, h4) { letter-spacing: -0.015em; font-weight: 650; }
+.sl-markdown-content h2 { margin-top: 2.75rem !important; padding-top: 1.75rem; border-top: 1px solid var(--chiziq); }
+.sl-markdown-content > :first-child:is(h2) { border-top: 0; padding-top: 0; margin-top: 0 !important; }
+.sl-markdown-content .sl-heading-wrapper.level-h2 { margin-top: 2.75rem; padding-top: 1.75rem; border-top: 1px solid var(--chiziq); }
+.sl-markdown-content .sl-heading-wrapper.level-h2 h2 { border: 0; padding-block: 0; margin-block: 0 !important; }
+.sl-markdown-content a:not(.karta, .bosh-tugma, .sl-anchor-link) { color: var(--brend-matn); font-weight: 500; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.sl-markdown-content a:not(.karta, .bosh-tugma, .sl-anchor-link):hover { text-decoration-color: currentColor; }
+.sl-markdown-content :is(ul, ol) > li::marker { color: var(--brend); font-weight: 600; }
+
+/* Skrinshot: bosilsa kattalashadi (sayt/Matn.astro) */
+.sl-markdown-content img { border: 1px solid var(--chiziq); border-radius: 0.75rem; box-shadow: 0 12px 32px -18px rgb(26 32 44 / 0.35); cursor: zoom-in; transition: border-color 0.18s; }
+.sl-markdown-content img:is(:hover, :focus-visible) { border-color: var(--brend); }
+
+/* Jadval */
+.sl-markdown-content table { display: table; width: 100%; border: 1px solid var(--chiziq); border-radius: 0.75rem; border-collapse: separate; border-spacing: 0; overflow: hidden; font-size: 0.9375rem; line-height: 1.55; background: var(--karta); }
+.sl-markdown-content :is(th, td) { padding: 0.6875rem 0.9375rem; border-bottom: 1px solid var(--chiziq); vertical-align: top; }
+.sl-markdown-content :is(th, td):first-child { padding-inline-start: 0.9375rem; }
+.sl-markdown-content :is(th, td):last-child { padding-inline-end: 0.9375rem; }
+.sl-markdown-content th { background: var(--ustida); font-size: 0.8125rem; font-weight: 600; color: var(--matn-ikkinchi); }
+.sl-markdown-content thead:not(:has(th:not(:empty))) { display: none; }
+.sl-markdown-content tbody tr:last-child td { border-bottom: 0; }
+.sl-markdown-content tbody tr:hover td { background: color-mix(in srgb, var(--brend) 5%, transparent); }
+@media (max-width: 50rem) { .sl-markdown-content table { display: block; overflow-x: auto; } }
+
+/* Eslatmalar */
+.starlight-aside { border: 1px solid color-mix(in srgb, var(--sl-color-asides-border) 28%, transparent); border-radius: 0.875rem; padding: 0.9375rem 1.125rem; color: var(--matn-ikkinchi); }
+.starlight-aside__title { font-size: 0.9375rem; }
+.starlight-aside__content { font-size: 0.9375rem; }
+.starlight-aside--note { --sl-color-asides-text-accent: var(--kok-matn); --sl-color-asides-border: #4299e1; background: var(--kok-och); }
+.starlight-aside--tip { --sl-color-asides-text-accent: var(--brend-matn); --sl-color-asides-border: var(--brend); background: var(--brend-och); }
+.starlight-aside--caution { --sl-color-asides-text-accent: var(--sariq-matn); --sl-color-asides-border: #d69e2e; background: var(--sariq-och); }
+.starlight-aside--danger { --sl-color-asides-text-accent: var(--qizil-matn); --sl-color-asides-border: #e53e3e; background: var(--qizil-och); }
+
+/* Bosh sahifa */
+.bosh-kirish { padding: 2.25rem 2rem; border-radius: 1.125rem; color: #e6f6ec; background: radial-gradient(120% 160% at 100% 0%, #0e9f8e 0%, transparent 55%), linear-gradient(135deg, #1a202c, #22543d); }
+.bosh-kirish .katta { font-size: clamp(1.625rem, 1.2rem + 2vw, 2.375rem); line-height: 1.12; letter-spacing: -0.03em; font-weight: 700; color: #fff; text-wrap: balance; }
+.bosh-kirish p + p { margin-top: 0.75rem; max-width: 34rem; font-size: 1.0625rem; line-height: 1.6; }
+
+/* «Qoralama» belgisi */
+.sl-banner, .content-panel > .sl-container > p.sl-flex { border: 0; border-radius: 0.625rem; background: var(--sariq-och); color: var(--sariq-matn); font-size: 0.8125rem; width: fit-content; }
+
+/* Mobil menyu tugmasi */
+:root .sl-menu-button.sl-menu-button { background: var(--ustida); color: var(--sl-color-white); box-shadow: none; border: 1px solid var(--chiziq); border-radius: 0.625rem; }
+.mobile-preferences .social-icons { display: none !important; }
+.mobile-preferences { justify-content: flex-end !important; }
+
+/*
+  Ustunlar: chap va o'ng panel bir xil kenglikda, kontent ularning aniq o'rtasida.
+  Starlight ortiqcha joyni o'ng ustunga beradi, shunda kontent chetga surilib qoladi.
+*/
+@media (min-width: 72rem) {
+  .right-sidebar-container { width: var(--sl-sidebar-width); flex-shrink: 0; }
+  .right-sidebar { width: var(--sl-sidebar-width); background: var(--sl-color-bg-sidebar); }
+  .right-sidebar-panel .sl-container { max-width: none; }
+  :root[data-has-sidebar][data-has-toc] .main-pane { --sl-content-margin-inline: auto; width: calc(100% - var(--sl-sidebar-width)); }
+  /* Qidiruv kontentning chap chetidan boshlanadi. */
+  :root[data-has-toc] div.header {
+    --__main-column-fr: max(var(--sl-content-pad-x), calc((100% + 2 * var(--sl-nav-pad-x) - 2 * var(--sl-sidebar-width) - var(--sl-content-width)) / 2));
+  }
+}
+/* Keng ekranda kontent ham biroz kengayadi, chetlar bo'sh qolmaydi. */
+@media (min-width: 100rem) { :root { --sl-content-width: 54rem; } }
+@media (min-width: 120rem) { :root { --sl-content-width: 60rem; --sl-sidebar-width: 20rem; } }

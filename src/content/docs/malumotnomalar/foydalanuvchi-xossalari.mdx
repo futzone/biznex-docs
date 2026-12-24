@@ -1,0 +1,110 @@
+---
+title: Foydalanuvchi xossalari (Пользовательские свойства)
+description: Tovar va taom kartasiga o'zingiz xohlagan qo'shimcha maydon qo'shish
+sidebar:
+  order: 17
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Foydalanuvchi xossasi** — tovar yoki taom kartasiga **o'zingiz qo'shadigan maydon**. Kartada kerakli ma'lumot uchun joy bo'lmasa, uni shu yerda yaratasiz.
+
+Masalan, «Saqlash joyi» degan xossa ochasiz va javoblarini yozasiz: Muzlatgich, Sovutgich, Quruq ombor. Keyin har tovar kartasida shulardan birini tanlaysiz.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Kartadagi tayyor maydonlar yetarli | **Yo'q**, ko'p oshxonalar bu sahifani ishlatmaydi |
+| Tovar haqida o'zingizga xos belgi yuritasiz: saqlash joyi, mas'ul oshpaz, mavsumiyligi | Ha |
+
+:::caution[Hozircha faqat kartada ko'rinadi]
+Xossa tovarlar ro'yxatida ustun bo'lib chiqmaydi, hisobotda filtr bo'lmaydi va mijozga ko'rinmaydi. Tovarlarni hisobotda ajratish kerak bo'lsa, [«Taom va tovar toifalari»](../taom-va-tovar-toifalari/)dan foydalaning.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Foydalanuvchi xossalari** (Товары и склады → Пользовательские свойства). Boshida ro'yxat bo'sh bo'ladi.
+
+![Foydalanuvchi xossalari ro'yxati](../../../assets/xossalar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish** (Добавить) | Yangi xossa yaratadi |
+| 2 | **Tahrirlash** (Редактировать) | Xossa nomi va javoblarini o'zgartiradi |
+| 3 | **O'chirish** (Удалить) | Xossani olib tashlaydi, u kartalarda ko'rinmay qoladi |
+| 4 | **Mavjud** (Доступно) | Shu yerning o'zida bosiladi. Belgi olinsa, xossaga yangi qiymat tanlab bo'lmaydi, eskilari qoladi |
+| 5 | **Bir nechta qiymat tanlash** (Выбрать несколько свойств) | Bitta tovarga bir nechta javob berish mumkinmi. Oynada o'zgartiriladi |
+| 6 | **O'chirilganlarni ko'rsatish** (Показать удаленные) | O'chirilgan xossalar ham chiqadi |
+
+## Xossa yaratish
+
+![Xossalar guruhi oynasi](../../../assets/xossalar/oyna.png)
+
+1. **Qo'shish** ni bosing.
+2. **Guruh nomi** (Название группы) ga savolni yozing: «Saqlash joyi».
+3. Bir tovarga bir nechta javob bo'lishi mumkin bo'lsa, **Bir nechta qiymat tanlash** ni belgilang. Saqlash joyi bitta bo'lgani uchun belgilamaymiz.
+4. Jadvalga javoblarni yozing: Muzlatgich, Sovutgich, Quruq ombor. Yangi bo'sh qator o'zi chiqadi.
+5. **OK** ni bosing.
+
+:::tip[Nomlar chalg'itmasin]
+Oynada **guruh nomi** — savol, **xossa nomi** (Название свойства) — javob. Savol bitta, javoblar ko'p.
+:::
+
+Keraksiz javobni **O'chirilgan** (Удалено) belgisi bilan yashirasiz. Belgini olsangiz, u qaytadi.
+
+## Tovar yoki taomga berish
+
+1. Kartani oching. Yangi tovar bo'lsa, avval uni saqlang.
+2. **Qo'shimcha ma'lumot → Foydalanuvchi xossalari** (Дополнительная информация → Пользовательские свойства) ga o'ting.
+3. Xossa qarshisidan javobni tanlang va saqlang.
+
+![Go'sht kartasida saqlash joyini tanlash](../../../assets/xossalar/kartada.png)
+
+### Ko'p tovarga birdan berish
+
+1. [Tovarlar](../tovarlar/) yoki [Taomlar](../taomlar/) ro'yxatida keraklilarini belgilang (Ctrl yoki ⌘ bosib).
+2. **Amallar → Foydalanuvchi xossalarini tahrirlash...** (Действия → Редактировать пользовательские свойства...) ni bosing.
+3. Xossa oldiga **O'zgartirish** (Изменить) belgisini qo'ying va javobni tanlang.
+4. **OK** ni bosing.
+
+![Ikki tovarga birdan xossa berish](../../../assets/xossalar/kop-tovar.png)
+
+:::caution
+Belgi qo'yib, javobni tanlamasangiz, tanlangan hamma tovarda bu xossa **tozalanadi**.
+:::
+
+## Hayotiy misollar
+
+### 1. Yangi omborchi go'shtni noto'g'ri joyga qo'ydi
+
+1. «Saqlash joyi» xossasini yarating: Muzlatgich, Sovutgich, Quruq ombor.
+2. [Tovarlarni](../tovarlar/) guruhlab belgilab, birdan bering: un va shakarga «Quruq ombor».
+3. Go'shtga «Muzlatgich» tanlang.
+
+**Natija:** omborchi tovar kartasini ochib, qayerga qo'yishni ko'radi.
+
+### 2. Taom qaysi mavsumda sotiladi?
+
+1. «Mavsum» xossasini yarating: Bahor, Yoz, Kuz, Qish. **Bir nechta qiymat tanlash** ni belgilang.
+2. Chalop kartasida Bahor va Yozni tanlang.
+
+**Natija:** menyu yangilanayotganda qaysi taomni olib tashlashni kartadan bilasiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Kartada xossa tanlab bo'lmayapti | Tovar hali saqlanmagan yoki xossada **Mavjud** belgisi olingan |
+| «Bir nechta qiymat tanlash»ni o'chirib bo'lmayapti | Ba'zi tovarlarda ikki va undan ko'p javob tanlangan. Avval ularni bittaga tushiring |
+| Javobga erkin matn yozsam bo'ladimi? | Yo'q, faqat ro'yxatdagi javoblardan tanlanadi |
+| O'chirilgan xossa tiklansa, tanlovlar qaytadimi? | Ha, tovarlardagi javoblar saqlanib qoladi |
+| Har filialda alohidami? | Yo'q, xossalar ro'yxati hamma filial uchun bitta |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "xossa beriladigan tovarlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "xossa beriladigan taomlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Taom va tovar toifalari", ru: "Категории блюд и товаров", izoh: "hisobotda ajratish uchun", sahifa: "malumotnomalar/taom-va-tovar-toifalari" },
+]} />

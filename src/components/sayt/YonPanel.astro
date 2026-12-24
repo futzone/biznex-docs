@@ -1,0 +1,144 @@
+---
+// Yon panel: 21st.dev «Settings Sidebar Accordion» dizayni, React'siz — brauzerning o'z
+// <details> elementi bilan. Klaviatura va ekran o'quvchi uchun ham tayyor ishlaydi.
+import MobileMenuFooter from 'virtual:starlight/components/MobileMenuFooter';
+import { ChevronDown } from '@lucide/astro';
+import { BOLIMLAR, nomlar, sahifaIkoni } from '../../ikonlar';
+
+type Yozuv = (typeof Astro.locals.starlightRoute.sidebar)[number];
+type Havola = Extract<Yozuv, { type: 'link' }>;
+const { sidebar } = Astro.locals.starlightRoute;
+
+const havolalar = (yozuv: Yozuv): Havola[] =>
+  yozuv.type === 'link' ? [yozuv] : yozuv.entries.flatMap(havolalar);
+const ikonOf = (nomi: string) => Object.values(BOLIMLAR).find((b) => b.nomi === nomi)?.ikon;
+const bosh = (y: Yozuv) => y.type === 'link' || havolalar(y).length > 0;
+// Ichida faqat bo'limlar bor guruh — sarlavha: o'zi ochilmaydi, bo'limlari shu yerning o'zida turadi.
+type Qator = Yozuv | { type: 'sarlavha'; label: string };
+const guruhlar: Qator[] = sidebar.filter(bosh).flatMap((y): Qator[] =>
+  y.type === 'group' && y.label === 'Boshlash' ? havolalar(y) :
+  y.type === 'group' && y.entries.length > 1 && y.entries.every((e) => e.type === 'group')
+    ? [{ type: 'sarlavha', label: y.label }, ...y.entries.filter(bosh), { type: 'sarlavha', label: '' }] : [y]);
+---
+
+<nav class="yon" aria-label="Bo'limlar">
+  {guruhlar.map((yozuv) => {
+    if (yozuv.type === 'sarlavha') return yozuv.label ? <p class="sarlavha">{yozuv.label}</p> : <hr />;
+    if (yozuv.type === 'link') {
+      const Ikon = sahifaIkoni(yozuv.href);
+      return (
+        <a class="tepa" href={yozuv.href} aria-current={yozuv.isCurrent ? 'page' : undefined}>
+          <Ikon size={16} aria-hidden="true" /><span>{yozuv.label}</span>
+        </a>
+      );
+    }
+    const Ikon = ikonOf(yozuv.label);
+    const ichi = havolalar(yozuv);
+    const faol = ichi.some((h) => h.isCurrent);
+    return (
+      <details data-guruh={yozuv.label} data-faol={faol ? '' : undefined} open={faol}>
+        <summary>
+          {Ikon && <Ikon size={16} aria-hidden="true" />}
+          <span class="nomi">{yozuv.label}</span>
+          <span class="soni">{ichi.length}</span>
+          <ChevronDown size={16} class="ochgich" aria-hidden="true" />
+        </summary>
+        <ul>
+          {ichi.map((h) => {
+            const { uz, ru } = nomlar(h.label);
+            const HIkon = sahifaIkoni(h.href);
+            return (
+              <li>
+                <a href={h.href} title={ru} aria-current={h.isCurrent ? 'page' : undefined}>
+                  <HIkon size={15} aria-hidden="true" /><span>{uz}</span>
+                </a>
+              </li>
+            );
+          })}
+        </ul>
+      </details>
+    );
+  })}
+</nav>
+
+<script is:inline>
+  // Faqat odam o'zi ochgan yoki yopgan bo'lim eslab qolinadi. Joriy sahifa bo'limi doim ochiq va ko'rinib turadi.
+  (() => {
+    const kalit = 'yon-panel-2';
+    const guruhlar = [...document.querySelectorAll('.yon details')];
+    const suradigan = document.getElementById('starlight__sidebar');
+    let holat = {};
+    try { holat = JSON.parse(sessionStorage.getItem(kalit) || '{}'); } catch {}
+    const ochiq = holat.ochiq || {};
+    guruhlar.forEach((g) => {
+      const nomi = g.dataset.guruh;
+      if (typeof ochiq[nomi] === 'boolean' && !('faol' in g.dataset)) g.open = ochiq[nomi];
+      g.querySelector('summary').addEventListener('click', () => { ochiq[nomi] = !g.open; });
+    });
+    if (suradigan) {
+      suradigan.scrollTop = holat.joy || 0;
+      const joriy = suradigan.querySelector('[aria-current="page"]');
+      if (joriy) {
+        const j = joriy.getBoundingClientRect(), s = suradigan.getBoundingClientRect();
+        if (j.top < s.top + 48 || j.bottom > s.bottom - 48) suradigan.scrollTop += j.top - s.top - s.height / 3;
+      }
+    }
+    addEventListener('pagehide', () => {
+      try { sessionStorage.setItem(kalit, JSON.stringify({ joy: suradigan?.scrollTop, ochiq })); } catch {}
+    });
+  })();
+</script>
+
+<div class="md:sl-hidden"><MobileMenuFooter /></div>
+
+<style>
+  .yon { display: flex; flex-direction: column; gap: 0.25rem; font-size: 0.875rem; }
+  .yon :global(svg) { flex-shrink: 0; color: var(--matn-sokin); transition: color 0.15s; }
+
+  .sarlavha { margin: 0.875rem 0 0.125rem; padding-inline: 0.625rem; font-size: 0.75rem; font-weight: 600; color: var(--matn-sokin); }
+
+  hr { border: 0; border-top: 1px solid var(--chiziq); margin: 0.625rem; }
+
+  a, summary {
+    display: flex; align-items: center; gap: 0.625rem; text-decoration: none; line-height: 1.35;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .tepa, summary {
+    padding: 0.5625rem 0.625rem; border-radius: 0.5rem; color: var(--sl-color-white); font-weight: 550; cursor: pointer;
+  }
+  .tepa:hover, summary:hover { background: var(--ustida); }
+  summary { user-select: none; list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  .nomi { flex: 1; }
+  .soni {
+    font-size: 0.6875rem; font-weight: 500; color: var(--matn-sokin); min-width: 1.375rem; text-align: center;
+    padding: 0.0625rem 0.375rem; border-radius: 99px; background: var(--ustida); font-variant-numeric: tabular-nums;
+  }
+  summary :global(.ochgich) { transition: transform 0.2s ease; }
+  [open] > summary :global(.ochgich) { transform: rotate(180deg); }
+  [data-faol] > summary > :global(svg:first-child), .tepa[aria-current] :global(svg) { color: var(--brend); }
+
+  ul {
+    list-style: none; padding: 0.125rem 0 0.375rem 0.625rem; margin-inline-start: 1.125rem;
+    border-inline-start: 1px solid var(--chiziq); display: flex; flex-direction: column; gap: 0.0625rem;
+  }
+  li a { padding: 0.4375rem 0.625rem; border-radius: 0.4375rem; color: var(--matn-ikkinchi); position: relative; }
+  li a:hover { color: var(--sl-color-white); background: var(--ustida); }
+  li a:hover :global(svg) { color: var(--sl-color-white); }
+
+  a[aria-current='page'] { background: var(--brend-och); color: var(--brend-matn); font-weight: 600; }
+  a[aria-current='page'] :global(svg) { color: var(--brend); }
+  li a[aria-current='page']::before {
+    content: ''; position: absolute; inset-block: 0.375rem; inset-inline-start: calc(-0.625rem - 1.5px);
+    width: 2px; border-radius: 2px; background: var(--brend);
+  }
+  a:focus-visible, summary:focus-visible { outline: 2px solid var(--brend); outline-offset: 1px; }
+
+  @supports (interpolate-size: allow-keywords) {
+    details { interpolate-size: allow-keywords; }
+    details::details-content { height: 0; overflow: clip; transition: height 0.22s ease, content-visibility 0.22s allow-discrete; }
+    details[open]::details-content { height: auto; }
+  }
+  @media (prefers-reduced-motion: reduce) { details::details-content, summary :global(.ochgich) { transition: none; } }
+  @media (max-width: 49.99rem) { .yon { font-size: 1rem; } }
+</style>

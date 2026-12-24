@@ -1,0 +1,187 @@
+---
+title: Modifikatorlar (Модификаторы)
+description: Taomga qo'shimchalar yaratish, ularni taomga ulash va tanlash qoidalarini sozlash
+sidebar:
+  order: 4
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+import KartaAtamalari from '../../../components/KartaAtamalari.mdx';
+
+**Modifikator** — taomga qo'shimcha yoki tanlov. Mijoz osh buyurtma qilganda kassir «qo'shimcha go'sht qo'shaylikmi?» yoki «qaysi salat bilan?» deb so'raydi. O'sha qo'shimcha go'sht va salat modifikatordir.
+
+Modifikator yolg'iz o'zi sotilmaydi, faqat taom bilan birga.
+
+## Ikki xil modifikator
+
+| | Oddiy | Guruhli |
+|---|---|---|
+| Nima | Bitta qo'shimcha | Bir nechtasidan tanlash |
+| Kassir savoli | «Qo'shimcha go'sht solaymi?» | «Achchiq-chuchukmi yoki qatiqmi?» |
+| Qanday tuziladi | Bitta modifikator | Guruh (papka) va uning ichidagi modifikatorlar |
+
+## Umumiy tartib
+
+1. Shu sahifada modifikatorlarni yarating.
+2. [Taomlar](../taomlar/) da ularni kerakli taomga qo'shing.
+3. Tanlash qoidalarini belgilang: majburiymi, nechtagacha, bepulmi.
+
+:::note
+Modifikator yaratishning o'zi yetmaydi. Taomga qo'shilmaguncha, u kassada chiqmaydi.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Modifikatorlar** (Товары и склады → Модификаторы).
+
+![Modifikatorlar ro'yxati](../../../assets/modifikatorlar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish ...** (Добавить ...) | Yangi modifikator kartasini ochadi |
+| 2 | **Guruh qo'shish ...** (Добавить группу ...) | Guruhli modifikator uchun papka yaratadi |
+| 3 | **Amallar** (Действия) | Tanlangan modifikator bilan bajariladigan ishlar |
+| 4 | **Ko'rinish** (Вид) | Ro'yxat ko'rinishini sozlaydi |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 6 | **Qidiruv** (Поиск) | Nomi, artikuli yoki kodi bo'yicha topadi |
+| 7 | Guruh | Kassada «bittasini tanlang» bo'lib chiqadigan papka |
+| 8 | **Modifikatsiya qiladi** (Модифицирует) | Qaysi taomlarga qo'shilgani. Bo'sh bo'lsa, hali hech qaysi taomga qo'shilmagan |
+
+**«!»** belgisi modifikatorda retsept yo'qligini bildiradi. Retsept shart emas, lekin usiz ingredientlar ombordan ayrilmaydi. Buning o'rniga modifikatorning o'zi ayriladi va qoldiqda minus bilan ko'rinadi.
+
+«Amallar», «Ko'rinish», o'chirish va tiklash [Tovarlar](../tovarlar/#amallar-menyusi) sahifasidagi kabi ishlaydi.
+
+## Modifikator yaratish
+
+### 1-qadam. Guruh
+
+Mijoz bir nechtasidan tanlaydigan bo'lsa, avval guruh yarating: **Guruh qo'shish ...**, nomi «Osh uchun salat», **OK**. Oddiy modifikator uchun guruh kerak emas.
+
+### 2-qadam. Karta
+
+![Yangi modifikator kartasi](../../../assets/modifikatorlar/karta.png)
+
+1. **Qo'shish ...** ni bosing va nomini yozing (1): «Achchiq-chuchuk».
+2. Turi «Modifikator» (Модификатор) ekanini tekshiring (2).
+3. Guruhli bo'lsa, **ota guruhni** tanlang (3): «Osh uchun salat».
+4. Narxini yozing (4): 6 000. Bu summa taom narxiga **qo'shiladi**. Narxsiz tanlov uchun 0 qoldiring.
+5. **Saqlash va yopish** ni bosing (6).
+
+#### Kartadagi atamalar
+
+<KartaAtamalari />
+
+Modifikatorga xos belgilar:
+
+- **Asosiy taom bilan birga tayyorlash** (Готовить вместе с основным блюдом): ingredientlar taom qaysi ombordan ayrilsa, o'sha yerdan ayriladi. Odatda belgilangan holda qoldiring.
+- **Miqdori taom miqdoriga bog'liq emas** (Количество не зависит от количества блюда), **Qo'shimcha ma'lumot** bo'limida: 3 ta taomga ham bitta qo'shimcha beriladi va puli bir marta olinadi. Masalan, katta buyurtmaga bitta idish sous.
+- **Prechekda chop etish** va **Chekda chop etish** (Печатать на пречеке, Печатать на чеке), o'sha bo'limda: belgi olinsa, qo'shimcha mijozning qog'oz chekida alohida yozilmaydi. Pullik bo'lsa, narxi taom narxiga qo'shib chiqariladi. Soliq cheki o'zgarmaydi.
+
+### 3-qadam. Retsept (ixtiyoriy)
+
+Qo'shimchaga ham mahsulot ketadi. «Qo'shimcha go'sht» uchun [**Texnologik kartalar**](../taomlar/#texnologik-karta-retsept) bo'limida (5) 100 g mol go'shtini yozsangiz:
+
+- har sotilganda ombordan 100 g go'sht ayriladi;
+- tannarxi ko'rinadi: 15 000 so'mlik qo'shimchaning tannarxi 9 500 so'm.
+
+Retsept xuddi taomdagidek tuziladi: [Texnologik karta](../taomlar/#texnologik-karta-retsept). «Achchiqsiz» yoki «piyozsiz» kabi izoh uchun retsept kerak emas.
+
+## Taomga qo'shish
+
+1. [Taomlar](../taomlar/) da taomni oching, masalan «Osh».
+2. **Modifikatorlar** bo'limida **Qo'shish...** (Добавить...) ni bosing.
+3. Oddiy modifikator uchun ro'yxatdan tanlab, **Qo'shish** ni bosing.
+
+![Oddiy modifikatorni tanlash](../../../assets/modifikatorlar/tanlash.png)
+
+4. Guruhli modifikator uchun avval **Guruhli modifikator qo'shish** (Добавить групповой модификатор) belgisini qo'ying, keyin guruhni tanlang.
+
+![Guruhli modifikatorni tanlash](../../../assets/modifikatorlar/tanlash-guruh.png)
+
+5. Quyidagi jadvalda qoidalarni sozlang va taomni saqlang.
+
+## Tanlash qoidalari
+
+![Modifikatorlar jadvali](../../../assets/modifikatorlar/jadval.png)
+
+Jadvalni o'ngga sursangiz, qolgan ustunlar chiqadi:
+
+![Jadvalning o'ng tomoni](../../../assets/modifikatorlar/jadval-ong.png)
+
+| № | Ustun | Oddiy tilda | Rasmdagi misol |
+|---|---|---|---|
+| 1 | **Min** (Мин) | Kamida nechta tanlash kerak | Salat: 1 |
+| 2 | **Standart** (По умолчанию) | Kassir hech narsa bosmasa ham qo'shilib turadigan soni | 0: o'zi qo'shilmaydi |
+| 3 | **Maks** (Макс) | Ko'pi bilan nechta tanlash mumkin | Go'sht: 2, salat: 1 |
+| 4 | **Majburiy** (Обязательный) | Tanlamaguncha buyurtma o'tmaydi. Belgilansa, Min o'zi 1 bo'ladi | Salat majburiy |
+| 5 | **Standart miqdorda bo'lsa yashirish** (Скрывать, если кол-во по умолчанию) | Mijoz odatdagisini olsa, oshxona chekida yozilmaydi, chek qisqaradi | Belgilanmagan |
+| 6 | **Ichki modifikatorlarga cheklov** (Ограничения у дочерних) | Guruhdagi har biriga alohida Min va Maks qo'yish | Belgilanmagan |
+| 7 | **Bepul** (Бесплатные) | Nechtasi tekin beriladi | Salat: 1 ta bepul |
+
+Bir nechta tanlovdan bir qismi bepul bo'lsa, tizim **eng qimmatlarini** bepul qiladi.
+
+O'ngdagi yashil strelkalar qatorlar tartibini o'zgartiradi. Kassada ham shu tartibda chiqadi.
+
+### Tayyor sozlamalar
+
+| Nima kerak | Min | Maks | Majburiy | Bepul |
+|---|---|---|---|---|
+| Xohlasa qo'shadi, ko'pi bilan 2 ta | 0 | 2 | Yo'q | 0 |
+| Bittasini albatta tanlaydi | 1 | 1 | Ha | 0 |
+| Bittasini albatta tanlaydi, tekin | 1 | 1 | Ha | 1 |
+| 3 tagacha tanlaydi, bittasi tekin | 0 | 3 | Yo'q | 1 |
+
+## Hayotiy misollar
+
+### 1. Oshga qo'shimcha go'sht
+
+Mijozlar ko'p so'raydi, oshpaz 100 g go'sht qo'shib beradi.
+
+1. «Qo'shimcha go'sht» modifikatorini 15 000 so'm bilan yarating va retseptiga 100 g mol go'shti yozing.
+2. «Osh»ga oddiy modifikator qilib qo'shing, **Maks** 2.
+
+**Natija:** osh 35 000 so'm, bitta qo'shimcha bilan 50 000, ikkita bilan 65 000 so'm. Har qo'shimchada ombordan 100 g go'sht ayriladi.
+
+### 2. Osh bilan salat tekin
+
+1. «Osh uchun salat» guruhi va ichida «Achchiq-chuchuk» (6 000) bilan «Qatiq» (5 000) ni yarating.
+2. «Osh»ga guruhli modifikator qilib qo'shing.
+3. **Majburiy** ni belgilang, **Maks** 1, **Bepul** 1.
+
+**Natija:** kassir salatni tanlamaguncha oshni qo'sha olmaydi, ya'ni so'rash esdan chiqmaydi. Narx 35 000 so'mligicha qoladi.
+
+### 3. «Piyozsiz» degan izoh
+
+Mijoz lag'monni piyozsiz so'radi, narx o'zgarmaydi.
+
+1. «Piyozsiz» modifikatorini 0 so'm bilan, retseptsiz yarating.
+2. Lag'monga **Min** 0, **Maks** 1 bilan qo'shing.
+
+**Natija:** izoh buyurtma bilan birga oshxonaga boradi, narxga ta'sir qilmaydi.
+
+## Bir xil modifikatorlar ko'p taomda bo'lsa
+
+- **Bir necha taomga birdan qo'shish:** [«Taomlar»](../taomlar/)da taomlarni belgilab, **Amallar → Modifikatorlarni tahrirlash...** (Редактировать модификаторы...) ni bosing.
+- **Tayyor to'plam:** [«Modifikatorlar sxemasi»](../modifikator-sxemalari/)ni bir marta tuzib, taom kartasidagi **Modifikatorlar sxemasi** (Схема модификаторов) maydonida tanlang. Sxema o'zgarsa, uni ishlatgan hamma taomda o'zgaradi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Kassada modifikator chiqmayapti | **Modifikatsiya qiladi** ustuni bo'sh emasligini tekshiring. Bo'sh bo'lsa, taomga qo'shilmagan |
+| «Majburiy» o'zi belgilanib qoldi | Min 0 dan katta bo'lsa, tanlov majburiy hisoblanadi. Kerak bo'lmasa, Min ga 0 yozing |
+| Modifikatorning o'zi omborda minusda turibdi | Unda retsept yo'q. Qo'shimchaga mahsulot ketsa, retsept yozing. «Piyozsiz» kabi izohda bu minus zarar qilmaydi |
+| «Мин Макс dan katta bo'la olmaydi» | Maks sonini oshiring yoki Min ni kamaytiring |
+| «Bu guruhda «Модификатор» turidagi element yo'q» | Guruh bo'sh. Avval ichida modifikator yarating |
+| «Bu modifikator allaqachon o'z guruhi qatori ichida bor» | Bitta modifikatorni ham guruh ichida, ham alohida qo'shib bo'lmaydi |
+| Go'sht ombordan ayrilmayapti | Modifikatorga retsept yozilmagan |
+| Bitta taomda narxi boshqacha bo'lsin | Narx modifikatorning o'zida bitta. Boshqa narx uchun alohida modifikator yarating |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Taomlar", ru: "Блюда", izoh: "modifikator qo'shiladigan taomlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "modifikator retsepti uchun mahsulotlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Modifikator sxemalari", ru: "Схемы модификаторов", izoh: "ko'p taom uchun tayyor to'plam", sahifa: "malumotnomalar/modifikator-sxemalari" },
+  { nomi: "O'lcham shkalalari", ru: "Шкалы размеров", izoh: "kichik, o'rta va katta taomlar", sahifa: "malumotnomalar/olcham-shkalalari" },
+]} />

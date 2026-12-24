@@ -1,0 +1,130 @@
+---
+title: Dashboard (Дашборд)
+description: Bugun qancha savdo bo'ldi, hozir nima bo'lyapti va nimaga e'tibor berish kerak
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Soat 16:00. Siz bozordasiz, restoranda esa ish qizg'in. Telefonni ochib, bitta sahifadan ko'rasiz: **bugun qancha savdo bo'ldi, nechta stol band, qaysi mahsulot tugayapti**. Administratorga qo'ng'iroq qilish shart emas.
+
+Shu sahifa **Dashboard**. Bu yerda hech narsa yozilmaydi, faqat ko'riladi. Raqamlar har **30 soniyada** o'zi yangilanadi.
+
+## Bugungi raqamlar
+
+![Dashboard'ning yuqori qismi](../../../assets/dashboard/korsatkichlar.png)
+
+| № | Ekranda | Oddiy tilda |
+|---|---|---|
+| 1 | **Bugungi tushum** (Выручка сегодня) | Mijozlar to'lagan pul. Chegirma va qaytarishlar allaqachon ayirilgan |
+| 2 | **Bugun / Kecha** (Сегодня / Вчера) | Tushumni kechagi kun bilan solishtirish |
+| 3 | **Daromadga kirmagan** (Не входит в выручку) | Chegirma, bekor qilingan va qaytarilgan pul. Qavsda nechta bo'lgani |
+| 4 | **Aktiv buyurtmalar** (Активные заказы) | Hozir ochiq turgan, hali to'lanmagan buyurtmalar |
+| 5 | **Bugungi buyurtmalar** (Заказы сегодня) | Bugun yopilgan cheklar soni |
+| 6 | **O'rtacha chek** (Средний чек) | Bitta mijoz o'rtacha qancha to'lagani |
+
+Rasmda hali savdo bo'lmagan, shuning uchun hammasi 0.
+
+**O'rtacha chek qanday chiqadi?** Tushum 4 380 000 so'm, uni 42 ta chek hosil qilgan: 4 380 000 ÷ 42 ≈ **104 286 so'm**.
+
+Bir kunda bir nechta smena bo'lsa, tushum ostida har smenaning puli kassir ismi bilan alohida ko'rinadi.
+
+:::caution[Tushum — yashikdagi pul emas]
+Unga karta, Payme, Click va **qarzga berilgan** sotuv ham kiradi. Yashikda qancha naqd borligini kassir smenani yopganda sanaydi.
+:::
+
+:::note[«Kecha» faqat pulga tegishli]
+Uni bossangiz, tushum va «Daromadga kirmagan» kartasi kechagi kunga o'tadi. Qolgan hamma raqam va grafik **bugungi** bo'lib qolaveradi.
+:::
+
+## Grafiklar
+
+![Dashboard grafiklari](../../../assets/dashboard/grafiklar.png)
+
+| № | Ekranda | Qaysi savolga javob beradi |
+|---|---|---|
+| 1 | **Tushum dinamikasi, oxirgi 7 kun** (Динамика выручки) | Savdo o'syaptimi? Haftaning qaysi kuni kuchli? |
+| 2 | **Soatlik buyurtmalar** (Заказы по часам) | Qaysi soatda mijoz ko'p? O'sha paytga ko'proq ofitsiant qo'ying |
+| 3 | **To'lov usullari** (Разбивка по способам оплаты) | Naqd, karta, onlayn va qarz qancha? |
+
+Pastroqda **Kategoriya samaradorligi** (Эффективность категорий) bor: bugun qaysi menyu bo'limi ko'p pul keltirgani.
+
+«Валовые, до возвратов» yozuvi — qaytarilgan taomlar **ayirilmagan** degani. Shu sabab bu grafiklarning yig'indisi tushumdan biroz ko'p chiqishi mumkin.
+
+## Hozir nima bo'lyapti?
+
+![Stollar, oshxona, xodimlar va kam qoldiq](../../../assets/dashboard/hozir.png)
+
+| № | Ekranda | Nimaga qaraysiz |
+|---|---|---|
+| 1 | [**Stollar holati**](../stollar/) (Обзор столов) | Nechta stol band, nechta bo'sh |
+| 2 | **Oshxona navbati** (Очередь кухни) | «Kutilmoqda» ko'payib ketsa, oshxona ulgurmayapti |
+| 3 | **Aktiv xodimlar** (Активные сотрудники) | Filialda ishlaydigan xodimlar |
+| 4 | **Kam qoldiq** (Оповещения о низком остатке) | Tugayotgan mahsulotlar. Qizil doirada nechta ekani |
+
+**Aktiv xodimlar — hozir ishda turganlar emas.** «На смене» deb yozilgan bo'lsa ham, bu filialdagi hamma ishlaydigan xodimlar soni. Kim bugun kassani ochganini smenalardan ko'rasiz.
+
+### Kam qoldiq
+
+Bu yerga qoldig'i siz belgilagan **minimumdan** tushgan mahsulotlar chiqadi, eng og'irlari tepada. **«Kritik!»** (Критично!) yozuvi qoldiq minimumning yarmidan ham kam qolganini bildiradi.
+
+Mahsulot chiqishi uchun unga minimum yozilgan bo'lishi kerak: [tovar kartasi](../../malumotnomalar/tovarlar/) → **Qo'shimcha ma'lumot → Zaxira darajalari** (Дополнительная информация → Уровни запасов).
+
+:::tip[Keraksiz ogohlantirish ko'pmi?]
+Rasmda go'sht bar omborida «0 kg, kritik» turibdi, vaholanki barda go'sht saqlanmaydi. Tovar kartasidagi o'sha jadvaldan bar qatoridagi minimumni o'chiring. Bo'sh qator — «bu omborda nazorat kerak emas» degani.
+:::
+
+Yonidagi **Maksimaldan oshgan qoldiq** (Превышение максимума) teskarisini ko'rsatadi: keragidan ko'p olib qo'yilgan mahsulotlar.
+
+## Bugungi yetakchilar
+
+- **Eng ko'p sotilgan taomlar** (Самые продаваемые блюда): 5 ta taom, nechta va qanchaga.
+- **So'nggi buyurtmalar** (Последние заказы): oxirgi 6 ta buyurtma va holati.
+- **Savdo bo'yicha top xodimlar** (Топ сотрудников по продажам): eng ko'p sotgan 3 kishi.
+
+Eng pastda **Tezkor amallar** (Быстрые действия): stol [bron](../bronlar/) qilish, xodimlar, hisobotlar va omborga o'tish tugmalari.
+
+## Hayotiy misollar
+
+### 1. Rahbarning kechki 2 daqiqasi
+
+1. Tushumga qarang va **Kecha** ni bosib solishtiring.
+2. **Daromadga kirmagan** ga qarang: bekor qilish yoki chegirma odatdagidan ko'pmi?
+3. **Kam qoldiq** ni ko'rib, ertangi bozorlik ro'yxatini yozing.
+
+**Natija:** kunni 2 daqiqada bilasiz, ertaga nima olish kerakligi ham tayyor.
+
+### 2. Bekor qilishlar birdan ko'paydi
+
+Odatda kuniga 1–2 ta chek bekor bo'ladi, bugun esa 9 ta, 640 000 so'm.
+
+Bu xato bo'lishi ham mumkin, ataylab qilingan bo'lishi ham. [Buyurtmalar](../buyurtmalar/) da bekor qilinganlarini tanlab, xodimi va sababiga qarang.
+
+**Natija:** muammo oy oxirida emas, shu kunning o'zida bilinadi.
+
+### 3. Tushlikda navbat uzayib ketyapti
+
+Soatlik grafikda 13:00 da ustun eng baland, «Oshxona navbati»da esa 14 ta taom kutib turibdi.
+
+**Natija:** ertaga 12:30 ga bitta oshpaz va bitta ofitsiant qo'shimcha chaqirasiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hammasi 0 turibdi | Bugun yopilgan chek yo'q yoki boshqa filial tanlangan. Tepadagi filial nomini tekshiring |
+| Kassada savdo bor, bu yerda yo'q | Restoranda internet uzilgan bo'lishi mumkin. Internet kelgach, raqamlar o'zi to'ldiriladi |
+| Tunda 01:00 dagi chek qaysi kunga yoziladi? | [Hisob kuniga](../../omborlar/hisob-sozlamalari/#hisob-kuni) qarab: kuningiz 03:00 da tugasa, kechagi kunga |
+| Grafiklar yig'indisi tushumga teng emas | Grafiklarda qaytarilgan taomlar ayirilmagan |
+| O'tgan oyni ko'rsam bo'ladimi? | Bu yerda yo'q, faqat bugun va kecha. [Buyurtmalar → Hisobotlar](../buyurtmalar/#sotuv-hisoboti) da istalgan davr bor |
+| Xodim bu sahifani ko'rmasin | Uning rolidan analitikani ko'rish huquqini oling |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "har bir chek alohida, bekor qilinganlari ham", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Hisob sozlamalari", ru: "Настройки учета", izoh: "ish kuni qachon tugashi", sahifa: "omborlar/hisob-sozlamalari" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "minimum qoldiqni belgilash", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Hisobotlar", ru: "Отчеты", izoh: "hafta va oy bo'yicha savdo", sahifa: "boshqaruv/hisobotlar" },
+]} />

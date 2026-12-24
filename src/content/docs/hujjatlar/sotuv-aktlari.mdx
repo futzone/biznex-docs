@@ -1,0 +1,168 @@
+---
+title: Sotuv aktlari (Акты реализации)
+description: Kassadagi sotuv ombordan nimani ayirgani, avtomatik hujjat
+sidebar:
+  order: 11
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kechqurun oshxona egasi hisoblayapti: «Bugun 75 porsiya osh sotdik. Ombordan qancha guruch ketdi? Oshning o'zi bizga qanchaga tushdi?»
+
+Javob shu sahifada. Kassir chekni yopishi bilan tizim o'zi yozib boradi: **nima sotildi, ombordan nima ayrildi, tannarxi qancha**. Shu yozuv **sotuv akti** deyiladi.
+
+:::tip[Siz hech narsa yozmaysiz]
+Boshqa hujjatlardan farqi shu: sotuv akti **faqat avtomatik** paydo bo'ladi. **Yaratish...** (Создать...) tugmasi shuning uchun doim kulrang. Bu sahifa ko'rish va tekshirish uchun.
+:::
+
+## Qanday paydo bo'ladi?
+
+1. Kassir chekni yopadi: 2 porsiya osh, naqd.
+2. Tizim oshning [texkartasini](../../malumotnomalar/taomlar/#texnologik-karta-retsept) oladi va guruch, go'sht, sabzini ombordan **darhol** ayiradi.
+3. Shu sotuv bugungi «Naqd» aktiga qo'shiladi.
+
+### Nega bir kunda bir nechta akt?
+
+Har chekka alohida akt ochilmaydi, cheklar bitta aktga yig'iladi. Quyidagilardan bittasi boshqacha bo'lsa, yangi akt ochiladi:
+
+- kun
+- ombor
+- to'lov turi: naqd, karta, Payme...
+- kassa smenasi
+
+Masalan, bitta smena, bitta ombor va uch xil to'lov bo'lsa, kun oxirida **3 ta akt** turadi:
+
+| To'lov turi | Sotildi | Summa | Tannarx |
+|---|---|---|---|
+| Naqd | 40 porsiya osh | 1 400 000 | 560 000 |
+| Karta | 25 porsiya osh | 875 000 | 350 000 |
+| Payme | 10 porsiya osh | 350 000 | 140 000 |
+
+Demak, egasining savoliga javob: 75 porsiya osh 2 625 000 so'mga sotildi, tannarxi 1 050 000 so'm.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Sotuv aktlari** (Товары и склады → Акты реализации).
+
+![Sotuv aktlari sahifasi](../../../assets/sotuv-aktlari/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Doim kulrang: akt qo'lda yozilmaydi |
+| 2 | **Davr** (За период) | Qaysi kunlardagi aktlar |
+| 3 | **Avtomatiklarini ko'rsatish** (Показывать автоматические) | Doim yoqiq, o'zgartirib bo'lmaydi: hamma akt avtomatik |
+| 4 | **Qo'shimcha ma'lumot** (Доп. информация) | Aktdagi mahsulotlar |
+| 5 | **Summa** (Сумма) | Mijozlar to'lagan pul: QQS bilan, chegirmadan keyin |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+Hali sotuv bo'lmagan bo'lsa, ro'yxat rasmdagidek bo'sh turadi.
+
+### O'ngdagi ustunlar
+
+Jadvalni o'ngga suring:
+
+![O'ngdagi ustunlar](../../../assets/sotuv-aktlari/ustunlar.png)
+
+| Ekranda | Ma'nosi |
+|---|---|
+| **Ombor** (Склад) | Mahsulot qaysi ombordan ayrildi |
+| **Chegirma summasi** (Сумма скидки) | Mijozlarga berilgan chegirma |
+| **QQS summasi / QQSsiz summa** (Сумма НДС, Сумма без НДС) | Summaning soliq qismi va qolgani |
+| **Tannarx** (Себестоимость) | Sotilgan narsa sizga qanchaga tushgani |
+| **To'lov turi** (Тип оплаты) | Naqd, karta, Payme... |
+| **Kassa smenasi** (Кассовая смена) | Qaysi smenada sotilgani |
+
+:::note[Summa va tannarxni adashtirmang]
+Ko'chirish yoki hisobdan chiqarish aktida «Summa» — tannarx. Bu yerda esa «Summa» — **sotuv** puli, tannarx alohida ustunda. Sotuvdan qolgan foydani bilish uchun **QQSsiz summadan tannarxni ayiring**. Bu hali ijara va oylikdan oldingi foyda.
+:::
+
+## Aktni ochish
+
+Kerakli qatorni tanlab, **Ochish...** (Открыть...) ni bosing.
+
+**Tepada:** ayrilgan ombor (Место списания), tushum hisobi va [konsepsiya](../../malumotnomalar/konsepsiyalar/). «Xarajat hisobi» (Расходный счет) kulrang: u hozircha ishlamaydi.
+
+**Pastda uchta narsaga qarang:**
+
+| Tab | Nima ko'rsatadi | Misol |
+|---|---|---|
+| **Hammasi** (Все) | Ombordan **ayrilgan mahsulotlar** | Guruch 4 kg, go'sht 4 kg, sabzi 3 kg |
+| **Taomlar** (Блюда) | **Sotilgan taomlar**: miqdor, narx, chegirma, QQS, tannarx | Osh, 40 porsiya, 1 400 000 |
+| **Modifikatorlar** (Модификаторы) | Taomga qo'shib sotilganlar va qaysi taom bilan ketgani | Qo'shimcha go'sht, osh bilan |
+
+Modifikatorda faqat tannarx bor. Uning puli taom summasining ichida.
+
+### Ikkita tayyor hisobot
+
+Ochiq aktda **Amallar** (Действия) ni bosing:
+
+| Hisobot | Qachon kerak |
+|---|---|
+| **Mahsulotlarni hisobdan chiqarish** (Списание продуктов) | «Bu sotuvga nima ketdi?» Mahsulotni tanlasangiz, uning harakati va qaysi taomlarda borligi ham ochiladi |
+| **Taom va tovarlarni sotish** (Продажа блюд и товаров) | «Nima sotildi va qanchaga?» |
+
+## Hayotiy misollar
+
+### 1. «0,6 porsiya osh» qayerdan chiqdi?
+
+Mijoz 1 porsiya osh oldi, 35 000 so'm. 21 000 ini naqd, 14 000 ini karta bilan to'ladi. Aktni ochsangiz, «Osh 0,6» turibdi.
+
+Bu xato emas. Naqd pul chekning 60 foizi, shuning uchun oshning 0,6 qismi «Naqd» aktiga, 0,4 qismi «Karta» aktiga tushgan.
+
+**Natija:** ikkalasini qo'shsangiz, aynan 1 porsiya va 35 000 so'm.
+
+### 2. Tannarx o'rnida «—» turibdi
+
+Yangi «Manti» taomi 30 porsiya sotildi, tannarx ustunida chiziqcha. Sabab: mantiga **texkarta yozilmagan**, tizim unga nima ketishini bilmaydi. Un ham, go'sht ham ombordan ayrilmagan. Buning o'rniga «Manti»ning o'zi omborda minusga tushgan.
+
+1. [Taomlar](../../malumotnomalar/taomlar/) sahifasida mantiga texkarta yozing.
+2. **Amal boshlanishi** (Начало действия) ga manti **birinchi sotilgan kunni** qo'ying. Shunda o'tgan 30 porsiya ham qayta hisoblanadi: un va go'sht ayriladi, minusdagi «Manti» o'rniga qaytadi.
+
+**Natija:** tannarx ko'rinadi, foyda to'g'ri hisoblanadi. Raqam yonida **yulduzcha** (`45 000*`) tursa, tannarxning bir qismi noma'lum: biror mahsulot omborga hali kirim qilinmagan.
+
+### 3. Mijoz taomni qaytardi
+
+Mijoz 1 porsiya oshni qaytardi, kassir pulini berdi. Sotuv akti **o'zgarmaydi**. Tizim yangi hujjat ochadi:
+
+- Taom omborga qaytsa: [xaridordan qaytarish](../xaridordan-qaytarish/).
+- Taom tashlansa: [xaridordan qaytarish](../xaridordan-qaytarish/) va darhol [hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/).
+
+**Natija:** ikkinchi holatda omborga hech narsa qo'shilmaydi, yo'qotilgan pul esa isrof sifatida ko'rinadi.
+
+## Aktni o'zgartirish yoki o'chirish
+
+:::caution[Odatda tegmang]
+Aktni o'chirsangiz yoki **o'tkazishni bekor qilsangiz** (Отменить проведение), sotuv qoladi, lekin mahsulotlar qog'ozda **omborga qaytadi**. Omborda bor deb ko'ringan guruh aslida yeyilgan bo'ladi.
+:::
+
+- **Smena ochiq bo'lsa**, tizim o'zgartirishga umuman qo'ymaydi: unga yangi sotuvlar tushib turibdi.
+- Smena yopilgach o'zgartirish mumkin, lekin deyarli kerak bo'lmaydi.
+
+Xatoni manbasida to'g'rilang:
+
+| Muammo | Qayerda tuzatiladi |
+|---|---|
+| Oshga ortiqcha guruch ayrilyapti | [Texkartada](../../malumotnomalar/taomlar/#texnologik-karta-retsept) |
+| Kassir noto'g'ri taom urgan | Kassada, chekni qaytarish orqali. Chekni [Buyurtmalar](../../kundalik/buyurtmalar/) dan topasiz |
+| Ombordagi haqiqiy qoldiq boshqacha | [Inventarizatsiyada](../inventarizatsiyalar/) |
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Ro'yxat bo'sh | Tanlangan davrda yopilgan chek yo'q. **Davr**ni kengaytiring |
+| Sotuv bo'ldi, akt ko'rinmayapti | Kassa internetsiz ishlagan bo'lishi mumkin. Internet kelgach, akt **sotilgan kuni** bilan paydo bo'ladi |
+| «Kassa smenasi hali yopilmagan» | Avval kassada smenani yoping |
+| Hamma mahsulot bitta ombordan ayrilyapti | Omborlarga bo'lish yoqilmagan. [Omborlar](../../omborlar/omborlar/) sahifasiga qarang |
+| Erkin narxli taom ombordan ayrilmayapti | To'g'ri: narxini kassir yozadigan taomni tizim ayirmaydi. Ketgan mahsulotni [hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/) bilan yozing |
+| Menyudagi ba'zi amallar kulrang | Ular (ОП-12, ОП-21 blankalari va boshqalar) hali tayyor emas |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Taomlar", ru: "Блюда", izoh: "ombordan nima ayrilishini belgilaydigan texkarta", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Xaridordan qaytarish", ru: "Возвраты от покупателей", izoh: "qaytarilgan taomlar", sahifa: "hujjatlar/xaridordan-qaytarish" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "tashlangan taom va mahsulotlar", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Inventarizatsiyalar", ru: "Инвентаризации", izoh: "qog'ozdagi va haqiqiy qoldiqni solishtirish", sahifa: "hujjatlar/inventarizatsiyalar" },
+]} />

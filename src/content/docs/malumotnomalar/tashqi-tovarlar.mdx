@@ -1,0 +1,118 @@
+---
+title: Tashqi tovarlar (Внешние товары)
+description: Yetkazib beruvchining tovar nomini o'zingizdagi nomga bog'lash
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Tashqi tovar** — bir narsaning yetkazib beruvchidagi nomi. Siz «Shakar» deysiz, yetkazib beruvchining narx ro'yxatida esa «Сахар-песок ГОСТ, мешок 50 кг» deb yozilgan. Bu sahifa ikkalasi bitta narsa ekanini tizimga aytadi.
+
+O'xshatish: bu **tarjimon lug'ati**. Chap tomonda yetkazib beruvchining so'zi, o'ng tomonda sizniki.
+
+:::note[Bu yerda qoldiq yoki pul yo'q]
+Tashqi tovar yangi mahsulot emas, faqat nomlar orasidagi bog'lanish. Ombordagi qoldiq [Tovarlar](../tovarlar/) dagi «Shakar»da turadi.
+:::
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Yetkazib beruvchilar Excel yoki narx ro'yxati yuboradi, unda nomlar boshqacha | **Ha** |
+| Bir mahsulotni uch xil firmadan olasiz, har biri boshqacha nomlaydi | **Ha** |
+| Bozordan yoki bitta tanish yetkazib beruvchidan olasiz | Yo'q, bu sahifani o'tkazib yuboring |
+
+Tashqi tovarlar [**yetkazib beruvchi prays-listida**](../../omborlar/yetkazib-beruvchilar/#firmaning-narxlar-royxati) (narx ro'yxatida) ishlatiladi: tizim qaysi narx qaysi tovarga tegishli ekanini shundan biladi. [Kirim nakladnoyida](../../hujjatlar/nakladnoylar/#kirim-qilish) esa o'zingizdagi tovarni («Shakar») tanlaysiz.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Tashqi tovarlar** (Товары и склады → Внешние товары).
+
+![Tashqi tovarlar ro'yxati](../../../assets/tashqi-tovarlar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish** (Добавить) | Yangi tashqi tovar oynasini ochadi |
+| 2 | **Tahrirlash** (Редактировать) | Tanlangan yozuvni ochadi |
+| 3 | **O'chirish** (Удалить) | Ro'yxatdan olib tashlaydi, keyin tiklash mumkin |
+| 4 | **Tiklash** (Восстановить) | O'chirilganini qaytaradi. Avval 5-belgini qo'ying |
+| 5 | **O'chirilganlarni ko'rsatish** (показывать удаленные) | O'chirilganlar ham ro'yxatda chiqadi |
+| 6 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 7 | **Excel...** | Ro'yxatni faylga saqlaydi |
+| 8 | Qidiruv maydoni | Kod, nom, yetkazib beruvchi yoki o'zingizdagi nom bo'yicha topadi |
+| 9 | **Tizimdagi nomenklatura** (Номенклатура в системе) | O'zingizdagi nomi |
+
+Rasmda **shakar** bog'langan: o'ng ustunda «Shakar» turibdi. **Guruch** («Рис Лазер») esa hali bog'lanmagan, o'ng ustuni bo'sh. Bo'sh turgani hali foyda bermaydi.
+
+## Yaratish
+
+![Tashqi tovar oynasi](../../../assets/tashqi-tovarlar/oyna.png)
+
+1. **Qo'shish** ni bosing.
+2. Maydonlarni to'ldiring:
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Tovar nomi** (Наименование товара) | Yetkazib beruvchining hujjatidagi nom, harfma-harf |
+| 2 | **Kod** (Код) | Yetkazib beruvchining artikuli. Uning narx ro'yxatida yoki nakladnoyida bo'ladi |
+| 3 | **Shtrix-kod** (Штрихкод) | Qadoqdagi shtrix-kod. Bo'lmasa, bo'sh qoldiring |
+| 4 | **Yetkazib beruvchilar** (Поставщики) | Shu nom bilan olib keladigan firmalar. Bir nechtasini belgilash mumkin |
+| 5 | **Tizimdagi nomenklatura** (Номенклатура в системе) | O'zingizdagi tovar: «Shakar». Qidirib, bittasini tanlang |
+
+3. **OK** ni bosing.
+
+:::caution[5-maydonni unutmang]
+Usiz ham saqlanadi, lekin bog'lanish bo'lmaydi va narx ro'yxatida bu tovar xato bo'lib chiqadi. Keyinroq to'ldirmoqchi bo'lsangiz, ro'yxatda o'ng ustuni bo'shlarini qidiring.
+:::
+
+**Kod takrorlansa,** sariq ogohlantirish chiqadi, lekin saqlashga ruxsat beriladi. Ikki firmaning kodi tasodifan bir xil bo'lishi mumkin. Bitta firma ichida takrorlansa, kodni tekshiring.
+
+## Hayotiy misollar
+
+### 1. Yetkazib beruvchi narx ro'yxatini yubordi
+
+«YB MCHJ» 60 ta tovarlik ro'yxat yubordi, hammasi ruscha va qadog'i bilan yozilgan.
+
+1. Sizga kerakli tovarlarni shu sahifaga kiriting: nomi va kodi ro'yxatdagidek, o'ng tomonda o'zingizdagi tovar.
+2. [**Yetkazib beruvchilar**](../../omborlar/yetkazib-beruvchilar/) bo'limida shu firmaning prays-listini kiriting. Faylni yuklashda tizim tovarlarni kod yoki shtrix-kod bo'yicha topadi.
+
+**Natija:** keyingi oy yangi narxlar kelganda, nomlarni qayta moslab o'tirmaysiz.
+
+### 2. Bitta shakar, uchta firma
+
+Birinchisi «Сахар-песок», ikkinchisi «Shakar oq 50kg», uchinchisi «Сахар Ангрен» deb yozadi.
+
+1. Uchta tashqi tovar yarating, har biriga o'z firmasini belgilang.
+2. Uchalasida ham **Tizimdagi nomenklatura** ga «Shakar»ni tanlang.
+
+**Natija:** omborda bitta «Shakar» bo'ladi, qoldiq bo'linib ketmaydi. Firmalar narxini solishtirish ham mumkin.
+
+### 3. Bir firma nomini o'zgartirdi
+
+«Рис Лазер, мешок 25 кг» endi «Рис Лазер Премиум 25 кг» deb kelyapti, kodi o'sha-o'sha.
+
+1. Yozuvni toping va **Tahrirlash** ni bosing.
+2. Nomini yangilang, **OK** ni bosing.
+
+**Natija:** bog'lanish saqlanadi, yangi yozuv kerak emas.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Tashqi tovar yaratdim, «Tovarlar»da chiqmayapti | Chiqmaydi, bu yangi tovar emas. Tovarni [o'z sahifasida](../tovarlar/) yarating |
+| O'ng tomonda kerakli tovarim yo'q | Avval uni [Tovarlar](../tovarlar/) da yarating, keyin bog'lang |
+| Yetkazib beruvchi ro'yxatda yo'q | Avval uni [**Yetkazib beruvchilar**](../../omborlar/yetkazib-beruvchilar/) bo'limida qo'shing |
+| «Yetkazib beruvchi tovari nomenklaturaga moslanmagan» | 5-maydon bo'sh. Yozuvni ochib, o'zingizdagi tovarni tanlang |
+| O'chirsam, qoldiq yo'qoladimi? | Yo'q, faqat bog'lanish olinadi |
+| Bu bo'lim menda ko'rinmayapti | Huquqingiz yoki filial darajangizda yoqilmagan bo'lishi mumkin |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "o'zingizdagi mahsulotlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "firmalar va ularning prays-listlari", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Yetkazib beruvchi narxlari", ru: "Прайс-листы поставщиков", izoh: "narxlarni solishtirish", sahifa: "hisobotlar/yetkazib-beruvchi-narxlari" },
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "tovarni omborga kirim qilish", sahifa: "hujjatlar/nakladnoylar" },
+]} />

@@ -1,0 +1,133 @@
+---
+title: Taom va tovar toifalari (Категории блюд и товаров)
+description: Toifa nima, guruhdan farqi va hisobotlarda qanday yordam beradi
+sidebar:
+  order: 11
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**Toifa** — tovarga yopishtiriladigan yorliq: «Sabzavotlar», «Go'sht», «Ichimliklar». U hisobotda o'xshash tovarlarni **birga ko'rish** uchun kerak.
+
+Masalan, «Sabzavotlarga bu oy qancha ketdi?» degan savolga javob berish uchun sabzi, piyoz va kartoshkaga bitta toifa berasiz, keyin hisobotni shu toifa bo'yicha filtrlaysiz.
+
+## Sizga kerakmi?
+
+| Holat | Kerakmi |
+|---|---|
+| Tovarlar kam, hammasi ko'z oldingizda | Yo'q, [guruhlar](#toifa-va-guruh-farqi) yetadi |
+| Xarajatni turlar bo'yicha solishtirmoqchisiz | Ha |
+| Guruhlar bir xil, hisobotga esa boshqacha bo'linish kerak | Ha |
+
+Toifa majburiy emas. Narx, qoldiq va sotuvga ta'sir qilmaydi.
+
+### Toifa va guruh farqi
+
+| | Guruh (Группа) | Toifa (Категория) |
+|---|---|---|
+| Nimaga o'xshaydi | Papka: tovar uning ichida turadi | Yorliq: tovarga yopishtiriladi |
+| Nima uchun | Ro'yxatda tartib, tez topish | Hisobotda birga ko'rish |
+| Qayerda ko'rinadi | Tovarlar va taomlar ro'yxatida papka bo'lib | Kartada va hisobotlarda ustun bo'lib |
+| Misol | «Bozordan olinadi», «Ombordan» | «Sabzavotlar», «Go'sht» |
+
+Piyoz «Bozordan olinadi» papkasida turib, «Sabzavotlar» toifasiga kirishi mumkin.
+
+:::note
+[Buxgalteriya](../buxgalteriya-kategoriyalari/) va [soliq kategoriyalari](../soliq-kategoriyalari/) boshqa narsa, ular alohida sahifalarda.
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Taom va tovar toifalari** (Товары и склады → Категории блюд и товаров). Boshida ro'yxat bo'sh bo'ladi.
+
+![Toifalar ro'yxati](../../../assets/toifalar/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish...** (Добавить...) | Yangi toifa qo'shadi |
+| 2 | **Tahrirlash...** (Редактировать...) | Toifa nomini o'zgartiradi |
+| 3 | **Tiklash** (Восстановить) | O'chirilgan toifani qaytaradi |
+| 4 | **O'chirilganlarni ko'rsatish** (Показывать удаленные) | O'chirilganlar ham chiqadi |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+
+### O'chirish
+
+Yuqorida o'chirish tugmasi yo'q. Toifa ustiga **o'ng tugmani** bosing va **O'chirish** (Удалить) ni tanlang.
+
+![O'ng tugma menyusi](../../../assets/toifalar/menyu.png)
+
+## Toifa qo'shish
+
+![Toifa qo'shish oynasi](../../../assets/toifalar/oyna.png)
+
+1. **Qo'shish...** ni bosing.
+2. **Toifa nomi** (Название категории) ga nom yozing, masalan «Sabzavotlar».
+3. **OK** ni bosing.
+
+5–10 ta keng toifa yetadi. Har tovarga alohida toifa ochsangiz, hisobotda foydasi qolmaydi.
+
+## Tovarga berish
+
+1. [Tovarlar](../tovarlar/) da tovarni oching, masalan «Sabzi».
+2. **Qo'shimcha ma'lumot → Umumiy** (Дополнительная информация → Общее) ga o'ting.
+3. O'ng tomondagi **Toifa** (Категория) maydonidan tanlang.
+4. Saqlang.
+
+![Sabzi kartasida toifa tanlash](../../../assets/toifalar/kartada.png)
+
+Bitta tovarga bitta toifa beriladi.
+
+### Birdaniga ko'p tovarga berish
+
+- **Guruh orqali.** Guruh kartasidagi **Mahsulot kategoriyasi** (Категория продукта) da toifani tanlang. Shu guruhga qo'shiladigan **yangi** tovarlarga u o'zi beriladi. Oldingilari o'zgarmaydi.
+- **Ro'yxatdan.** Avval **Ko'rinish → Jadval** (Вид → Таблица) ni tanlang, chunki bu amal faqat jadval ko'rinishida chiqadi. Keyin tovarlarni belgilab, **Amallar** (Действия) dagi **Nomenklatura elementlarini tahrirlash...** (Редактирование элементов номенклатуры...) ni oching va **Kategoriya** ni tanlang.
+
+## Hisobotda ko'rish
+
+**Kengaytirilgan aylanma qaydnoma** (Расширенная оборотно-сальдовая ведомость) — ma'lum davrda qancha mahsulot kelgani, ketgani va qolgani ko'rinadigan hisobot. Undagi **Kategoriya** (Категория) filtridan toifani tanlab, **Yangilash** (Обновить) ni bosing.
+
+![Hisobotdagi kategoriya filtri](../../../assets/toifalar/hisobot.png)
+
+Toifa «Ombor qoldiqlari» (Остатки на складах) va «Tovar hisoboti» (Товарный отчет) da ham alohida ustun bo'lib chiqadi.
+
+:::caution[Taomlar uchun hozircha foydasi kam]
+Toifani taomga ham berish mumkin, lekin sotuv hisobotidagi **Kategoriya** ustunida taomning toifasi emas, **guruhi** chiqadi. Taomlarni sotuvda ajratish uchun ularni [guruhlarga bo'ling](../taomlar/#1-qadam-guruh).
+:::
+
+## Hayotiy misollar
+
+### 1. Sabzavotlarga qancha ketyapti?
+
+1. «Sabzavotlar» toifasini qo'shing.
+2. Uni sabzi, piyoz, kartoshka va pomidorga bering.
+3. Hisobotda **Kategoriya: Sabzavotlar** ni tanlang.
+
+**Natija:** ekranda faqat sabzavotlar qoladi, pastda ularning umumiy summasi chiqadi.
+
+### 2. Yangi ichimliklar doim to'g'ri toifada
+
+Har hafta yangi ichimlik qo'shiladi, xodim toifani tanlashni unutadi.
+
+1. «Ichimliklar» toifasini qo'shing.
+2. Ichimliklar guruhining kartasida **Mahsulot kategoriyasi** ga shuni tanlang.
+
+**Natija:** guruhga qo'shilgan har yangi ichimlik toifani o'zi oladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Toifani o'chirsam, tovarlar o'chadimi? | Yo'q. Tovar qoladi va kartasida eski toifa ko'rinib turadi, lekin uni yangi tovarga tanlab bo'lmaydi |
+| «Bunday nomli taom/tovar toifasi allaqachon bor» | Shu nom ro'yxatda turibdi, o'shani ishlating |
+| Hisobotda toifa bo'sh | Tovar kartasida toifa tanlanmagan |
+| Kassir toifalarni ko'radimi? | Yo'q, kassadagi bo'limlar guruhlardan olinadi |
+| Har filialda alohidami? | Yo'q, hamma filial uchun bitta ro'yxat |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "toifa beriladigan karta va guruhlar", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "taom guruhlari", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Buxgalteriya kategoriyalari", ru: "Бухгалтерские категории", izoh: "boshqa turdagi bo'linish, buxgalter uchun", sahifa: "malumotnomalar/buxgalteriya-kategoriyalari" },
+  { nomi: "Soliq kategoriyalari", ru: "Налоговые категории", izoh: "QQS stavkalari", sahifa: "malumotnomalar/soliq-kategoriyalari" },
+]} />

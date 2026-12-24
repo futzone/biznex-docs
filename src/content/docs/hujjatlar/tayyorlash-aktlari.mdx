@@ -1,0 +1,181 @@
+---
+title: Tayyorlash aktlari (Акты приготовления)
+description: Oldindan tayyorlangan qiyma, sous, tort kabi mahsulotlarni omborga kiritish
+sidebar:
+  order: 8
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Ertalab oshpaz go'sht va piyozdan **5 kg qiyma** tayyorladi. Endi omborda go'sht va piyoz kamaydi, lekin yangi narsa paydo bo'ldi: qiyma. Bu ham oddiy mahsulotdek turadi, kun bo'yi manti va somsaga ketadi.
+
+**Tayyorlash akti** — «shuncha masalliqdan shuncha tayyor mahsulot qildim» degan yozuv. Masalliqni siz sanab o'tirmaysiz, tizim uni [texkartadan](../../malumotnomalar/taomlar/#texnologik-karta-retsept) o'zi hisoblaydi.
+
+## Sizga kerakmi?
+
+Hammasi mahsulot texkartasidagi **hisobdan chiqarish usuliga** bog'liq:
+
+| Usul (Метод списания) | Misol | Akt |
+|---|---|---|
+| **Ingredientlarni yechish** (Списывать ингредиенты) | Osh, lag'mon: buyurtmaga qarab pishadi | **Yozilmaydi** |
+| **Tayyor taomni yechish** (Списывать готовое блюдо) | Qiyma, sous, tort: oldindan ko'p tayyorlanadi | **Har safar yoziladi** |
+
+Usul [Yarim tayyor mahsulotlar](../../malumotnomalar/yarim-tayyor-mahsulotlar/#qaysi-usulni-tanlash-kerak) sahifasida batafsil tushuntirilgan.
+
+:::danger[Birinchi turdagi taomga akt yozmang]
+Oshga akt yozsangiz, guruch va go'sht **ikki marta** ayriladi: bir marta akt bilan, ikkinchi marta osh sotilganda. Tizim bunday taomni ham ro'yxatda ko'rsatadi va **ogohlantirmaydi**.
+
+Oshni ham akt bilan yuritmoqchi bo'lsangiz, avval usulini almashtiring: [Bir qozon osh](#bir-qozon-osh-50-kg--100-porsiya).
+:::
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Tayyorlash aktlari** (Товары и склады → Акты приготовления).
+
+![Tayyorlash aktlari ro'yxati](../../../assets/tayyorlash/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Yangi akt |
+| 2 | **Nusxa...** (Копия...) | Kechagi aktdan nusxa |
+| 3 | **Davr** (За период) | Qaysi kunlardagi aktlar |
+| 4 | **Summa** (Сумма) | Tayyorlangan mahsulot tannarxi |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+## Akt yozish
+
+![Yangi tayyorlash akti](../../../assets/tayyorlash/akt.png)
+
+1. **Yaratish...** (Создать...) ni bosing.
+2. **Ombordan** (Со склада): masalliq qayerdan olingan.
+3. **Omborga** (На склад): tayyor mahsulot qayerga qo'yilgan. Ko'pincha ikkalasi bitta ombor.
+4. **Qiyma** ni tanlab, **Miqdori** (Количество) ga 5 yozing. Bu **tayyor chiqqan** qiyma vazni.
+5. Pastdagi **Ingredientlar** (Ингредиенты) jadvalini tekshiring. U o'zi to'ladi.
+6. **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+**Natija:** go'sht 4,27 kg, piyoz 1,28 kg kamaydi, omborda 5 kg qiyma paydo bo'ldi. 1 kg qiyma 84 964 so'mga tushdi.
+
+Bitta aktga bir nechta mahsulot yozsa bo'ladi: qiyma, sous, xamir.
+
+### Masalliq miqdori noto'g'ri chiqsa
+
+Pastdagi jadvalni qo'lda o'zgartirib bo'lmaydi. U texkartadan keladi, demak xato **texkartada**. Mahsulot kartasini ochib, [texkartani tuzating](../../malumotnomalar/taomlar/#texnologik-karta-retsept), keyin aktga qayting.
+
+## Masalliq yetmasa
+
+30 kg qiyma yozdik, go'sht esa 18 kg bor:
+
+![Go'sht yetishmasligi haqida ogohlantirish](../../../assets/tayyorlash/yetmaydi.png)
+
+Qizil qatorda qaysi masalliq yetmasligi ko'rinadi. Uchta yo'l bor:
+
+| Sabab | Nima qilish kerak |
+|---|---|
+| Kirim yozilmagan | [Nakladnoyni](../nakladnoylar/) yozing |
+| Masalliq boshqa omborda | Sariq yozuvdagi **Ingredientlarni buyurtma qilish** (Заказ ингредиентов) ni bosing. Yetmaydigan miqdor yozilgan tayyor [ichki ko'chirish](../ichki-kochirish/) ochiladi, faqat qaysi ombordan olishni tanlaysiz |
+| Miqdorni xato yozgansiz | To'g'rilang |
+
+Ogohlantirishga qaramay saqlasangiz, masalliq minusga tushadi.
+
+## Bir qozon osh: 50 kg → 100 porsiya
+
+Oshpaz 50 kg osh damladi, u 500 g dan 100 porsiya bo'lib sotiladi. Buni uch xil yuritish mumkin. Bitta savolga javob bering: **sotilmay qolgan oshni tizimda ko'rmoqchimisiz?**
+
+| | 1. Aktsiz | 2. Porsiyada | 3. Kiloda |
+|---|---|---|---|
+| Qolgan osh tizimda ko'rinadimi | Yo'q | Ha, porsiyada | Ha, kiloda |
+| Akt yoziladimi | **Yo'q** | Ha: 100 | Ha: 50 kg |
+| Guruch va go'sht qachon ayriladi | Har porsiya sotilganda | Akt yozilganda | Akt yozilganda |
+| Kimga mos | Osh har kuni tugaydi | Qoldiqni nazorat qilasiz | Qozonni tortasiz yoki porsiyalar har xil |
+
+Ikkilansangiz, **1-usuldan** boshlang: qo'shimcha ish yo'q.
+
+### 1-usul. Aktsiz
+
+Osh texkartasi:
+
+- masalliqlar 100 porsiyaga yoziladi: 12 kg guruch, 10 kg go'sht va hokazo;
+- **Qo'yish normasi** (Норма закладки): **100**;
+- usul: **Ingredientlarni yechish** (Списывать ингредиенты).
+
+**Natija:** har porsiya sotilganda masalliqning yuzdan biri ayriladi. 80 porsiya sotilsa, 80 porsiyaniki ketadi.
+
+Qolgan 20 porsiyani tashlasangiz, [hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/) yozing: Osh, 20. Aks holda [inventarizatsiyada](../inventarizatsiyalar/) guruch va go'sht kam chiqadi.
+
+### 2-usul. Porsiyada
+
+Texkarta 1-usuldagi kabi, faqat usul **Tayyor taomni yechish** (Списывать готовое блюдо).
+
+1. Osh pishgach, tayyorlash aktiga **Osh, 100** yozing. 50 emas: Osh donada hisoblanadi, kiloda emas.
+2. Kassada odatdagidek soting.
+
+**Natija:** 80 porsiya sotilsa, omborda 20 porsiya osh ko'rinadi. Tashlangan bo'lsa, shu 20 tani [hisobdan chiqarasiz](../hisobdan-chiqarish-aktlari/).
+
+### 3-usul. Kiloda
+
+Bu yerda ikkita karta bo'ladi:
+
+| Karta | Turi | Texkartasi |
+|---|---|---|
+| **Tayyor osh** | [Yarim tayyor mahsulot](../../malumotnomalar/yarim-tayyor-mahsulotlar/), o'lchovi **kg** | Hamma masalliq, norma **50**, usul **Tayyor zagotovkani yechish** (Списывать готовую заготовку) |
+| **Osh** | [Taom](../../malumotnomalar/taomlar/), kassada sotiladi | Bitta qator: Tayyor osh **0,5 kg**, norma 1, usul **Ingredientlarni yechish** |
+
+1. Osh pishgach, tayyorlash aktiga **Tayyor osh, 50 kg** yozing. Tarozida 48 kg chiqsa, 48 yozing.
+2. Kassada odatdagidek «Osh» soting.
+
+**Natija:** har porsiyada 0,5 kg ayriladi. 80 porsiyadan keyin 10 kg osh qoladi.
+
+Katta porsiya ham sotsangiz, yana bitta taom oching: «Osh katta», texkartasida Tayyor osh 0,7 kg. Ikkalasi bitta qozondan ayriladi.
+
+:::caution[Uchala usulni aralashtirmang]
+- 1-usulda akt yozsangiz, masalliq **ikki marta** ayriladi.
+- 2 va 3-usulda akt yozishni unutsangiz, osh **minusga** tushadi, guruch esa kamaymay turaveradi.
+:::
+
+Usulni keyin almashtirsangiz, eski texkartani tuzatmang, **[yangi texkarta](../../malumotnomalar/taomlar/#retsept-ozgarganda)** oching va boshlanish sanasini qo'ying.
+
+## Hayotiy misollar
+
+### 1. Har kuni ertalab qiyma
+
+1. Oshpaz qiymani **tarozida tortib**, vaznini aytadi: 5,2 kg.
+2. Kechagi aktdan **Nusxa...** olib, miqdorni 5,2 ga o'zgartirasiz.
+3. Kechqurun muzlatgichda qolganini sanab, tizimdagi qoldiq bilan solishtirasiz.
+
+**Natija:** farq chiqsa, u bir kunning o'zida bilinadi.
+
+### 2. 10 ta tort pishirildi
+
+Tort oldindan pishiriladi va 8 bo'lakka kesib, **bo'laklab** sotiladi. Kassadagi taom «Tort (bo'lak)», texkartasida **Tayyor taomni yechish** tanlangan.
+
+Pishgan kuni aktga 10 emas, **80** yozing: 10 ta tort × 8 bo'lak. Aktdagi son doim kassada sotiladigan o'lchovda bo'ladi. Tortni butunligicha sotsangiz, 10 yozasiz.
+
+**Natija:** un, tuxum va shakar shu kuni ayriladi. Bo'lak sotilganda faqat bo'lak kamayadi. Uch bo'lagi sotilmay buzilsa, [hisobdan chiqarish akti](../hisobdan-chiqarish-aktlari/) yozasiz.
+
+### 3. Qiyma qoldig'i −8 kg
+
+Manti sotilyapti, qiyma esa minusda.
+
+**Sababi:** oshpaz qiyma tayyorlagan, lekin hech kim akt yozmagan. Aktni **tayyorlangan kun** sanasi bilan yozing.
+
+**Natija:** qoldiq to'g'rilanadi, go'sht ham o'z vaqtida ayriladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Taom ro'yxatda kulrang | Texkartasi yo'q. Avval [texkarta yozing](../../malumotnomalar/taomlar/#texnologik-karta-retsept) |
+| Masalliq vaznini yozaymi yoki tayyorini? | Faqat tayyorini: 5 kg qiyma. Masalliqni tizim hisoblaydi |
+| Kamroq chiqdi: 5 emas, 4,6 kg | 4,6 yozing. Doim kam chiqsa, texkartadagi [yo'qotish foizini](../../malumotnomalar/taomlar/#texnologik-karta-retsept) to'g'rilang |
+| Pastdagi ikki summa bir necha tiyin farq qiladi | Yaxlitlash sababli. Saqlaganda tenglashadi |
+| Adashib yozdim | **O'zgartirish** (Изменить) bilan tuzating yoki o'chiring. Masalliq omborga qaytadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Yarim tayyor mahsulotlar", ru: "Заготовки", izoh: "texkarta va hisobdan chiqarish usuli", sahifa: "malumotnomalar/yarim-tayyor-mahsulotlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "tort, somsa kabi tayyor taomlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Ichki ko'chirishlar", ru: "Внутренние перемещения", izoh: "yetmagan masalliqni olib kelish", sahifa: "hujjatlar/ichki-kochirish" },
+  { nomi: "Qayta ishlash aktlari", ru: "Акты переработки", izoh: "bitta mahsulotdan boshqasini qilish", sahifa: "hujjatlar/qayta-ishlash-aktlari" },
+]} />

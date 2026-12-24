@@ -1,0 +1,181 @@
+---
+title: Yarim tayyor mahsulotlar (Заготовки)
+description: Qiyma, sous, xamir kabi oldindan tayyorlanadigan mahsulotlarni yaratish va hisobini yuritish
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+import KartaAtamalari from '../../../components/KartaAtamalari.mdx';
+
+**Yarim tayyor mahsulot** (заготовка) — oshxonada oldindan tayyorlab qo'yiladigan, keyin taomga qo'shiladigan narsa: qiyma, xamir, sous, bulyon. Uning ham taomdagi kabi **texnologik kartasi** (retsepti) bo'ladi, lekin o'zi mijozga sotilmaydi.
+
+## Nima uchun kerak
+
+Qiyma manti, somsa va kotletda ishlatiladi deylik. Uchala taom retseptiga ham go'sht va piyozni alohida yozish mumkin, lekin qiyma tarkibi o'zgarsa, uchalasini ham tuzatish kerak bo'ladi.
+
+«Qiyma»ni yarim tayyor mahsulot qilib bir marta yarating va taomlarga shuni qo'shing:
+
+- tarkibi o'zgarsa, faqat bitta joyda tuzatasiz;
+- 1 kg qiyma necha pulga tushishini ko'rasiz;
+- xohlasangiz, muzlatgichda qancha qiyma borligini ham hisoblaysiz.
+
+| Savol | Bo'lim |
+|---|---|
+| Tayyor holda sotib olamizmi? | [Tovarlar](../tovarlar/) |
+| O'zimiz tayyorlab, boshqa taomga qo'shamizmi? | **Yarim tayyor mahsulotlar** |
+| O'zimiz tayyorlab, mijozga sotamizmi? | [Taomlar](../taomlar/) |
+
+Bozordan tayyor qiyma olsangiz, u **tovar**. O'zingiz tayyorlasangiz, **yarim tayyor mahsulot**.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Yarim tayyor mahsulotlar** (Товары и склады → Заготовки).
+
+![Yarim tayyor mahsulotlar ro'yxati](../../../assets/zagotovki/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Qo'shish ...** (Добавить ...) | Yangi yarim tayyor mahsulot kartasini ochadi |
+| 2 | **Guruh qo'shish ...** (Добавить группу ...) | Papka yaratadi: «Souslar», «Xamirlar» |
+| 3 | **Amallar** (Действия) | Tanlangan mahsulot bilan bajariladigan ishlar |
+| 4 | **Ko'rinish** (Вид) | Ro'yxat ko'rinishini sozlaydi |
+| 5 | **Yangilash** (Обновить) | Eng so'nggi ma'lumotni yuklaydi |
+| 6 | **Excel'dan yuklash** (Загрузить из Excel) | [**Tovarlarni**](../tovarlar/#exceldan-yuklash) yuklaydi. Retsept yuklamaydi, shuning uchun bu yerda kerak emas |
+| 7 | **Qidiruv** (Поиск) | Nomi, artikuli yoki kodi bo'yicha topadi |
+| 8 | Mahsulot | Ikki marta bossangiz, kartasi ochiladi |
+| 9 | **Hisobdan chiqarish usuli** (Метод списания) | Pastda [alohida tushuntirilgan](#qaysi-usulni-tanlash-kerak) |
+
+**Qoldiq** ustuni bu sahifada odatda ko'rinmaydi. Kerak bo'lsa, **Ko'rinish → Ustunlar sozlamasi** dan yoqing.
+
+## Yaratish: qiyma misolida
+
+### 1-qadam. Karta
+
+![Yangi yarim tayyor mahsulot kartasi](../../../assets/zagotovki/karta.png)
+
+1. **Qo'shish ...** ni bosing va **nomini** yozing (1): «Qiyma».
+2. **Nomenklatura turi** (2) «Yarim tayyor» (Заготовка) bo'lib turganini tekshiring.
+3. Kerak bo'lsa, **ota guruhni** tanlang (3).
+4. **Saqlash** (Сохранить) ni bosing (5) va **Texnologik kartalar** bo'limiga o'ting (4).
+
+Sotuv narxi kulrang turadi, chunki yarim tayyor mahsulot kassada sotilmaydi.
+
+#### Kartadagi atamalar
+
+<KartaAtamalari />
+
+### 2-qadam. Retsept
+
+**Amallar → Yangi tex. karta yaratish** (Создать новую тех. карту) ni bosing. Ustunlar va yo'qotish foizlari [Taomlar](../taomlar/#texnologik-karta-retsept) sahifasida batafsil yozilgan.
+
+![Qiyma retsepti](../../../assets/zagotovki/texkarta.png)
+
+1. Ingredientlarni tanlang (1): Mol go'shti, Piyoz.
+2. **Brutto** ga miqdorini yozing (2): 1 kg va 0,3 kg.
+3. **Issiq ishlovda yo'qotish** (3) ni tekshiring. Qiyma xom holda saqlanadi, shuning uchun bu yerda **0** qilindi.
+4. **Tayyor mahsulot chiqimi** ostidagi jamini ko'ring (4): 1,17 kg.
+5. **Qo'yish normasi** (Норма закладки) ga aynan shu sonni yozing (5): 1,17.
+6. [**Hisobdan chiqarish usulini**](#qaysi-usulni-tanlash-kerak) tanlang (6).
+7. **Saqlash** ni bosing (8).
+
+**Natija:** 1 kg qiyma tannarxi 82 222 so'm (7).
+
+:::caution[Normaga tayyor chiqqan vaznni yozing]
+Taomda norma porsiya soni edi, bu yerda esa **necha kg mahsulot chiqqani**. 1,3 kg xomashyodan 1,17 kg qiyma chiqadi. Normani 1 qoldirsangiz, 1 kg qiyma tannarxi 96 200 so'm bo'lib, haqiqiydan qimmat chiqadi.
+:::
+
+:::tip[Yo'qotish ikki marta hisoblanmasin]
+Go'sht kartasida issiq ishlovdagi yo'qotish 30% yozilgan va retseptga o'zi keladi. Mahsulot xom holda saqlansa, uni 0 qiling. Pishirishdagi yo'qotish keyin taom retseptida hisoblanadi.
+:::
+
+## Qaysi usulni tanlash kerak
+
+Retsept ostidagi **Hisobdan chiqarish usuli** ombordan nima va qachon ayrilishini belgilaydi.
+
+| | Ingredientlarni yechish (Списывать ингредиенты) | Tayyor zagotovkani yechish (Списывать готовую заготовку) |
+|---|---|---|
+| Omborda qiyma qoldig'i | Yuritilmaydi | Yuritiladi |
+| Go'sht va piyoz qachon ayriladi | Manti sotilganda | Qiyma tayyorlanganda |
+| Manti sotilganda | Go'sht va piyoz ayriladi | Qiyma ayriladi |
+| [Tayyorlash akti](../../hujjatlar/tayyorlash-aktlari/) kerakmi | Yo'q | **Ha, har safar** |
+| Kimga mos | Kichik oshxona, kam hisob-kitob | Ko'p tayyorlab saqlaydigan oshxona |
+
+Ikkilansangiz, **«Ingredientlarni yechish»** dan boshlang: qo'shimcha ish talab qilmaydi.
+
+:::caution[«Tayyor zagotovkani yechish» tanlansa]
+Har safar tayyorlaganda [**Tayyorlash akti**](../../hujjatlar/tayyorlash-aktlari/) (Акт приготовления) yozilishi shart. Yozilmasa, go'sht qoldig'i kamaymaydi, qiyma qoldig'i esa minusga ketadi.
+:::
+
+Ro'yxatda bu usul «Готовое блюдо» deb yoziladi. Tannarx ustuni esa mahsulot omborga birinchi marta kirim qilinmaguncha 0 bo'lib turadi, hisoblangan tannarxni kartadan ko'rasiz.
+
+## Taom retseptiga qo'shish
+
+1. [Taomlar](../taomlar/) da taomni oching, masalan «Manti».
+2. **Texnologik kartalar** da yangi karta yarating yoki borini tahrirlang.
+3. Mahsulot nomiga «Qiyma» deb yozing va ro'yxatdan tanlang.
+4. Miqdorini yozing va saqlang.
+
+Yarim tayyor mahsulot ichiga boshqa yarim tayyor mahsulot ham qo'shilishi mumkin. Masalan, «Sous» ichida «Bulyon».
+
+## «Amallar» menyusi
+
+![Amallar menyusi](../../../assets/zagotovki/amallar.png)
+
+Bandlar [Tovarlar](../tovarlar/#amallar-menyusi) sahifasidagi kabi ishlaydi. Bu yerda eng kerakli uchtasi:
+
+- **Taomlarga kirishi bo'yicha hisobot** (Отчет по вхождению в блюда): qiyma qaysi taomlarda borligini ko'rsatadi. Tarkibini o'zgartirishdan oldin qarang.
+- **Tovar harakati** (Движение товара): qachon qancha tayyorlangan va ishlatilgani. «Tayyor zagotovkani yechish» usulida foydali.
+- **Nusxalash...** (Копировать...): o'xshash mahsulotni retsepti bilan birga nusxalaydi.
+
+O'chirish va tiklash ham [tovarlardagi kabi](../tovarlar/#ochirish-va-tiklash). Mahsulot taom retseptida ishlatilsa, tizim ogohlantiradi: avval uni retseptlarda almashtiring.
+
+## Hayotiy misollar
+
+### 1. Bitta qiyma, uchta taom
+
+Manti, somsa va kotletga bir xil qiyma ketadi.
+
+1. «Qiyma»ni yarating, usuli «Ingredientlarni yechish».
+2. Uchala taom retseptiga go'sht va piyoz o'rniga «Qiyma»ni qo'shing.
+
+**Natija:** 10 porsiya mantiga 1 kg qiyma ketsa, bitta manti sotilganda ombordan taxminan 85 g go'sht va 26 g piyoz ayriladi. Piyozni ko'paytirsangiz, uchala taom tannarxi o'zi yangilanadi.
+
+### 2. Ertalab 10 kg qiyma tayyorlandi
+
+Oshpaz ertalab qiyma tayyorlab, kun bo'yi ishlatadi. Rahbar kechqurun qancha qolganini bilmoqchi.
+
+1. «Qiyma» retseptida **Tayyor zagotovkani yechish** ni tanlang.
+2. Ertalab [**Tayyorlash aktlari**](../../hujjatlar/tayyorlash-aktlari/) da 10 kg qiymaga akt yozib, o'tkazing.
+3. Kechqurun **Ombor qoldiqlari** da qiyma qoldig'ini ko'ring va muzlatgichdagi bilan solishtiring.
+
+**Natija:** akt o'tkazilganda taxminan 8,55 kg go'sht va 2,56 kg piyoz ayriladi, qiyma 10 kg ko'payadi. Kun davomida qiyma sotuvga qarab kamayadi. Farq chiqsa, darhol bilinadi.
+
+### 3. Sous retsepti o'zgardi
+
+1. **Taomlarga kirishi bo'yicha hisobot** bilan sous qaysi taomlarda borligini ko'ring.
+2. Sous kartasida **Yangi tex. karta yaratish** ni bosing va yangi tarkibni yozing.
+3. **Amal boshlanishi** (Начало действия) ga o'zgarish kuchga kiradigan kunni qo'ying.
+
+**Natija:** shu kundan sotuvlar yangi tarkib bo'yicha, undan oldingilari eskisi bo'yicha hisoblanadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Yonida **«!»** belgisi bor | Texnologik karta yozilmagan. Retsept qo'shing |
+| Tannarx ro'yxatda 0 | «Tayyor zagotovkani yechish» usulida mahsulot hali kirim qilinmagan. Kartadagi ССН ga qarang |
+| Qiyma qoldig'i minusda | [Tayyorlash akti](../../hujjatlar/tayyorlash-aktlari/) yozilmagan. Aktni tayyorlangan sana bilan kiriting |
+| Tannarx kutilganidan qimmat | Normani tekshiring: u tayyor chiqqan vaznga teng bo'lsin |
+| Hisobdan chiqarish usulini o'zgartirib bo'lmayapti | Bu retsept bo'yicha sotuv bor. Yangi texnologik karta yarating |
+| «Texkarta o'z ichiga o'zini ololmaydi» | Mahsulot tarkibiga o'zi yoki o'zi kirgan boshqa mahsulot qo'shilgan |
+| Kassada sotmoqchiman | Yarim tayyor mahsulot sotilmaydi. [«Taomlar»](../taomlar/)da taom yarating va retseptiga shu mahsulotni qo'shing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "retsept uchun xomashyo", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "yarim tayyor mahsulot qo'shiladigan taomlar", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Tayyorlash aktlari", ru: "Акты приготовления", izoh: "tayyorlangan mahsulotni omborga kiritish", sahifa: "hujjatlar/tayyorlash-aktlari" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "qancha qolganini ko'rish", sahifa: "hisobotlar/ombor-qoldiqlari" },
+]} />

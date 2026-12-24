@@ -1,0 +1,126 @@
+---
+title: Xaridordan qaytarish (Возвраты от покупателей)
+description: Mehmon yoki boshqa korxona qaytargan tovar omborga qanday qaytadi
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Sizdan sotib olingan narsa qaytib keldi. Bu ikki xil bo'ladi:
+
+| Kim qaytardi | Misol | Siz nima qilasiz |
+|---|---|---|
+| **Mehmon**, kassadan sotib olgan | «Men lag'mon buyurmaganman» | Kassada **Qaytarish** qilinadi. Bu sahifada hujjat **o'zi paydo bo'ladi** |
+| **Boshqa korxona**, nakladnoy bilan olgan | Qo'shni kafe ortgan guruchni qaytardi | Hujjatni **shu yerda qo'lda** yozasiz |
+
+Ko'p restoranda faqat birinchi holat uchraydi. Unda bu sahifaga faqat **ko'rish uchun** kirasiz.
+
+## Sahifa ko'rinishi
+
+Yon panelda **Tovarlar va omborlar → Xaridordan qaytarish** (Товары и склады → Возвраты от покупателей).
+
+![Xaridordan qaytarishlar ro'yxati](../../../assets/qaytarish-xaridor/royxat.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yaratish...** (Создать...) | Qaytarishni qo'lda yozish |
+| 2 | **Nusxa / Ochish / O'chirish** (Копия, Открыть, Удалить) | Tanlangan hujjat uchun |
+| 3 | **Davr** (За период) | Qaysi kunlardagi qaytarishlar |
+| 4 | **Summa** (Сумма) | Xaridorga qaytadigan pul |
+| 5 | **Chiqim nakladnoyi** (Расходная накладная) | Nimaga asosan qaytarilgani. Kassa qaytarishida buyurtma raqami turadi |
+
+Qolgan tugmalar (Excel, ustunlar sozlamasi, o'zgarishlar tarixi) hamma hujjatda bir xil: [izohi shu yerda](../nakladnoylar/#hamma-hujjatda-bor-tugmalar).
+
+## Mehmon qaytarganda
+
+Kassir kassada **Qaytarish** ni bosadi va sababini tanlaydi. Ombor shu sababga qarab ishlaydi:
+
+| Kassadagi sabab | Taom | Omborda nima bo'ladi |
+|---|---|---|
+| **Mijoz olmadi** | Butun, tegilmagan | Masalliqlar omborga qaytadi |
+| **Yaroqsiz / tashlandi** | Tashlab yuborilgan | Qoldiq o'zgarmaydi. Zarar alohida [hisobdan chiqarish aktiga](../hisobdan-chiqarish-aktlari/) yoziladi |
+
+Bunday hujjatni shu sahifada ochib ko'rish mumkin, lekin o'zgartirib bo'lmaydi: u kassaniki.
+
+:::caution[Kassirga ayting: sababni to'g'ri tanlasin]
+Tashlab yuborilgan osh uchun «Mijoz olmadi» tanlansa, omborda guruch va go'sht **qog'ozda** qaytadi, aslida esa ular yo'q. [Inventarizatsiyada](../inventarizatsiyalar/) kamomad chiqadi.
+:::
+
+## Boshqa korxona qaytarganda
+
+Misol: siz «Navro'z kafe»ga 10 kg guruchni 12 000 so'mdan sotdingiz. O'sha kuni ular 3 kg ortib qolganini qaytardi.
+
+**1.** **Yaratish...** (Создать...) ni bosing.
+
+**2.** **Xaridor turi** (Тип покупателя) da **Yetkazib beruvchi** (Поставщик) turadi, shundayligicha qoldiring. Nomi g'alati, lekin tizimda boshqa korxonalar [Yetkazib beruvchilar](../../omborlar/yetkazib-beruvchilar/) ro'yxatida turadi.
+
+**3.** **Xaridor** (Покупатель) ga «Navro'z kafe»ni, keyin **Chiqim nakladnoyi** (Расходная накладная) ga [sotgan nakladnoyingizni](../nakladnoylar/#chiqim-nakladnoyi) tanlang.
+
+**4.** **Amallar → Jo'natmadan qo'shish** (Действия → Добавить из отгрузки) ni bosing. **Qaytariladi** (К возврату) ga 3 yozib, **OK** ni bosing. Ombor o'zi to'ladi.
+
+![Jo'natmadan qo'shish oynasi](../../../assets/qaytarish-xaridor/tanlash.png)
+
+**5.** Vaqtni tekshiring: u **sotuvdan keyin** bo'lsin. Tizim 09:00 ni qo'yadi, siz esa 10:14 da sotgan bo'lsangiz, qaytarish sotuvdan oldin turib qoladi.
+
+**6.** **Saqlash va yopish** (Сохранить и закрыть) ni bosing.
+
+![To'ldirilgan qaytarish](../../../assets/qaytarish-xaridor/hujjat.png)
+
+**Natija:** omborga 3 kg guruch qaytdi, «Navro'z kafe»ning sizga qarzi 120 000 dan 84 000 so'mga tushdi.
+
+### Nega ikki xil summa?
+
+Rasmda jadvalda **36 000**, pastdagi «Общая сумма» esa **24 000**. Ikkalasi to'g'ri:
+
+- **36 000** — sotuv narxi: 3 kg × 12 000. Xaridorning qarzi shunchaga kamayadi.
+- **24 000** — tannarx: 3 kg × 8 000. Omborga shu qiymatda qaytadi.
+
+### Qarzni qayerdan ko'raman?
+
+[**Yetkazib beruvchilar → Yetkazib beruvchilar balansi**](../../omborlar/yetkazib-beruvchilar/#kimga-qancha-qarzmiz) (Поставщики → Баланс по поставщикам). «Navro'z kafe» qatorida **−84 000** turadi. **Minus** — ular sizga qarz degani.
+
+## Xaridor turlari
+
+| Turi | Qachon |
+|---|---|
+| **Yetkazib beruvchi** (Поставщик) | Boshqa korxona. Uning qarzi kamayadi |
+| **Xodim** (Сотрудник) | Xodimingiz olgan tovarini qaytardi. Uning qarzi kamayadi |
+| **Mehmon** (Гость) | Nomsiz xaridor. Summa sizning mehmonga qarzingiz bo'lib yoziladi, pul esa o'zi qaytmaydi. Mehmon qaytarishini **kassada** qiling, bu yerda emas |
+
+## Hayotiy misollar
+
+### 1. Mehmon taomni qaytardi, omborda qoldi
+
+Mehmon choyni ochmasdan qaytardi, kassir «Mijoz olmadi»ni tanladi.
+
+**Natija:** choy omborga qaytdi. Siz hech narsa yozmaysiz, shu sahifada hujjat o'zi chiqadi.
+
+### 2. To'yga berilgan ichimliklar qaytdi
+
+To'yxonaga 100 ta suv sotdingiz, 35 tasi ochilmay qaytdi.
+
+1. To'yxonaga yozilgan [chiqim nakladnoyini](../nakladnoylar/#chiqim-nakladnoyi) tanlang.
+2. **Jo'natmadan qo'shish** orqali 35 tani qaytaring.
+
+**Natija:** to'yxona faqat 65 ta suv uchun qarz bo'lib qoladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Chiqim nakladnoyi maydoni kulrang | Avval xaridorni tanlang |
+| Nakladnoy ro'yxatda yo'q | U boshqa xaridorga yozilgan yoki hali qoralama |
+| Hujjatni o'zgartirib bo'lmayapti | U kassadan kelgan. Xato bo'lsa, kassada tuzatiladi |
+| Kassada qaytarish qildim, bu yerda yo'q | **Davr** ni tekshiring. Narxi kassada qo'lda yoziladigan taom (свободная цена) sotuvda ombordan yechilmaydi, shuning uchun qaytadigan narsa ham yo'q |
+| To'langan yoki yakunlangan buyurtmani bekor qilsam-chi? | Masalliqlar omborga qaytadi, shu sahifada hujjat paydo bo'ladi |
+| «Режим проведения» kulrang | Hozircha ishlamaydi, e'tibor bermang |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "chiqim nakladnoyi shu yerda yoziladi", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Yetkazib beruvchiga qaytarish", ru: "Возвраты поставщикам", izoh: "teskari holat: siz qaytarasiz", sahifa: "hujjatlar/yetkazib-beruvchiga-qaytarish" },
+  { nomi: "Hisobdan chiqarish aktlari", ru: "Акты списания", izoh: "tashlab yuborilgan taomlar", sahifa: "hujjatlar/hisobdan-chiqarish-aktlari" },
+  { nomi: "Sotuv aktlari", ru: "Акты реализации", izoh: "kassadagi sotuvlar", sahifa: "hujjatlar/sotuv-aktlari" },
+]} />
