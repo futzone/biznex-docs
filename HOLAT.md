@@ -8,8 +8,8 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 |---|---|---|
 | Ishni boshlash | Запуск филиала | tasdiqlangan |
 | Sizda qaysi ko'rinish? | (sodda va kengaytirilgan) | tasdiqlangan |
-| Menyu (sodda ko'rinish) | Меню | kutilmoqda |
-| Ombor (sodda ko'rinish) | Склад | kutilmoqda |
+| Menyu (sodda ko'rinish) | Меню | tasdiqlangan |
+| Ombor (sodda ko'rinish) | Склад | tasdiqlangan |
 | Dashboard | Дашборд | tasdiqlangan |
 | Buyurtmalar | Заказы | tasdiqlangan |
 | Oshxona | Кухня | tasdiqlangan |

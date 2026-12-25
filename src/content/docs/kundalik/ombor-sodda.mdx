@@ -1,0 +1,348 @@
+---
+title: Ombor (Склад)
+description: Sodda ko'rinishdagi Ombor - masalliq, kirim, hisobdan chiqarish, sanash va tannarx bitta sahifada
+sidebar:
+  order: 8
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Ertalab bozordan 20 kg piyoz keldi. Tushda sovutkich o'chib, 3 kg sabzi chiridi. Kechqurun egasi so'radi: «Omborda aslida qancha narsa bor?» Uchala savolga ham bitta sahifa javob beradi: **Ombor**.
+
+:::note[Bu sahifa kimga?]
+Yon panelingizda **Ombor** (Склад) alohida turgan bo'lsa, shu sahifa sizga. «Tovarlar va omborlar» ochilib, ichidan ko'p sahifa chiqsa, sizda kengaytirilgan ko'rinish: [Sizda qaysi ko'rinish?](../../boshlash/menyu-turi/)
+:::
+
+## Sahifa ko'rinishi
+
+![Ombor sahifasining bo'limlari](../../../assets/ombor-sodda/umumiy.png)
+
+| № | Bo'lim | Nima uchun |
+|---|---|---|
+| 1 | **Ingredientlar** (Ингредиенты) | Masalliqlar: go'sht, guruch, piyoz va ularning qoldig'i |
+| 2 | **Tovarlar** (Товары) | Tayyor holda sotiladigan narsalar: suv, cola |
+| 3 | **Retsept tannarxi** (Себестоимость рецептов) | Bitta taom sizga qanchaga tushadi |
+| 4 | **Ishlab chiqarish aktlari** (Производственные акты) | Oldindan tayyorlab qo'yiladigan narsalar: qiyma, xamir |
+| 5 | **Qoldiq harakatlari** (Движения склада) | Nima kirdi, nima chiqdi. Bozordan kirim ham shu yerda |
+| 6 | **Inventarizatsiya** (Инвентаризация) | Omborni sanash |
+| 7 | **Yetkazib beruvchilar va PO** (Поставщики и PO) | Kimdan olasiz, nima buyurdingiz, kimga qarzsiz |
+| 8 | **Chiqindi nazorati** (Учет списаний) | Chirigan, to'kilgan, muddati o'tgan narsalar |
+| 9 | **Hisobotlar** (Отчеты) | Batafsil hisobotlarga o'tish tugmalari |
+
+Sizda bo'limlar kamroq bo'lishi mumkin: ular filialingizga ochilgan imkoniyatlarga bog'liq.
+
+## 1. Masalliqlar ro'yxati
+
+![Ingredientlar ro'yxati](../../../assets/ombor-sodda/ingredientlar.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | Qidiruv | Nomi yoki SKU (ichki raqami) bo'yicha topadi |
+| 2 | Kategoriya | Faqat sabzavot yoki faqat go'shtni ko'rsatadi |
+| 3 | **Excel'dan yuklash** (Загрузить из Excel) | Ko'p masalliqni bir faylda qo'shadi |
+| 4 | **Yangi qo'shish** (Добавить позицию) | Bitta masalliq kartasi |
+| 5 | **Joriy qoldiq** (Текущий остаток) | Hozir qancha bor |
+| 6 | **O'rtacha tannarx** (Средняя себестоимость) | 1 kg yoki 1 dona o'rtacha qanchaga tushgan |
+| 7 | **Status** (Статус) | Pastdagi jadvalga qarang |
+| 8 | Oshpaz qalpog'i | Shu masalliqning o'z retsepti: qiyma go'sht va piyozdan |
+| 9 | Qalam | Kartani tahrirlash |
+| 10 | Savat | O'chirish. Avval so'raydi |
+
+| Status | Ma'nosi |
+|---|---|
+| **Omborda bor** (В наличии) | Yetarli |
+| **Kam qoldiq** (Низкий остаток) | Siz belgilagan chegaraga tushdi. Buyurtma bering |
+| **Kritik** (Критично) | Nol yoki minus |
+
+:::caution[Qoldiq minusda bo'lsa]
+Bu «omborda minus 2 dona bor» degani emas. Sotilgan, lekin kirimi yozilmagan. Kirimni kiriting yoki omborni sanang.
+:::
+
+### Yangi masalliq qo'shish
+
+Kartoshkani **qopda** olasiz, lekin **kilogrammda** ishlatasiz. Karta shuni biladi.
+
+![Yangi masalliq: nomi, birligi, yo'qotish](../../../assets/ombor-sodda/yangi-1.png)
+
+| № | Maydon | Oddiy tilda |
+|---|---|---|
+| 1 | **Nomi** (Название ингредиента) | «Kartoshka» |
+| 2 | **Kategoriya** (Категория) | Ro'yxatda tez topish uchun |
+| 3 | **Asosiy birlik** (Базовая единица) | Omborda va retseptda qanday o'lchaysiz: kg |
+| 4 | **Xarid birligi** (Единица закупки) | Qanday sotib olasiz: qop |
+| 5 | **Konversiya koeffitsiyenti** (Коэффициент конверсии) | Bitta qopda necha kg: 40 |
+| 6 | **Sovuq yo'qotish** (Холодная потеря) | Archish va tozalashda ketadigani: 20% |
+| 7 | **Issiq yo'qotish** (Горячая потеря) | Pishganda kamayadigani |
+| 8 | **Hisoblangan chiqim** (Расчетный выход) | Foydali qismi. O'zi hisoblanadi: 80% |
+
+Pastga tushsangiz, narx va chegara:
+
+![Yangi masalliq: narx va chegara](../../../assets/ombor-sodda/yangi-2.png)
+
+1. **Oxirgi xarid narxi** (1): bitta **qop** narxi, 160 000.
+2. **O'rtacha tannarx** (2): o'zi hisoblanadi, 160 000 ÷ 40 = 4 000 so'm/kg.
+3. **Kam qoldiq chegarasi** (3): 20 kg qolsa, status sarg'ayadi.
+4. **Uyda ishlab chiqariladi** (4): faqat o'zingiz oldindan tayyorlaydigan narsaga yoqing. [Pastda](#4-oldindan-tayyorlash) tushuntirilgan.
+5. **Ingredientni saqlash** ni bosing (5).
+
+Yangi masalliq **nol qoldiq** bilan ochiladi. Endi unga kirim qiling.
+
+:::caution[Ikki maydon hozircha ishlamaydi]
+Shu oynadagi **Yaroqlilik muddati** (Отслеживание срока годности) va **Qoldiqni bloklash** (Заморозка остатка) saqlanmaydi. Masalliqni to'xtatish kerak bo'lsa, qalamni bosib, **Faol** (Активен) belgisini o'chiring.
+:::
+
+### «Tovarlar» bo'limi nega bo'sh?
+
+Bu yerga qo'lda qo'shilmaydi. [Menyu](../menyu-sodda/) da mahsulot yaratayotib «To'g'ridan-to'g'ri sotiladigan tovar» deb belgilasangiz, u shu ro'yxatda o'zi paydo bo'ladi. Qalam orqali qoldiq va narxini to'g'rilaysiz.
+
+## 2. Omborga kirim
+
+Ikki yo'li bor:
+
+| Vaziyat | Qaysi yo'l |
+|---|---|
+| Doimiy yetkazib beruvchidan, keyin to'laysiz | **Buyurtma (PO)**. Qarz ham yoziladi |
+| Bozordan, darhol to'ladingiz | **Harakat qo'shish**. Tezroq, qarz yozilmaydi |
+
+:::caution[Bitta kirimni ikki yo'lda yozmang]
+Buyurtmani qabul qilgan bo'lsangiz, harakat qo'shmang: qoldiq ikki baravar bo'lib qoladi.
+:::
+
+### Yetkazib beruvchidan: buyurtma
+
+**PO** — yetkazib beruvchiga beriladigan buyurtma. **Yetkazib beruvchilar va PO** bo'limida **Ta'minotchiga buyurtmalar** (Заказы поставщику) ni oching va **Ta'minotchiga buyurtma yaratish** (Создать заказ поставщику) ni bosing.
+
+![Yetkazib beruvchiga buyurtma](../../../assets/ombor-sodda/buyurtma.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Yetkazib beruvchi** (Поставщик) | Kimdan. Ro'yxatda bo'lmasa, pastidagi tugma bilan qo'shing |
+| 2 | **Mahsulot qo'shish** (Добавить позицию) | Har masalliq uchun bitta qator |
+| 3 | **Ingredient** | Piyoz. Qavsda birligi turadi |
+| 4 | **Miqdor** (Кол-во) | Shu birlikda: 20 kg |
+| 5 | **Narx** (Цена) | **1 kg** narxi, hammasiniki emas |
+| 6 | **O'tkazish bilan** (С проведением) | Yoqiq qoldiring. O'chirsangiz, qoralama bo'lib turadi |
+| 7 | **Yaratish** | Buyurtma tayyor. Omborga hali hech narsa tushmadi |
+
+:::caution[Qopda emas, kilogrammda]
+Kartoshkani qopda olsangiz ham, bu yerda kg yoziladi. 2 qop = **80**, narxi **4 000**. Aks holda omborga 2 kg tushadi.
+:::
+
+Narx katagi **qizarsa**, u kelishilgan narxdan chetga chiqqan. Sichqonchani ustiga olib boring, kelishilgan narx va oraliq ko'rinadi. Narxlar [Yetkazib beruvchi narxlari](../../hisobotlar/yetkazib-beruvchi-narxlari/) da turadi.
+
+**Yetkazib berish manzili** (Склад доставки) ga tegmang: u hozircha hech narsaga ta'sir qilmaydi, bo'sh qolsa ham buyurtma saqlanadi.
+
+### Mahsulot keldi: qabul qiling
+
+Buyurtmani ro'yxatdan oching.
+
+![Buyurtmani qabul qilish](../../../assets/ombor-sodda/qabul.png)
+
+1. Holati (1) **O'tkazilgan** (Проведен): buyurtma berilgan, mahsulot kutilyapti.
+2. Summani (2) yetkazib beruvchi qog'ozi bilan solishtiring.
+3. Mahsulotni tortib ko'ring, keyin **Mahsulotni qabul qilish** (Принять товар) ni bosing (3).
+
+Shu zahoti uch narsa bo'ladi: piyoz 20 kg ga ko'payadi, o'rtacha tannarx qayta hisoblanadi, yetkazib beruvchiga 100 000 so'm qarz yoziladi.
+
+:::caution[Kam kelsa]
+Bu tugma buyurtmadagi miqdorni **to'liq** qabul qiladi, «20 emas, 18 kg keldi» deb yozib bo'lmaydi. Buyurtmani **Bekor qilingan** (Отменен) qiling va haqiqiy miqdor bilan yangisini yarating.
+:::
+
+### Kimga qancha qarzmiz?
+
+**Yetkazib beruvchilar** ro'yxatidagi **To'lanmagan kirim hujjatlari** (Неоплаченные накладные) ni bosing. Hamma to'lanmagan kirim, muddati va qolgan summa chiqadi. To'lov ham shu oynada belgilanadi.
+
+Yetkazib beruvchi ustiga bossangiz, faqat o'sha firma bilan hisob-kitob ochiladi. Batafsil: [Yetkazib beruvchilar](../../omborlar/yetkazib-beruvchilar/#kimga-qancha-qarzmiz).
+
+### Bozordan: harakat qo'shish
+
+**Qoldiq harakatlari** → **Harakat qo'shish** (Добавить движение).
+
+![Bozordan kirim](../../../assets/ombor-sodda/harakat.png)
+
+| № | Ekranda | Nima yoziladi |
+|---|---|---|
+| 1 | **Bitta harakat** (Одиночное) | Bitta masalliq |
+| 2 | **Excel ommaviy** (Excel массово) | Ko'p masalliq bir faylda |
+| 3 | **Harakat turi** (Тип движения) | **Kirim** (Приход) |
+| 4 | **Mablag' manbasi** (Источник средств) | Pul qayerdan: kassa, bank, qarz |
+| 5 | **Ingredient** | Shakar |
+| 6 | **Miqdor** (Изменение количества) | 5 |
+| 7 | **Birlik narxi** (Себестоимость единицы) | 1 kg narxi: 12 000 |
+
+:::tip[Naqd to'ladingizmi?]
+Manbada **naqd** turini tanlasangiz, summa kassadan ham ayriladi. Uni [Moliya](../../boshqaruv/moliya/) da xarajat qilib **yana** yozmang. Ro'yxat bo'sh bo'lsa, manbalarni [Sozlamalar](../../boshqaruv/sozlamalar/) da yaratasiz.
+:::
+
+**Excel** yo'lida shablonni yuklab oling. Unda hamma masalliq yozilgan bo'ladi, siz faqat narx va miqdorni to'ldirasiz. Yuborishdan oldin tizim qaysi qatorlar to'g'ri, qaysilarida xato borligini ko'rsatadi.
+
+:::caution[«Tuzatish» faqat qo'shadi]
+Turlar orasida **Tuzatish** (Корректировка) ham bor. U qoldiqni **ko'paytiradi**, kamaytirmaydi. Kamaytirish uchun **Chiqim** yoki **Hisobdan chiqarish** ni tanlang, eng to'g'risi esa omborni sanash.
+:::
+
+## 3. Bitta taom qanchaga tushadi?
+
+**Retsept tannarxi** da taomni bosing.
+
+![Osh tannarxi](../../../assets/ombor-sodda/tannarx.png)
+
+| № | Ekranda | Rasmdagi misol |
+|---|---|---|
+| 1 | **Birlik tannarxi** (Себестоимость единицы) | Bir porsiya osh 11 630 so'mga tushadi |
+| 2 | **Sotish narxi** (Цена продажи) | 35 000 |
+| 3 | **Sof foyda** (Чистая прибыль) | 23 370. Faqat masalliq ayrilgan: ijara va ish haqi hali ichida |
+| 4 | **Marja** (Маржа) | Narxning 66,8 foizi sizda qoladi |
+| 5 | **Ingredientlar** | Qaysi masalliq eng qimmat: go'sht 81,9 foiz |
+| 6 | Tizim bahosi | 65 foizdan yuqori — yaxshi, 55 foizdan past — ogohlantiradi |
+
+**Brutto** — ombordan olingan og'irlik, **netto** — tozalangandan keyingisi.
+
+Retseptni shu yerda yoki Menyuda yozasiz, ikkalasi bitta retsept: [Retsept yozish](../menyu-sodda/#retsept-yozish).
+
+:::caution[Yangi narx darhol ko'rinmasligi mumkin]
+Rasmda yuqorida 11 630, jadvalda esa butun qozon 119 508 (porsiyasi 11 951). Jadval bugungi narx bilan hisoblaydi, yuqoridagi raqam retsept oxirgi saqlangandagi narxda qolgan. Aniq javob kerak bo'lsa, jadvalga qarang.
+:::
+
+## 4. Oldindan tayyorlash
+
+Oshpaz ertalab qiyma qilib qo'yadi, kun bo'yi mantiga ishlatadi. Omborda go'sht kamayib, qiyma paydo bo'lishi kerak. Buni **akt** qiladi.
+
+**Bir marta tayyorlanadi.** Qiyma kartasida **Uyda ishlab chiqariladi** ni yoqing, keyin oshpaz qalpog'ini bosib, tarkibini yozing:
+
+![Qiymaning retsepti](../../../assets/ombor-sodda/texkarta.png)
+
+1. **Chiqim** (1): shu tarkibdan necha kg qiyma chiqadi.
+2. **Tarkibi** (2): 1 kg go'sht, 300 g piyoz.
+3. **Ingredient qo'shish** (3).
+4. Tannarxi (4) o'zi hisoblanadi.
+
+| «Uyda ishlab chiqariladi» | Manti sotilganda nima ayriladi |
+|---|---|
+| Yoqiq | Tayyor **qiyma**. Har safar akt yozasiz |
+| O'chiq | To'g'ridan-to'g'ri **go'sht va piyoz**. Akt kerak emas |
+
+**Har safar tayyorlaganda:**
+
+![Yangi ishlab chiqarish akti](../../../assets/ombor-sodda/akt-yangi.png)
+
+1. **Yangi akt** (Новый акт) ni bosib, retseptni tanlang (1).
+2. Qancha qilmoqchisiz (2).
+3. Kerakli masalliq (3) va xarajatni (4) ko'ring.
+4. **Yaratish** ni bosing (5).
+
+Aktni ro'yxatdan ochib, **Boshlash** (Начать) ni bosing. Tayyor bo'lgach, yana oching:
+
+![Aktni yakunlash](../../../assets/ombor-sodda/akt-yakun.png)
+
+1. **Haqiqiy chiqim** (Фактический выход, 1): tarozida nechta chiqdi. Rejada 1 kg edi, 0,95 chiqdi.
+2. **Yakunlash** (Завершить, 2). Go'sht va piyoz ayriladi, qiyma qo'shiladi.
+3. **Bekor qilish** (Отменить, 3): tayyorlanmagan bo'lsa.
+
+Yakunlanmagan akt omborga ta'sir qilmaydi. Masalliq yetmasa, tizim yakunlashga qo'ymaydi va nima yetishmayotganini aytadi.
+
+## 5. Chiridi, to'kildi, sindi
+
+**Chiqindi nazorati** → **Chiqindi kiritish** (Записать списание).
+
+![Chiqindi kiritish](../../../assets/ombor-sodda/hisobdan-chiqarish.png)
+
+1. Masalliq (1), miqdor (2) va birligi (3). Kg o'rniga gramm ham tanlasa bo'ladi.
+2. Sababi (4): buzilgan, muddati o'tgan, tayyorlash xatosi, ortiqcha ishlab chiqarish, shikastlangan, sifat muammosi, xodim ovqati yoki boshqa.
+3. **O'tkazish bilan saqlash** (5) yoqiq bo'lsa, ombordan darhol ayriladi.
+4. Saqlang (6).
+
+Oshpaz faqat yozib qo'yishi, rahbar esa tasdiqlashi ham mumkin. Belgi o'chirilsa yoki xodimda huquq bo'lmasa, yozuv **Kutilmoqda** (Ожидает) bo'lib turadi va qoldiq o'zgarmaydi. Rahbar yozuvni ochib, **O'tkazish** yoki **Rad etish** ni bosadi.
+
+**Chiqindi sabablari** va **Hisobotlar** tugmalari pul eng ko'p nimaga ketayotganini ko'rsatadi.
+
+:::caution[«O'tgan oyga nisbatan -12%»]
+Hisobotdagi bu yozuv hozircha haqiqiy hisob emas, har doim bir xil chiqadi. Unga qaramang.
+:::
+
+## 6. Omborni sanash
+
+Tizimdagi qoldiq va tokchadagi qoldiq vaqt o'tib farq qiladi: kimdir ko'proq solgan, kimdir yozishni unutgan. Sanash ularni tenglashtiradi.
+
+1. **Inventarizatsiya rejalashtirish** (Запланировать инвентаризацию) ni bosing.
+2. Sana va mas'ulni tanlang. Omborlaringiz bir nechta bo'lsa, qaysi birini sanayotganingizni ham.
+3. Saqlab, ro'yxatdan oching.
+
+Shu oynadagi «taxminan 45 mahsulot, 2-3 soat, oxirgisi 3 kun oldin» degan raqamlar namuna, sizning omboringizga aloqasi yo'q. **Inventarizatsiya turi** ham hozircha ishlamaydi: ro'yxatga doim hamma masalliq tushadi. Faqat go'shtni sanamoqchi bo'lsangiz, faqat go'sht qatorlarini to'ldiring.
+
+![Sanash hujjati](../../../assets/ombor-sodda/sanash.png)
+
+| № | Ekranda | Ma'nosi |
+|---|---|---|
+| 1 | **Kutilgan** (Ожидаемое) | Tizim bo'yicha qancha bo'lishi kerak |
+| 2 | **Haqiqiy** (Фактическое) | Siz tortib yozgan son |
+| 3 | **Farq** (Расхождение) | Qizil — kam, yashil — ortiqcha |
+| 4 | **Kamomad** (Недостача) | Yetishmagan narsaning puli |
+| 5 | **Saqlash** (Сохранить) | Sanoqni saqlaydi, qoldiq hali o'zgarmaydi. Ertaga davom etsa bo'ladi |
+| 6 | **O'tkazish** (Провести) | Qoldiq siz yozgan songa tenglashadi |
+
+:::tip[Bo'sh qator va nol]
+Bo'sh qator — «sanamadim», qoldig'i o'zgarmaydi. Omborda umuman yo'q bo'lsa, **0** yozing.
+:::
+
+Bitta omborda bir vaqtda bitta ochiq sanash bo'ladi. Yangisi yaratilmasa, avvalgisini o'tkazing yoki bekor qiling.
+
+## 7. Nima qayerga ketdi?
+
+![Qoldiq harakatlari](../../../assets/ombor-sodda/harakatlar.png)
+
+1. **Harakat qo'shish** (1).
+2. Turi bo'yicha saralash (2): faqat kirim yoki faqat chiqim.
+3. **2 ingr.** (3) — bitta hujjatda bir nechta masalliq. Bossangiz, ochiladi.
+4. **Havola** (Ссылка, 4): sababi. Buyurtma, chiqindi, inventarizatsiya yoki qo'lda.
+
+Yuqoridagi «Jami kirim» kilogramm va donalarni qo'shib yuboradi, shuning uchun undan xulosa chiqarmang. Aniq javob uchun hisobot tugmalaridan foydalaning:
+
+| Savol | Hisobot |
+|---|---|
+| Hozir nima bor? | [Ombor qoldiqlari](../../hisobotlar/ombor-qoldiqlari/) (Остатки на складах) |
+| Go'sht nimaga ketdi? | [Tovar harakati](../../hisobotlar/tovar-harakati/) (Движение товара) |
+| Piyoz qaysi taomlarda bor? | [Tovarning taomlarga kirishi](../../hisobotlar/tovarning-taomlarga-kirishi/) (Отчет о вхождении товара в блюда) |
+| Yetkazib beruvchiga nima qaytardik? | [Yetkazib beruvchiga qaytarish](../../hujjatlar/yetkazib-beruvchiga-qaytarish/) (Возвраты поставщикам) |
+| Qaysi narxga kelishganmiz? | [Yetkazib beruvchi narxlari](../../hisobotlar/yetkazib-beruvchi-narxlari/) (Прайс-листы поставщиков) |
+
+## Hayotiy misollar
+
+### 1. Bozordan 20 kg piyoz
+
+Dushanba, soat 8:00. «Chorsu sabzavot» 20 kg piyoz olib keldi, kilosi 5 000. Pulini juma kuni berishadi. Omborchi kecha buyurtmani kiritib qo'ygan, hozir tortib ko'rib, **Qabul qilish** ni bosadi.
+
+**Natija:** piyoz 16,7 dan 36,7 kg ga chiqdi, 100 000 so'm qarz yozildi. Juma kuni «qancha edi?» deb daftar titkilanmaydi.
+
+### 2. Sovutkich o'chib qolibdi
+
+3 kg sabzi yumshab ketgan. Oshpaz uni tashlab, indamay ishini davom ettirsa, oy oxirida «sabzi qani?» degan savol chiqadi. U chiqindi yozadi: 3 kg, «Buzilgan», izohga «Sovutkich o'chib qolgan».
+
+**Natija:** 18 000 so'mlik zarar o'z nomi bilan turibdi. Uch hafta ketma-ket shu izoh takrorlansa, egasi ustani chaqiradi.
+
+### 3. Sanashda piyoz kam chiqdi
+
+Kechqurun tortishdi: tizimda 36,7 kg, tokchada 35 kg. Limon esa 68 emas, 70 dona ekan.
+
+**Natija:** farq o'tkazildi: piyozdan 8 439 so'm kamomad, limondan 4 000 ortiqcha. Ertadan hisob haqiqiy sondan boshlanadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Taom sotildi, ombor kamaymadi | Taomning retsepti yo'q. [Menyu](../menyu-sodda/#3-ombordan-nima-ayrilsin) da yozing |
+| Qoldiqni shunchaki o'zgartirib qo'ysam bo'ladimi? | Ha, qalam → **Joriy qoldiq**. Harakatlarda iz qoladi. Ko'p masalliq bo'lsa, sanash qulayroq |
+| Buyurtma yaratdim, qoldiq oshmadi | To'g'ri. **Mahsulotni qabul qilish** bosilgandan keyin oshadi |
+| Chiqindi «yetarli emas» deb saqlanmadi | Omborda shuncha qoldiq yo'q. Avval kirimni yozing yoki sanang |
+| Buyurtmani o'chirib yubordim | **O'chirilganlarni ko'rsatish** (Показывать удаленные) ni yoqib toping va tiklang |
+| Sariq «qoldiq me'yordan tashqarida» xabari chiqdi | Masalliq siz belgilagan chegaradan kamaydi. Ish to'xtamaydi, buyurtma berish vaqti keldi |
+| «Ombor» bandi umuman yo'q | Filialingizga ochilmagan yoki lavozimingizga ruxsat yo'q. Rahbardan so'rang |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Menyu", ru: "Меню", izoh: "sodda ko'rinish: taom, narx va retsept", sahifa: "kundalik/menyu-sodda" },
+  { nomi: "Sizda qaysi ko'rinish?", ru: "Простой и расширенный вид", izoh: "sodda va kengaytirilgan farqi", sahifa: "boshlash/menyu-turi" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "qarz, to'lov va solishtirma dalolatnoma", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "nima bor, nima tugayapti", sahifa: "hisobotlar/ombor-qoldiqlari" },
+  { nomi: "Moliya", ru: "Финансы", izoh: "naqd xaridlar va xarajatlar", sahifa: "boshqaruv/moliya" },
+]} />

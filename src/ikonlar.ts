@@ -50,6 +50,8 @@ const SAHIFALAR: Record<string, Ikon> = {
   'kundalik/stollar': LayoutGrid,
   'kundalik/bronlar': Calendar,
   'kundalik/mijozlar': UserCircle,
+  'kundalik/menyu-sodda': UtensilsCrossed,
+  'kundalik/ombor-sodda': Package,
   'boshqaruv/xodimlar': Users,
   'boshqaruv/moliya': DollarSign,
   'boshqaruv/oylik': Banknote,

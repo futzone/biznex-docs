@@ -1,0 +1,259 @@
+---
+title: Menyu (Меню)
+description: Sodda ko'rinishdagi Menyu - kategoriya, taom, combo, retsept, stop-list va kassadagi tartib
+sidebar:
+  order: 7
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Ertalab somsa narxi oshdi, tushga yaqin manti tugadi, kechqurun esa «Osh va limon» to'plamini sotmoqchisiz. Uchala ish ham bitta sahifada bajariladi: **Menyu**.
+
+:::note[Bu sahifa kimga?]
+Yon panelingizda **Menyu** (Меню) alohida turgan bo'lsa, shu sahifa sizga. Uning o'rnida «Tovarlar va omborlar» tursa, [Taomlar](../../malumotnomalar/taomlar/) sahifasini o'qing. Farqi: [Sizda qaysi ko'rinish?](../../boshlash/menyu-turi/)
+:::
+
+## Sahifa ko'rinishi
+
+![Menyu sahifasi, bo'limlari raqamlangan](../../../assets/menyu-sodda/umumiy.png)
+
+| № | Bo'lim | Nima uchun |
+|---|---|---|
+| 1 | **Kategoriyalar** (Категории) | Menyu bo'limlari: «Milliy taomlar», «Ichimliklar» |
+| 2 | **Mahsulotlar** (Товары) | Sotiladigan hamma narsa va narxi |
+| 3 | **Modifikatorlar** (Модификаторы) | Taomga qo'shimcha: qatiq, achchiq-chuchuk, go'sht |
+| 4 | **Combolar** (Комбо) | Bir nechta taom bitta narxda |
+| 5 | **Texnologik kartalar** (Тех. карты) | Retsept: bitta taomga nima qancha ketadi |
+| 6 | **Porsiya / Stop-list** (Порции / Стоп-лист) | Nechta porsiya qoldi, nima tugadi |
+| 7 | **Tartiblash** (Порядок) | Kassada nima birinchi turishi |
+| 8 | **Yangi kategoriya** (Новая категория) | Bu tugma bo'limga qarab o'zgaradi: yangi mahsulot, yangi combo va hokazo |
+
+Qavsdagi son shu bo'limda nechta yozuv borligini bildiradi.
+
+## 1. Kategoriya yarating
+
+Avval kategoriya, keyin taom: har bir taom biror kategoriyada turadi.
+
+![Yangi kategoriya oynasi](../../../assets/menyu-sodda/kategoriya.png)
+
+1. **Nomi** (1): «Milliy taomlar».
+2. **Belgi** (2) va **rang** (3): ixtiyoriysini tanlang.
+3. **Yaratish** (Создать) ni bosing (4). Nom yozilmaguncha tugma xira turadi.
+
+:::caution[Kategoriyani o'chirishdan oldin]
+Ichida taomlar bo'lsa, tizim nechta ekanini aytib, qayta so'raydi. Avval o'sha taomlarni boshqa kategoriyaga o'tkazing.
+:::
+
+## 2. Taom qo'shing
+
+![Mahsulotlar bo'limi](../../../assets/menyu-sodda/tovarlar.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Yangi mahsulot** (Новый товар) | Uch turdan birini tanlab, karta ochasiz |
+| 2 | **Excel'dan import** (Импорт из Excel) | Butun menyuni bir faylda yuklaydi |
+| 3 | **Shablon yuklab olish** (Скачать шаблон) | Import uchun tayyor bo'sh fayl |
+| 4 | **Tarozi bazasini yuklash** (Скачать базу для весов) | Yorliq bosadigan tarozi uchun fayl |
+| 5 | Qidiruv | Nomi bo'yicha topadi |
+| 6 | Filtrlar va saralash | Kategoriya, faol yoki nofaol, tartib |
+| 7 | **Ayirmaydigan** (Без списания) va boshqalar | Ombordan ayrilishi bo'yicha saralaydi. Pastda tushuntirilgan |
+| 8 | Ko'rinish | Rasmli kartalar yoki ro'yxat |
+
+### Uch xil mahsulot
+
+| Turi | Qachon | Misol |
+|---|---|---|
+| **Oddiy** (Простой товар) | Bitta narx | Osh 35 000 |
+| **Variantli** (Товар с вариантами) | Bitta nom, bir necha o'lcham va narx | Lag'mon: kichik 22 000, katta 42 000 |
+| **Tortiladigan** (Весовой товар) | Kilogrammda sotiladi | Baliq, 1 kg narxi bilan |
+
+Tortiladigan mahsulotda **Vazni keyin tortiladi** (Взвешивается после заказа) belgisi bor. Mehmon «3 ta baliq» deydi, oshxona tortadi, narx shundan keyin chiqadi.
+
+### Kartani to'ldirish
+
+![Yangi oddiy mahsulot kartasi](../../../assets/menyu-sodda/yangi-tovar.png)
+
+| № | Maydon | Oddiy tilda |
+|---|---|---|
+| 1 | **Nomi** (Название товара) | Kassa va chekda shu nom chiqadi |
+| 2 | **Kategoriya** (Категория) | Kerakligi yo'q bo'lsa, yonidagi tugma bilan shu yerda yarating |
+| 3 | **Narxi** (Цена) | Sotuv narxi |
+| 4 | **SKU** | Mahsulotning ichki raqami. Bo'sh qoldirsa bo'ladi |
+| 5 | **Tarozi PLU kodi** (PLU-код весов) | Tarozidagi mahsulot raqami. Tarozingiz bo'lmasa, kerak emas |
+| 6 | **Shtrix kod** (Штрих-код) | Kassada skaner bilan sotiladigan narsalarga: suv, shokolad |
+| 7 | **MXIK va paket kodi** (Код ИКПУ и код упаковки) | Soliq uchun mahsulot kodi. Soliq cheki yoqilgan bo'lsa, majburiy |
+
+Pastroqda yana uchta narsa bor:
+
+- **Markirovka** (Маркировка): qadog'ida kvadrat kodi bor ichimliklar uchun. Yoqilsa, kassa har sotuvda shu kodni so'raydi.
+- **To'g'ridan-to'g'ri sotiladigan tovar** (Товар прямой продажи): o'zingiz tayyorlamaydigan, olib sotadigan narsa.
+- **Rasm** (Изображение): PNG, JPG yoki WEBP, 10 MB gacha.
+
+### Taom bilan nima qilsa bo'ladi?
+
+Taom qatoridagi uch nuqtani bosing. Rasmli ko'rinishda u sichqonchani karta ustiga olib borganda chiqadi.
+
+![Mahsulot amallari](../../../assets/menyu-sodda/amallar.png)
+
+| № | Amal | Qachon |
+|---|---|---|
+| 1 | **Tahrirlash** (Редактировать) | Narx yoki nom o'zgardi |
+| 2 | **Nofaol qilish** (Деактивировать) | Taom vaqtincha kerak emas: yozda issiq sho'rva |
+| 3 | **Tex karta** (Тех. карта) | Retsept yozish yoki «olib sotiladi» deb belgilash |
+| 4 | **Modifikatorlar...** (Модификаторы...) | Taomga qo'shimcha biriktirish |
+| 5 | **O'chirish** (Удалить) | Xato yaratilgan taom |
+
+:::tip[O'chirmang, nofaol qiling]
+Nofaol taom ro'yxatdan yo'qoladi, lekin yo'qolib ketmaydi. Filtrda «Nofaollar» ni tanlab, istalgan payt qaytarasiz.
+:::
+
+## 3. Ombordan nima ayrilsin?
+
+Osh sotilsa, ombordan guruch va go'sht ayrilishi kerak. Suv sotilsa, bitta suv. Buni tizimga siz aytasiz: uch nuqta → **Tex karta**.
+
+![Mahsulot ombordan qanday ayrilishi](../../../assets/menyu-sodda/olib-sotiladi.png)
+
+1. **Tayyorlanadi (retsept)** (Готовится): oshxonada pishiriladi. Retsept yoziladi.
+2. **Olib sotiladi (tovar)** (Перепродажа): tayyor holda keladi va sotiladi.
+3. Olib sotiladigan narsada shu belgi yoqilgan bo'lsin.
+4. Ombordagi qaysi mahsulot ekani. Omborda «Limon» bo'lsa, shuni tanlang.
+
+Ikkalasi ham qilinmasa, kartada **Ombordan ayirmaydi** (Не списывает со склада) degan sariq belgi turadi. Taom sotilaveradi, lekin omborda hech narsa kamaymaydi.
+
+:::note[Omborni yuritmaysizmi?]
+Unda bu belgiga e'tibor bermang, sotuvga ta'siri yo'q.
+:::
+
+### Retsept yozish
+
+![Osh retsepti](../../../assets/menyu-sodda/texkarta.png)
+
+1. **Mahsulot** (1): qaysi taom.
+2. **Chiqim** (Выход, 2): retseptdan necha porsiya chiqadi. Rasmda bir qozon, 10 porsiya.
+3. **Ingredient qo'shish** (3): har masalliq uchun bittadan qator.
+4. **Miqdor** (4): **butun qozonga** ketadigani, bir porsiyaga emas.
+
+Pastdagi uch raqam darhol hisoblanadi:
+
+| № | Raqam | Rasmdagi misol |
+|---|---|---|
+| 5 | **Jami tannarx** (Итого себестоимость) | Butun qozon 119 508 so'mga tushadi. Bir porsiyasi 11 951 |
+| 6 | **Tannarx ulushi** (Себестоимость %) | Narxning 34,1 foizi masalliqqa ketadi |
+| 7 | **Foyda marjasi** (Маржа) | Qolgan 65,9 foiz. Ish haqi, ijara va gaz ham shundan to'lanadi |
+
+Variantli taomda har o'lcham uchun alohida retsept yozasiz: katta lag'monga go'sht ko'proq ketadi.
+
+:::caution[Ro'yxatdagi tannarx]
+«Texnologik kartalar» ro'yxatida tannarx **butun retsept** uchun yozilgan. 10 porsiyalik osh bilan 1 porsiyalik lag'monni o'sha raqam bo'yicha solishtirmang.
+:::
+
+## 4. Qo'shimchalar
+
+![Modifikatorlar bo'limi](../../../assets/menyu-sodda/modifikator.png)
+
+1. **Qo'shish ...** (Добавить ...): yangi qo'shimcha.
+2. **Guruh qo'shish ...** (Добавить группу ...): bir-biriga yaqin qo'shimchalar guruhi, masalan «Osh uchun salat».
+3. Qo'shimchaning o'zi. Narxi shu qatorda ko'rinadi.
+4. **Modifikatsiya qiladi** (Модифицирует): qaysi taomlarda taklif qilinishi.
+
+Bu bo'lim kengaytirilgan ko'rinishdagi bilan bir xil. Majburiy tanlov, tekin qo'shimcha va boshqalar: [Modifikatorlar](../../malumotnomalar/modifikatorlar/).
+
+## 5. Combo
+
+**Combo** — bir nechta taom bitta narxda. Ichidagi har o'rin **slot** deyiladi: «issiq taom» o'rni, «ichimlik» o'rni.
+
+![Tushlik combosi](../../../assets/menyu-sodda/combo.png)
+
+| № | Ekranda | Nima yoziladi |
+|---|---|---|
+| 1 | **Combo nomi** (Название комбо) | «Tushlik». Yonida kategoriya ham tanlanadi |
+| 2 | **Slot qo'shish** (Добавить слот) | Har tanlov o'rni uchun bir marta bosasiz |
+| 3 | **Slot nomi** (Название слота) | «Issiq taom» |
+| 4 | **Ulush, %** (Доля) | Combo pulining qancha qismi shu taomniki |
+| 5 | Yashil belgi | Asosiy tanlov. Har slotda faqat bitta |
+| 6 | Oq belgi | O'rniga olsa bo'ladigan taom. **Alternativa qo'shish** bilan qo'shiladi |
+| 7 | **Ustama / chegirma** | Shu taom tanlansa, narxga qo'shiladigan summa. Manfiy son chegirma beradi |
+| 8 | **Sotuv narxi** (Цена продажи) | Mehmon to'laydigan summa |
+
+Ulushlar yig'indisi 100% bo'lishi shart. O'zingiz hisoblamang: **Ulushlarni taqsimlash** (Распределить доли) ni bosing, tizim narxlarga qarab bo'ladi.
+
+Rasmda osh 35 000 va limon 3 000, jami 38 000. Combo narxi 36 000, mehmon 2 000 tejaydi. Pastroqda **Bitta buyurtmada maksimal** (Максимум в заказе) ham bor: aksiyani cheklash uchun.
+
+## 6. Porsiya hisobi va stop-list
+
+![Porsiya qoldig'i va stop-list](../../../assets/menyu-sodda/porsiya.png)
+
+1. Taom qatoridagi **Kuzatuvi** (Учёт) ni yoqing (1).
+2. Nechta qolganini yozing (2): 25.
+3. **Saqlash** ni bosing (3).
+
+Har sotuvda son kamayadi, nolga tushsa taom to'xtaydi. Uni baribir sotish mumkinmi yoki yo'qmi, [Sozlamalar](../../boshqaruv/sozlamalar/) dagi «Stop-listdagi taomni taqiqlash» hal qiladi. Taom butunlay tugagan bo'lsa, 0 yozing. **Stop-list** tugmasi (4) faqat hisobi yoqilgan taomlarni ko'rsatadi, u yerda hammasini bir yo'la tozalash ham bor.
+
+Kassir ham buni o'z ekranidan qila oladi: [Buyurtma olish](../../kassa/buyurtma/).
+
+:::caution[Ro'yxatda hamma narsa ham yo'q]
+Variantli taomlar va combo bu yerda ko'rinmaydi. Lag'monni to'xtatish kerak bo'lsa, uni **nofaol** qiling.
+:::
+
+## 7. Kassadagi tartib
+
+O'ng yuqoridagi **Tartiblash** ni bosing.
+
+![Menyu tartibi](../../../assets/menyu-sodda/tartib.png)
+
+Kategoriyalar yoki taomlarni tanlaysiz (1), qatorni sudraysiz (2) yoki o'qlar bilan surasiz (3), keyin saqlaysiz. Shu tartib kassir ekranida ham bo'ladi.
+
+## Butun menyuni Excel'dan yuklash
+
+120 ta taomni bittalab yozish shart emas:
+
+1. **Shablon yuklab olish** ni bosing va faylni to'ldiring.
+2. **Excel'dan import** ni bosib, faylni tanlang.
+3. Tizim avval ko'rsatadi: nechtasi yaratiladi, nechtasi o'tkaziladi, nechtasida xato bor.
+4. To'g'ri bo'lsa, tasdiqlang. Shungacha menyuga hech narsa qo'shilmaydi.
+
+## Hayotiy misollar
+
+### 1. Manti 25 ta qoldi
+
+Juma, soat 13:00. Oshpaz Dilnoza: «Yana 25 porsiya manti bor, boshqa bo'lmaydi». Zalda uchta ofitsiant bir vaqtda buyurtma olyapti.
+
+Menejer **Porsiya / Stop-list** da mantiga 25 yozadi.
+
+**Natija:** 26-mehmonga «bor» deb va'da berilmaydi. Hech kim oshxonaga yugurib so'ramaydi.
+
+### 2. Go'sht qimmatladi
+
+Go'sht 85 000 dan 98 000 ga chiqdi. Egasi osh narxini oshirsinmi, bilmayapti.
+
+Oshning retseptini ochadi: tannarx ulushi 34 foiz. Demak 35 000 lik oshdan masalliq puli chiqqach 23 000 so'm qolyapti.
+
+**Natija:** narxni shoshib oshirmaydi, raqamga qarab qaror qiladi.
+
+### 3. Tushlik sekin ketyapti
+
+Choyxonada 12:00 dan 15:00 gacha mehmon kam. «Tushlik» combosi yaratiladi: osh yoki manti, yoniga limon, 36 000 so'm.
+
+**Natija:** mehmon 2 000 tejaydi, kassir taomlarni alohida urib, chegirma hisoblab o'tirmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Taom ro'yxatda ko'rinmayapti | Filtrda «Faqat faol» (Только активные) turgandir. «Nofaollar» ni tanlang |
+| Narxni o'zgartirdim, eski cheklar ham o'zgaradimi? | Yo'q, yopilgan cheklar o'zgarmaydi |
+| «Yaratish» tugmasi xira | Yulduzcha (*) qo'yilgan maydonlardan biri bo'sh |
+| Combo saqlanmayapti | Ulushlar 100% emas yoki biror slotda asosiy tanlov yo'q |
+| Variantli taomga bitta retsept yetadimi? | Bitta umumiy retsept bo'lsa, katta porsiyadan ham kichigidan ham bir xil masalliq ayriladi. Har variantga alohida yozing |
+| Retseptda masalliq topilmadi | Avval omborda bo'lishi kerak. Ro'yxatdagi **Yangi ingredient yaratish** bilan shu yerda ham qo'shsa bo'ladi |
+| Retseptsiz sotsam bo'ladimi? | Ha. Faqat ombor kamaymaydi va tannarx ko'rinmaydi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Sizda qaysi ko'rinish?", ru: "Простой и расширенный вид", izoh: "sodda va kengaytirilgan farqi", sahifa: "boshlash/menyu-turi" },
+  { nomi: "Ombor", ru: "Склад", izoh: "sodda ko'rinishdagi masalliqlar va kirim", sahifa: "kundalik/ombor-sodda" },
+  { nomi: "Modifikatorlar", ru: "Модификаторы", izoh: "qo'shimchalar batafsil", sahifa: "malumotnomalar/modifikatorlar" },
+  { nomi: "Buyurtma olish", ru: "Заказ на кассе", izoh: "menyu kassada qanday ko'rinadi", sahifa: "kassa/buyurtma" },
+  { nomi: "Oshxona", ru: "Кухня", izoh: "taom qaysi oshpazga chiqadi", sahifa: "kundalik/oshxona" },
+]} />
