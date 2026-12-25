@@ -1,0 +1,65 @@
+---
+title: Qaysi yechim sizniki?
+description: Restoran turiga qarab Biznex'ni qanday yo'lga qo'yish - beshta tayyor yechim va ularning farqi
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+import Kartalar from '../../../components/Kartalar.astro';
+
+Biznexda tugma ko'p, lekin hammasi sizga kerak emas. Somsaxonaga VIP xona narxi, 200 o'rinli restoranga esa bitta printer yetmaydi. Bu bo'limda beshta haqiqiyga o'xshash muassasa bor. O'zingiznikiga eng yaqinini toping va qadamlarini takrorlang.
+
+<Kartalar kartalar={[
+  { nomi: "Kichik restoran", izoh: "Ikki qavat, VIP xona, faqat ichimlik hisobi", sahifa: "yechimlar/kichik-restoran" },
+  { nomi: "Bistro", izoh: "Ovqat peshtaxtada tayyor, savdo bir daqiqada", sahifa: "yechimlar/bistro" },
+  { nomi: "Fastfood", izoh: "Avval to'lov, keyin navbat raqami", sahifa: "yechimlar/fastfood" },
+  { nomi: "Katta restoran", izoh: "Bir nechta oshxona, ombor va kassa", sahifa: "yechimlar/katta-restoran" },
+  { nomi: "Restoranlar tarmog'i", izoh: "Bir nechta filial, bitta nazorat", sahifa: "yechimlar/tarmoq" },
+]} />
+
+## Uchta savol
+
+| Savol | Javobingiz | Demak |
+|---|---|---|
+| Mehmon qachon to'laydi? | Ovqatlanib bo'lgach | **Restoran** rejimi |
+| | Avval, keyin kutadi | **Fastfood** rejimi |
+| | Tayyor ovqatni olayotganda | **Bistro** rejimi |
+| Omborda nimani sanaysiz? | Hech nimani | Faqat Menyu yetadi |
+| | Ichimlik kabi tayyor narsalarni | Sodda Ombor, retseptsiz |
+| | Go'sht, un, hammasini | Sodda yoki kengaytirilgan Ombor, retsept bilan |
+| Nechta joyda sotasiz? | Bitta | Boshqaruv panelining o'zi yetadi |
+| | Ikki va undan ko'p | Boshqaruv paneli va Head Office |
+
+## Yonma-yon
+
+| | Kichik restoran | Bistro | Fastfood | Katta restoran | Tarmoq |
+|---|---|---|---|---|---|
+| Rejim | Restoran | Bistro | Fastfood | Restoran | Filialga qarab |
+| Stollar | Ha | Shart emas | Shart emas | Ha | Filialga qarab |
+| Ombor | Faqat ichimlik | Ixtiyoriy | Retsept bilan | Bir nechta ombor | Har filialda o'ziniki |
+| Oshxonaga xabar | Printer | Kerak emas | Printer yoki ekran | Har oshxonaga alohida | Filialga qarab |
+| Kassa | 1–2 | 1–2 | 2 va ko'p | 2 va ko'p | Har filialda |
+
+Rejim **Sozlamalar → Buyurtmalar** da tanlanadi: [Xizmat rejimi](../../boshqaruv/sozlamalar/#xizmat-rejimi).
+
+:::tip[Aralash bo'lsangiz]
+Restoranning yonida somsa peshtaxtasi ham bormi? Rejim butun filialga bitta bo'ladi. Asosiy pul qayerdan kelsa, o'shani tanlang.
+:::
+
+## Hammada bir xil bo'lgan ishlar
+
+Qaysi yechimni tanlasangiz ham, bular o'zgarmaydi. Shuning uchun keyingi sahifalarda qayta tushuntirilmaydi:
+
+1. Server va kassani ulash: [Kassani ulash](../../kassa/ulash/).
+2. Har xodimga alohida PIN: [Xodimlar](../../boshqaruv/xodimlar/#xodim-qoshish).
+3. Kerak bo'lmagan to'lov tugmalarini o'chirish: [To'lov turlari](../../boshqaruv/sozlamalar/#tolov-turlari).
+4. Ochilishdan oldin sinov sotuvi: [Ishni boshlash](../../boshlash/ishni-boshlash/#5-sinov-sotuvi).
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Ishni boshlash", ru: "Запуск филиала", izoh: "birinchi chekkacha 6 ta ish", sahifa: "boshlash/ishni-boshlash" },
+  { nomi: "Sizda qaysi ko'rinish?", izoh: "sodda va kengaytirilgan ombor farqi", sahifa: "boshlash/menyu-turi" },
+  { nomi: "Sozlamalar", ru: "Настройки", izoh: "rejim va to'lov turlari", sahifa: "boshqaruv/sozlamalar" },
+]} />

@@ -1,0 +1,124 @@
+---
+title: Bistro
+description: Somsaxona, nonvoyxona yoki kulinariya - ovqat tayyor turadi, savdo bir daqiqada tugaydi
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**«Issiq tandir» somsaxonasi.** Peshtaxtada somsa, salat va choy tayyor turadi. Mehmon barmog'i bilan ko'rsatadi, to'laydi, likopchani olib ketadi. Tushda 12:30 dan 13:30 gacha eshikkacha navbat.
+
+Egasi Nodira opani ikki savol qiynaydi:
+- navbatda turgan odam kutib, ketib qolyapti;
+- kechqurun 30 ta somsa ortyapti, lekin ertaga ham shuncha yopiladi.
+
+## Yechim qisqacha
+
+| Savol | Qaror |
+|---|---|
+| Rejim | **Bistro**: to'lov bilan savdo tugaydi |
+| Stollar | Kiritilmaydi. Kim qayerda o'tirsa ham farqi yo'q |
+| Oshxona cheki | Yo'q. Ovqat allaqachon tayyor |
+| Somsa hisobi | Ertalab nechta yopilgani yoziladi, qolgani o'zi ko'rinadi |
+
+**Kerak bo'lmaydi:** zal sxemasi, ofitsiant, oshxona printeri, xizmat haqi, bron.
+
+## Nima sotib olinadi?
+
+| Qurilma | Nechta | Nima uchun |
+|---|---|---|
+| Monoblok | 1 | Server va kassa |
+| Chek printeri | 1 | Mehmonga chek |
+| Bank terminali | 1 | Ko'pchilik karta bilan to'laydi |
+| Shtrix kod skaneri | 1 | Suv va shirinlik ko'p bo'lsa |
+| Tarozi | 1 | Salatni kiloga sotsangiz |
+
+## Sozlash: tartib bilan
+
+### 1. Rejim
+
+![Xizmat rejimini tanlash](../../../assets/sozlamalar/buyurtma.png)
+
+**Sozlamalar → Buyurtmalar** (Настройки → Заказы) da **Bistro** ni (3) tanlab, saqlang. Buni ochilishdan oldin, smena yopiq paytda qiling.
+
+Endi kassada «Hisob» tugmasi yo'q: taom bosiladi, pul olinadi, tamom.
+
+### 2. Menyu: kam va aniq
+
+Kassir somsani **bir bosishda** topsin:
+
+1. To'rtta kategoriya yetadi: Somsa, Salat, Ichimlik, Shirinlik.
+2. [Menyu tartibi](../../kundalik/menyu-sodda/#7-kassadagi-tartib) da eng ko'p sotiladigan 6 ta narsani birinchi qo'ying.
+3. Suv va shokoladga [shtrix kod](../../kundalik/menyu-sodda/#kartani-toldirish) yozing: kassir qidirmaydi, skaner qiladi.
+4. Salatni kiloga sotsangiz, turini **Tortiladigan** (Весовой товар) qiling.
+
+Ko'p so'raladigan juftlikni [combo](../../kundalik/menyu-sodda/#5-combo) qiling: «2 somsa va choy, 20 000». Kassir uchta bosish o'rniga bittasini bajaradi.
+
+### 3. To'lov tugmalari
+
+**Sozlamalar → To'lov** da ishlatmaydigan turlarni o'chiring. Naqd va karta qolsa, xato bosish deyarli bo'lmaydi.
+
+### 4. Printer
+
+Bitta guruh yetadi: **Kassa cheki**. Taom cheki guruhini ochmang.
+
+### 5. Nechta somsa qoldi?
+
+Ikki yo'l bor. Birinchisidan boshlang.
+
+**Oson yo'l: porsiya hisobi.** Har tandirdan keyin [Porsiya / Stop-list](../../kundalik/menyu-sodda/#6-porsiya-hisobi-va-stop-list) da sonini yangilaysiz:
+
+| Vaqt | Nima bo'ldi | Yozasiz |
+|---|---|---|
+| 8:00 | 120 ta somsa chiqdi | 120 |
+| 12:00 | Ekranda 35 qolgan, yana 80 ta chiqdi | 35 + 80 = **115** |
+| 21:00 | Ekranda 14 turibdi | Peshtaxtada ham 14 tami, sanaysiz |
+
+Yangi sonni eskisiga **qo'shib** yozing. Faqat 80 deb yozsangiz, 35 ta somsa hisobdan tushib qoladi.
+
+**To'liq yo'l: ombor bilan.** Un, go'sht va piyoz ham sanaladi, somsaga retsept yoziladi. Tannarx aniq ko'rinadi, lekin har kuni 15 daqiqa ish qo'shiladi. Buni bir oydan keyin boshlang: [Ombor](../../kundalik/ombor-sodda/).
+
+## Bir ish kuni
+
+| Vaqt | Nima bo'ladi |
+|---|---|
+| 7:30 | Kassir smena ochadi. Somsa soniga 120 yozadi |
+| 12:45 | Navbat. «3 somsa, 1 choy»: to'rtta bosish, karta, chek |
+| 13:10 | Mehmon: «Somsa go'shtli emas, qovoqli ekan». Kassir almashtiradi, chekni **qaytarish** orqali to'g'rilaydi |
+| 16:00 | Somsa 9 ta qoldi. Nodira opa yana 40 ta yopishga buyuradi |
+| 21:00 | Pul sanaladi, smena yopiladi, qolgan somsa bilan solishtiriladi |
+
+:::note[Xato urilgan chek]
+Bistroda to'lov bilan savdo tugaydi, shuning uchun chekni ochib o'zgartirib bo'lmaydi. Xato [qaytarish](../../kassa/qaytarish/) orqali tuzatiladi. Qaytarish huquqini smena boshlig'iga bering, u navbat paytida joyida bo'lsin.
+:::
+
+## Ikki haftadan keyin
+
+[Hisobotlar](../../boshqaruv/hisobotlar/#menyu-tahlili) da nima ko'p, nima kam sotilayotgani ko'rinadi. Seshanba kunlari kechki tandir ortiqcha ekan.
+
+**Natija:** seshanbada 40 ta kam yopiladi. Ortib qoladigan somsa kuniga 30 tadan 6 taga tushdi. Navbat esa tezlashdi: har mehmonga chek chiqarish uchun 3–4 bosish.
+
+## Ko'p qilinadigan xatolar
+
+| Xato | Nima bo'ladi | To'g'risi |
+|---|---|---|
+| Rejimni «Restoran» da qoldirish | Kassir har safar stol va hisob bilan ovora | Bistro |
+| 60 ta mahsulotni aralash qo'yish | Navbatda qidirish | Eng ko'p sotiladigani tepada |
+| Yangi tandirni qo'shmasdan yozish | Porsiya soni noto'g'ri | Qolgan + yangi |
+| Tuzlamani tekinga berib, yozmaslik | Tannarx haqiqatdan kam ko'rinadi | Menyuga 0 yoki 1 000 so'm qilib kiriting |
+
+## O'ssangiz nima qo'shasiz?
+
+- **Ikkinchi kassa** tushlik uchun: **Bir vaqtda bir nechta kassa** ni yoqing, har kassir o'z smenasini ochadi. [Kassa qoidalari](../../boshqaruv/sozlamalar/#kassa-qoidalari)
+- **Yetkazib berish:** [Telegram bot](../../boshqaruv/telegram-bot/) yoki [Uzum Tezkor](../../boshqaruv/integratsiyalar/).
+- **Buyurtmaga pishirish** boshlansa, rejim **Fastfood** ga o'zgaradi: [Fastfood](../fastfood/).
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Menyu", ru: "Меню", izoh: "taom, combo va porsiya hisobi", sahifa: "kundalik/menyu-sodda" },
+  { nomi: "Sozlamalar", ru: "Настройки", izoh: "rejim va to'lov turlari", sahifa: "boshqaruv/sozlamalar" },
+  { nomi: "Qaytarish", izoh: "xato urilgan chek", sahifa: "kassa/qaytarish" },
+  { nomi: "Fastfood", izoh: "buyurtmaga pishirsangiz", sahifa: "yechimlar/fastfood" },
+]} />

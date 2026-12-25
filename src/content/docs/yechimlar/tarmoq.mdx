@@ -1,0 +1,149 @@
+---
+title: Restoranlar tarmog'i
+description: Bir nechta filial - yagona menyu, filiallararo ko'chirish va Head Office'dan nazorat
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**«Osh markazi».** Chilonzor, Yunusobod va Sergelida uchta oshxona. To'rtinchisi — sex: u yerda go'sht to'g'raladi va qiyma tayyorlanadi, mehmon kirmaydi. Egasi Baxtiyor aka kuniga uch joyga borib ulgurmaydi.
+
+Uning savollari:
+- qaysi filial yaxshi ishlayapti, qaysi biri zarar qilyapti;
+- osh narxini oshirdik, nega Sergelida hali eski narx;
+- sexdan 50 kg qiyma ketdi, filialga nechta yetib keldi.
+
+## Ikki panel bor
+
+| | Boshqaruv paneli (back-office) | Head Office |
+|---|---|---|
+| Kim uchun | Filial menejeri | Egasi va bosh ofis |
+| Nimani ko'radi | Tepada tanlangan **bitta** filial | **Hamma** filial birga |
+| Nima qiladi | Kundalik ish: menyu, ombor, smena | Filial ochish, menyu nusxalash, rollar, umumiy tushum |
+
+Head Office ga o'sha email va parol bilan kiriladi, lekin faqat egasi va u ruxsat bergan odam.
+
+## Nima umumiy, nima alohida?
+
+Eng ko'p savol shu haqda bo'ladi.
+
+| Narsa | Filiallarda |
+|---|---|
+| Menyu va narx | **Alohida.** Biridan ikkinchisiga nusxalanadi |
+| Ombor va qoldiq | Alohida |
+| Stollar, printerlar, server kompyuteri | Alohida |
+| Rejim, to'lov turlari, xizmat haqi | Alohida |
+| Uzum va Yandex | Har filial alohida ulanadi |
+| Xodim | Bitta karta, bir nechta filialga biriktirsa bo'ladi |
+| Rollar va huquqlar | **Umumiy**, Head Office'da |
+| Telegram bot | **Umumiy**, mijoz filialni o'zi tanlaydi |
+
+## Birinchi filialni namuna qiling
+
+:::tip[Eng muhim maslahat]
+Uchta filialni birdaniga boshlamang. Bittasini oxirigacha to'g'rilang, keyin nusxalang. Xato menyuni nusxalasangiz, xato ham uchta bo'ladi.
+:::
+
+Namuna filialda tayyor bo'lsin: kategoriyalar, taom nomlari, narxlar, variantlar, soliq kodlari. Nomlarni **bir xil** yozing: «Osh» va «Palov» tizim uchun ikki xil taom.
+
+## Yangi filial ochish: tartib bilan
+
+### 1. Filialni qo'shing
+
+**Head Office → Filiallar tarmog'i** (Сеть филиалов) → **Filial qo'shish** (Добавить филиал). Nomi, manzili, viloyat va tumani yoziladi.
+
+Yangi filialda ombor ko'rinishi birinchi filialnikidek ochiladi. Boshqacha kerak bo'lsa, Biznexga ayting. Tarif va to'lovni ham oldindan kelishib oling.
+
+### 2. Menyuni nusxalang
+
+**Head Office → Korporativ menyu** (Корпоративное меню) → **Menuni nusxalash** (Копировать меню):
+
+1. Qayerdan: Chilonzor.
+2. Qayerga: Sergeli.
+3. **Mavjudlarini yangilash** (Обновить существующие): yangi filialda farqi yo'q. Menyusi bor filialda esa yoqilsa, bir xil nomdagi taomlar **narxi ham almashadi**.
+
+| Nusxalanadi | Nusxalanmaydi, qo'lda sozlanadi |
+|---|---|
+| Kategoriyalar | Qo'shimchalar (modifikatorlar) |
+| Taomlar va narxlar | Combolar |
+| Variantlar: kichik, katta | Retseptlar |
+| Soliq kodlari | Qaysi oshxonada pishishi, ombordagi tovarga bog'lanishi |
+
+O'ng ustundagi ishlarga yarim kun ajrating. Filial ochiladigan kuni eslasangiz, kech bo'ladi.
+
+### 3. Xodimlar
+
+**Head Office → Korporativ xodimlar** (Корпоративные сотрудники). Xodim yonidagi **Filiallarni boshqarish** (Управление филиалами) bilan uni bir nechta filialga biriktirasiz: masalan, ikki joyda ishlaydigan kassir yoki hududiy menejer.
+
+### 4. Qurilmalar
+
+Har filialga **o'z** server kompyuteri kerak. Serverga kirganda filialni to'g'ri tanlang: noto'g'ri tanlansa, Sergeli savdosi Chilonzorga yoziladi. Qolgani odatdagidek: [Kassani ulash](../../kassa/ulash/).
+
+### 5. Filial sozlamalari
+
+[Sozlamalar](../../boshqaruv/sozlamalar/), [stollar](../../kundalik/stollar/) va [printerlar](../../kassa/printerlar/) nusxalanmaydi. Tepada filial nomini tekshirib, birma-bir kiriting.
+
+## Filialdan filialga mahsulot
+
+Sexni ham **alohida filial** qilib oching: stol va kassasiz, faqat omborli. Shunda undagi go'sht ham, tayyorlangan qiyma ham alohida hisobda turadi.
+
+Boshqaruv panelida **Filiallararo ko'chirish** (Перемещение между филиалами):
+
+| Qadam | Kim | Nima qiladi | Ombor |
+|---|---|---|---|
+| 1. **Yangi ko'chirish** (Новое перемещение) | Filial yoki sex | 50 kg qiyma so'raladi | O'zgarmaydi |
+| 2. **Jo'natish** (Отправить) | Sex | Tortib, haqiqiy vaznni yozadi | Sexdan ayriladi |
+| 3. **Qabul qilish** (Принять) | Filial | Yana tortadi: 48,5 kg | Filialga 48,5 qo'shiladi |
+
+Qabul qilishda farq chiqsa, sabab yozish **majburiy**. 1,5 kg qayerda yo'qolgani hujjatda qoladi, telefonda bahslashilmaydi.
+
+:::note[Omborlar orasida bo'lsa]
+Bitta filial ichidagi ikki ombor uchun bu kerak emas, [Ichki ko'chirish](../../hujjatlar/ichki-kochirish/) yetadi.
+:::
+
+## Narx o'zgarganda
+
+Osh 35 000 dan 38 000 ga chiqdi. Ikki yo'l bor:
+
+- **Bir-ikki taom:** har filialga o'tib, qo'lda o'zgartirasiz. Uch filialda besh daqiqa.
+- **Butun menyu:** namuna filialda o'zgartirib, **Mavjudlarini yangilash** bilan nusxalaysiz.
+
+Bir filialda narx ataylab boshqacha bo'lsa (masalan, aeroportda), unga **nusxalamang**: farq o'chib ketadi.
+
+## Baxtiyor akaning ertalabki 10 daqiqasi
+
+| Qayerda | Nimaga qaraydi |
+|---|---|
+| **HQ Dashboard** | Kechagi umumiy tushum, qaysi filial past |
+| **Korporativ moliya** (Корпоративные финансы) | Filiallar yonma-yon: tushum, buyurtma soni, o'rtacha chek |
+| **Biznes analitika** (Бизнес-аналитика) | Eng ko'p sotilgan taomlar |
+| Past chiqqan filialning boshqaruv paneli | [Nazorat](../../boshqaruv/hisobotlar/#nazorat) hisoboti: bekor qilish va chegirmalar |
+
+:::caution[Ba'zi bandlar hali namuna]
+Head Office yon panelida juda ko'p band bor. Firibgarlik nazorati, uskunalar, sifat nazorati va mobil ilova kabi sahifalarda hozircha **namuna** raqamlar turibdi, ular sizning filiallaringizniki emas. Qaror qilishdan oldin yuqoridagi jadvaldagi sahifalarga tayaning.
+:::
+
+## Ikki oydan keyin
+
+**Natija:** Sergelida o'rtacha chek 42 000, qolganlarida 58 000 ekan. Sababi topildi: u yerda combolar kiritilmagan, chunki menyu nusxalanganda combolar o'tmaydi. Qo'shilgach, uch haftada 51 000 ga chiqdi. Baxtiyor aka buni mashinaga o'tirmasdan bildi.
+
+## Ko'p qilinadigan xatolar
+
+| Xato | Nima bo'ladi | To'g'risi |
+|---|---|---|
+| Tepadagi filialga qaramay ishlash | Kirim boshqa filialga yoziladi | Avval filial nomi, keyin ish |
+| Bir taomga filialda boshqacha nom | Nusxalashda ikkita bo'lib qoladi | Nomlar bir xil |
+| Sexdan mahsulotni hujjatsiz yuborish | Sexda ortiqcha, filialda minus | Filiallararo ko'chirish |
+| Hamma menejerga egasining parolini berish | Kim o'zgartirgani bilinmaydi | Har kimga o'z kirishi va roli |
+| Filial menejeri ishdan ketdi, kirishi qoldi | Uydan hisobotlarni ko'rib o'tiradi | O'sha kuni faolsizlantiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Katta restoran", izoh: "bitta filialni to'liq yo'lga qo'yish", sahifa: "yechimlar/katta-restoran" },
+  { nomi: "Fastfood", izoh: "tarmoqda ko'p uchraydigan rejim", sahifa: "yechimlar/fastfood" },
+  { nomi: "Xodimlar", ru: "Сотрудники", izoh: "rol va huquqlar", sahifa: "boshqaruv/xodimlar" },
+  { nomi: "Ichki narxlar ro'yxati", ru: "Внутренний прайс-лист", izoh: "xarid narxini nazorat qilish", sahifa: "narxlar/ichki-narxlar-royxati" },
+  { nomi: "Server ilovasi", izoh: "filialga ulanish", sahifa: "kassa/server" },
+]} />

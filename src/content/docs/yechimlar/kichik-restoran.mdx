@@ -1,0 +1,168 @@
+---
+title: Kichik restoran
+description: Ikki qavatli choyxona, VIP xonalar va faqat ichimlik hisobi - Biznex'ni noldan yo'lga qo'yish
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+**«Oydin» choyxonasi.** Birinchi qavatda 8 ta stol, ikkinchisida 10 ta, yana 2 ta VIP xona. Bitta oshxona, bitta kassir, 4 ta ofitsiant. Go'sht va sabzavotni egasi Rustam aka har kuni bozordan o'zi oladi, daftarga yozadi va buni o'zgartirmoqchi emas.
+
+Uni ikki narsa qiynaydi:
+- cola va suv tez-tez kam chiqadi, kim olganini hech kim bilmaydi;
+- VIP xonada ikki kishi bitta choy bilan uch soat o'tiradi.
+
+## Yechim qisqacha
+
+| Savol | Qaror |
+|---|---|
+| Rejim | **Restoran**: avval ovqat, keyin hisob |
+| Ombor | **Faqat ichimliklar.** Retsept ham, go'sht hisobi ham yo'q |
+| Zallar | 1-qavat, 2-qavat, VIP 1, VIP 2 |
+| Pul | Kassada. Ofitsiant pul olmaydi |
+
+**Kerak bo'lmaydi:** retsept, yetkazib beruvchilar, nakladnoy, bir nechta ombor. Ularni ochtirmang, xodim adashmaydi.
+
+## Nima sotib olinadi?
+
+| Qurilma | Nechta | Nima uchun |
+|---|---|---|
+| Kompyuter yoki monoblok | 1 | Server va kassa shu bittasida ishlaydi |
+| Chek printeri | 2 | Biri kassada, biri oshxonada |
+| Ofitsiantga telefon yoki planshet | 2–4 | Stol yonida buyurtma oladi, ikkinchi qavatdan yugurmaydi |
+| Wi-Fi | Ikkala qavatda | Hamma qurilma **bitta tarmoqda** bo'lishi shart |
+
+:::caution[Avval ikkinchi qavatdagi Wi-Fi'ni tekshiring]
+VIP xonaga kirib, eshikni yoping va telefonda signalni ko'ring. Signal yetmasa, ofitsiant buyurtmani yubora olmaydi. Ikkinchi qavatga kuchaytirgich qo'ydiring.
+:::
+
+## Sozlash: tartib bilan
+
+### 1. Biznexga nima deysiz?
+
+Ko'rinishni Biznex xodimi ochadi. Aynan shunday ayting: **«Menyu va ombor kerak, retsept va yetkazib beruvchilar kerak emas»**. Shunda yon panelda Menyu va Ombor turadi, Omborda esa faqat to'rtta bo'lim: Tovarlar, Qoldiq harakatlari, Inventarizatsiya, Chiqindi nazorati.
+
+### 2. Zallar va stollar
+
+[Stollar](../../kundalik/stollar/) (Столы) da to'rtta joylashuv oching:
+
+| Joylashuv | Stol nomi | Nechta | Sig'imi |
+|---|---|---|---|
+| 1-qavat | Stol | 8 | 4 |
+| 2-qavat | Stol | 10 | 4 |
+| VIP 1 | Xona | 1 | 10 |
+| VIP 2 | Xona | 1 | 12 |
+
+Har VIP xona alohida joylashuv bo'lsin: narxi joylashuvga yoziladi. **Xizmat ko'rsatiladigan joylashuv** belgisini to'rttalasida ham yoqing.
+
+### 3. Xizmat haqi va VIP narxi
+
+![VIP xona narxi](../../../assets/stollar/xona-narxi.png)
+
+- Butun choyxonaga: **10%**.
+- VIP xonalarga qo'shimcha: **soatlik narx** (3) 50 000 so'm. Foiz maydonini (1) bo'sh qoldiring.
+
+Hisob qanday chiqadi? VIP xonada 2 soat o'tirib, 600 000 so'mlik ovqat yeyishdi:
+
+| | Summa |
+|---|---|
+| Taomlar | 600 000 |
+| Xizmat haqi 10% | 60 000 |
+| Xona, 2 soat | 100 000 |
+| **Jami** | **760 000** |
+
+Bron qilayotgan mehmonga soatlik narxni **oldindan** ayting.
+
+### 4. Menyu: taom va ichimlik ikki xil
+
+Kategoriyalar va taomlarni [Menyu](../../kundalik/menyu-sodda/) da kiriting. Farqi bitta belgida:
+
+| | Osh, manti, salat | Cola, suv, sharbat |
+|---|---|---|
+| **To'g'ridan-to'g'ri sotiladigan tovar** (Товар прямой продажи) | O'chiq | **Yoqiq** |
+| **Olish narxi** (Закупочная цена) | Yo'q | Yoziladi: cola 7 000 |
+| Omborda ko'rinadimi | Yo'q | Ha, o'zi paydo bo'ladi |
+
+Taom kartasida **Ombordan ayirmaydi** degan sariq belgi turadi. Sizda bu to'g'ri, xato emas.
+
+Choy ham taom kabi kiritiladi: uni choynakda sotasiz, omborda esa choynak yo'q.
+
+### 5. Ichimliklarning birinchi qoldig'i
+
+Muzlatgich va orqa xonadagi ichimlikni sanang. Keyin **Ombor → Qoldiq harakatlari → Harakat qo'shish**:
+
+| Ingredient | Miqdor | Birlik narxi |
+|---|---|---|
+| Cola 1 l | 48 | 7 000 |
+| Suv 0,5 l | 120 | 2 000 |
+
+Har safar yangi ichimlik kelganda shu ishni takrorlaysiz. Turi doim **Kirim** (Приход).
+
+**Tugaganini sotmasin desangiz**, ikki joyda yoqasiz:
+1. **Ombor → Tovarlar** da qalamni bosib, **Stok kuzatuvi** (Отслеживание остатка).
+2. **Sozlamalar → Umumiy** da **Omborda qolmaganini sotmaslik** (Не продавать при нулевом остатке).
+
+Birinchi haftada buni yoqmang: sanoqda xato bo'lsa, bor cola ham sotilmay qoladi.
+
+### 6. Printerlar
+
+[Server ilovasida](../../kassa/printerlar/) ikkita guruh:
+
+| Guruh | Turi | Nima chiqadi |
+|---|---|---|
+| Kassa | Kassa cheki | Hisob va to'lov cheki |
+| Oshxona | Taom cheki | Hamma taom. **Ichimliklarni qo'shmang**, ularni ofitsiant o'zi oladi |
+
+Oshpaz stol raqamini uzoqdan ko'rsin: [Taom cheki](../../kassa/printerlar/#chek-korinishi) da «Joy/Stol» qatorini kattalashtiring.
+
+### 7. Xodimlar
+
+| Kim | Lavozim | Foiz |
+|---|---|---|
+| Kassir | Kassir | Yo'q, oklad |
+| 4 ta ofitsiant | Ofitsiant | 5 |
+| Oshpaz | Oshpaz | Yo'q, oklad |
+
+Har biriga o'z PIN'i. Ofitsiant buyurtma ochadi va hisob chiqaradi, pulni esa kassir oladi.
+
+## Bir ish kuni
+
+| Vaqt | Nima bo'ladi |
+|---|---|
+| 9:00 | Kassir PIN bilan kiradi, yashikdagi 200 000 ni sanab, smena ochadi |
+| 13:10 | Ofitsiant Sherzod 2-qavat 4-stolda telefondan 3 ta osh, 2 ta cola yozadi. Osh oshxona printeridan chiqadi, cola esa ombordan kamayadi |
+| 14:00 | Osh tugadi. Kassir uni **stop-list** ga qo'yadi, hech kim yangi osh va'da qilmaydi |
+| 19:00 | VIP 1 band bo'ldi, soat hisobi yurdi |
+| 21:05 | Hisob cheki chiqdi, soat to'xtadi. Kassir to'lovni oldi |
+| 23:00 | Kassir pulni sanab, smenani yopadi |
+
+Yakshanba kuni kechqurun Rustam aka 15 daqiqa ajratadi: **Inventarizatsiya** da faqat ichimliklarni sanaydi.
+
+## Bir oydan keyin
+
+**Natija:** birinchi haftada 11 ta cola kam chiqdi, to'rtinchisida bittasi. Xodimlar har hafta sanalishini biladi. VIP xonadan esa oyiga qo'shimcha xona haqi tushyapti va uzoq o'tirish muammo bo'lmay qoldi.
+
+## Ko'p qilinadigan xatolar
+
+| Xato | Nima bo'ladi | To'g'risi |
+|---|---|---|
+| VIP xonaga ham 10% yozish | Filial foizi bilan qo'shilib, 20% olinadi | Foizni bo'sh qoldiring, soatlik narx yetadi |
+| Ichimlikni oddiy taom qilib kiritish | Sotiladi, lekin sanalmaydi | «To'g'ridan-to'g'ri sotiladigan tovar» ni yoqing |
+| Kirimni «keyin yozaman» deyish | Qoldiq minusga tushadi | Ichimlik kelgan zahoti yozing |
+| Ofitsiantlarga bitta PIN | Kim xato qilgani bilinmaydi | Har kimga o'ziniki |
+
+## O'ssangiz nima qo'shasiz?
+
+- **Go'sht hisobi kerak bo'ldi:** Biznexdan retseptni ham ochishni so'rang, keyin eng qimmat 3 ta taomdan boshlang. [Retsept yozish](../../kundalik/menyu-sodda/#retsept-yozish)
+- **2-qavatga alohida kassa:** yangi kassaga [lokal printer](../../kassa/sozlamalar/#printer-ofitsiant-va-smenalar) qo'ying va **Bir vaqtda bir nechta kassa** ni yoqing. [Kassa qoidalari](../../boshqaruv/sozlamalar/#kassa-qoidalari)
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Stollar", ru: "Столы", izoh: "zal, xizmat haqi, VIP narxi", sahifa: "kundalik/stollar" },
+  { nomi: "Menyu", ru: "Меню", izoh: "taom va ichimlik qo'shish", sahifa: "kundalik/menyu-sodda" },
+  { nomi: "Ombor", ru: "Склад", izoh: "kirim va sanash", sahifa: "kundalik/ombor-sodda" },
+  { nomi: "Bronlar", ru: "Брони", izoh: "VIP xonani oldindan band qilish", sahifa: "kundalik/bronlar" },
+  { nomi: "Katta restoran", izoh: "oshxona va omborlar ko'paysa", sahifa: "yechimlar/katta-restoran" },
+]} />

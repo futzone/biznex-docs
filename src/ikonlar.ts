@@ -6,6 +6,7 @@ import {
   Layers, LayoutDashboard, LayoutGrid, List, Package, Percent, Receipt, Recycle, Redo2, Rocket, Ruler, Scale, ScanLine, Shapes, ShoppingBag,
   SlidersHorizontal, Smartphone, Sparkles, Split, Store, Tag, Tags, Trash2, TrendingUp, Truck, Undo2, UserCircle, Users, Briefcase, UtensilsCrossed,
   Warehouse,
+  Lightbulb, Coffee, Croissant, Sandwich, Hotel, Network, Compass,
 } from '@lucide/astro';
 
 type Ikon = typeof Package;
@@ -13,6 +14,7 @@ type Ikon = typeof Package;
 /** Bo'lim papkasi → nomi va ikoni. */
 export const BOLIMLAR: Record<string, { nomi: string; ikon: Ikon }> = {
   boshlash: { nomi: 'Boshlash', ikon: Rocket },
+  yechimlar: { nomi: 'Yechimlar', ikon: Lightbulb },
   kundalik: { nomi: 'Kundalik ish', ikon: Store },
   boshqaruv: { nomi: 'Boshqaruv', ikon: Briefcase },
   kassa: { nomi: 'Kassa', ikon: Calculator },
@@ -28,6 +30,12 @@ const SAHIFALAR: Record<string, Ikon> = {
   '': House,
   'boshlash/ishni-boshlash': Rocket,
   'boshlash/menyu-turi': Layers,
+  'yechimlar/tanlash': Compass,
+  'yechimlar/kichik-restoran': Coffee,
+  'yechimlar/bistro': Croissant,
+  'yechimlar/fastfood': Sandwich,
+  'yechimlar/katta-restoran': Hotel,
+  'yechimlar/tarmoq': Network,
   'kassa/ulash': MonitorSmartphone,
   'kassa/smena-ochish': KeyRound,
   'kassa/buyurtma': ShoppingCart,

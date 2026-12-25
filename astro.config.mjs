@@ -27,6 +27,7 @@ export default defineConfig({
         { label: 'Bosh sahifa', link: '/' },
         // Bo'limsiz, tepada alohida havola bo'lib turadi (YonPanel.astro).
         { label: 'Boshlash', items: [{ autogenerate: { directory: 'boshlash' } }] },
+        { label: 'Yechimlar', items: [{ autogenerate: { directory: 'yechimlar' } }] },
         { label: 'Kundalik ish', items: [{ autogenerate: { directory: 'kundalik' } }] },
         { label: 'Boshqaruv', items: [{ autogenerate: { directory: 'boshqaruv' } }] },
         { label: 'Kassa', items: [{ autogenerate: { directory: 'kassa' } }] },

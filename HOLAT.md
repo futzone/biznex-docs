@@ -24,6 +24,17 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Telegram bot | Интеграции → Telegram Bot | tasdiqlangan |
 | Sozlamalar | Настройки | tasdiqlangan |
 
+## Yechimlar
+
+| Sahifa | Kim uchun | Holat |
+|---|---|---|
+| Qaysi yechim sizniki? | (tanlash) | tasdiqlangan |
+| Kichik restoran | 2 qavat, VIP, faqat ichimlik hisobi | tasdiqlangan |
+| Bistro | tayyor ovqat, peshtaxta | tasdiqlangan |
+| Fastfood | avval to'lov, navbat | tasdiqlangan |
+| Katta restoran | bir nechta oshxona va ombor | tasdiqlangan |
+| Restoranlar tarmog'i | bir nechta filial | tasdiqlangan |
+
 ## Kassa (Biznex Server va Cashier)
 
 | Sahifa | Ilova | Holat |
