@@ -1,0 +1,265 @@
+---
+title: Ulanish muammolari
+description: Kassa serverga ulanmayapti, server bulutga kira olmayapti, soat noto'g'ri - tarmoq va kompyuterga bog'liq muammolar va yechimi
+sidebar:
+  order: 11
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kecha hammasi ishlagan edi. Bugun ertalab bitta kassa ulanmayapti, yonidagisi esa ishlab turibdi. Dastur o'sha-o'sha, demak sabab boshqa joyda: Wi-Fi, Windows himoyasi yoki kompyuter soati.
+
+Bu sahifada aynan shunday, **dasturning o'ziga bog'liq bo'lmagan** muammolar.
+
+## Avval zanjirning qayeri uzilganini toping
+
+| Belgisi | Qayer uzilgan | O'ting |
+|---|---|---|
+| Kassa serverni topmayapti | Kassa va server orasida | [1-bo'lim](#1-kassa-serverga-ulanmayapti) |
+| Serverda **Cloud online** yashil emas yoki kirib bo'lmayapti | Server va internet orasida | [2-bo'lim](#2-server-bulutga-ulanmayapti) |
+| Xatoda **CERTIFICATE** so'zi bor | Kompyuter soati | [3-bo'lim](#3-kompyuter-soati-notogri) |
+| Faqat chek chiqmayapti | Printer | [4-bo'lim](#4-printer-chiqarmayapti) |
+
+:::tip[Internet uzilgani savdoni to'xtatmaydi]
+Kassalar serverga ulangan bo'lsa, sotaverasiz. Internet kelganda savdolar o'zi yuboriladi. Shoshilib dasturni o'chirmang va qayta o'rnatmang.
+:::
+
+## 1. Kassa serverga ulanmayapti
+
+Bitta kassa ulanmaydi, boshqa hamma narsa ishlab turibdi.
+
+### Brauzer bilan tekshiring
+
+Bu eng tez usul, bir daqiqa oladi.
+
+1. Server ilovasida **Discovery / QR** bo'limini oching. U yerda manzil yozilgan, masalan `http://192.168.1.5:28080`.
+2. **Ulanmayotgan kassaning** brauzerini oching (Chrome, Edge).
+3. O'sha manzilni to'liq yozing va Enter bosing.
+
+![Server ishlayotgani haqidagi sahifa](../../../assets/muammolar/ishlamoqda.png)
+
+| Brauzerda | Ma'nosi | Nima qilasiz |
+|---|---|---|
+| **Biznex server ishlamoqda** | Tarmoq joyida | Kassada **Manual URL** ni bosib, shu manzilni yozing |
+| Hech narsa ochilmadi | Kassa serverga yetib bormayapti | Pastdagi ro'yxat bo'yicha boring |
+
+Manzil **http** bilan boshlanadi, https emas. Oxiridagi `:28080` ni ham yozing.
+
+### Sahifa ochilmasa
+
+Endi **server kompyuterining o'zida** brauzerda `http://localhost:28080` ni oching.
+
+| Server kompyuterida | Sabab |
+|---|---|
+| U yerda ham ochilmadi | Server ilovasi ishlamayapti. Uni oching |
+| U yerda ochildi, kassada yo'q | Ikki qurilma orasida to'siq bor |
+
+To'siq odatda shulardan biri, shu tartibda tekshiring:
+
+| № | Sabab | Yechim |
+|---|---|---|
+| 1 | Qurilmalar har xil Wi-Fi'da | Ikkalasini ham bitta tarmoqqa ulang. Telefon va planshetda mobil internetni o'chiring |
+| 2 | Kassa **mehmonlar** Wi-Fi'siga ulangan | Mehmon tarmog'i odatda qurilmalarni bir-biridan ajratadi. Ish tarmog'iga o'ting |
+| 3 | Server manzili o'zgargan | Discovery / QR dan yangisini oling. Doimiy qilish [pastda](#server-manzili-har-kuni-ozgarsa) |
+| 4 | Windows himoyasi (firewall) kassani kiritmayapti | [Server ilovasiga ruxsat bering](#windows-himoyasida-ruxsat-berish) |
+| 5 | VPN yoqilgan | Ikkala qurilmada ham o'chiring |
+| 6 | Router osilib qolgan | Tokdan uzib, 10 soniyadan keyin yoqing |
+
+### Server manzili har kuni o'zgarsa
+
+Router qurilmalarga manzilni o'zi tarqatadi va ba'zan almashtiradi. Tarmoqni sozlagan ustaga ayting: **server kompyuteriga doimiy IP bersin** (DHCP reservation). Bir marta qilinadi.
+
+Iloji bo'lsa, server kompyuterini Wi-Fi'ga emas, **kabel bilan** ulang.
+
+## 2. Server bulutga ulanmayapti
+
+![Kirishda vaqt tugashi xatosi](../../../assets/muammolar/timeout.png)
+
+`connection timeout` — server bulutdan 10 soniya javob kutdi va ololmadi. **Parol noto'g'ri degani emas**, uni qayta-qayta termang. Yangi versiyada shu xato «Bulut javob bermadi (vaqt tugadi)» deb chiqadi.
+
+Kassalar kutib turgan bo'lsa, **O'tkazib yuborish (cached rejim)** ni bosing: server kompyuterda saqlangan menyu va xodimlar bilan ochiladi, savdo davom etadi. Bu tugma shu kompyuterda ilgari kirilgan bo'lsagina ish beradi.
+
+### Oddiy tekshiruv
+
+1. Shu kompyuter brauzerida istalgan saytni oching. Ochilmasa, internet yo'q: provayderga qo'ng'iroq qiling.
+2. Saytlar ochilsa, telefoningizdan internet tarqatib (hotspot), serverni shunga ulab ko'ring.
+
+| Telefon internetida | Demak |
+|---|---|
+| Kirdi | Muammo restoran tarmog'ida: router yoki provayder |
+| Yana kirmadi | Muammo kompyuterda: Windows himoyasi, antivirus yoki [soat](#3-kompyuter-soati-notogri) |
+
+### Windows himoyasida ruxsat berish
+
+Windows yoki antivirus server ilovasining internetga chiqishini jimgina to'sib qo'yishi mumkin. Brauzer ishlaydi, server ilovasi esa yo'q.
+
+1. **Пуск** ni bosib, «Брандмауэр» deb yozing va **Разрешение взаимодействия с приложением через брандмауэр** ni oching.
+2. **Изменить параметры** ni bosing.
+3. Ro'yxatdan **server** ni toping. Yo'q bo'lsa, **Разрешить другое приложение** orqali qo'shing.
+4. **Частная** (xususiy tarmoq) belgisini yoqing va saqlang.
+
+Antivirus o'rnatilgan bo'lsa, server ilovasini uning **istisnolariga** qo'shing. Antivirusni butunlay o'chirib qo'ymang.
+
+### Buyruqlar bilan tekshirish
+
+:::note[Bu qism texnik xodim uchun]
+**Пуск** ni bosing, `PowerShell` deb yozing va oching. Buyruqlarni bittalab kiriting.
+:::
+
+**1. Internet va manzil topilishi (DNS).**
+
+```powershell
+ping google.com
+nslookup api.biznex.uz
+```
+
+`nslookup` manzil o'rniga xato bersa, DNS ishlamayapti. Tarmoq sozlamasida DNS'ni `8.8.8.8` va `1.1.1.1` ga almashtiring.
+
+**2. Bulutga yo'l ochiqmi.**
+
+```powershell
+Test-NetConnection api.biznex.uz -Port 443
+curl.exe -v --insecure https://api.biznex.uz/
+```
+
+| Natija | Ma'nosi |
+|---|---|
+| `TcpTestSucceeded : True` | Yo'l ochiq. Server ilovasini qayta oching |
+| `TcpTestSucceeded : False` | Router, provayder yoki himoya to'syapti |
+| `curl` da `HTTP/` bilan boshlangan qator chiqdi | Bulut javob beryapti. `401` chiqsa ham **joyida**: u faqat parolsiz kirganingizni bildiradi |
+
+`--insecure` faqat tekshirish uchun: u sertifikatga qaramay ulanadi. Shu bilan ishlab, dastur esa sertifikat xatosini bersa, deyarli aniq [soat noto'g'ri](#3-kompyuter-soati-notogri).
+
+**3. Server ilovasi ishlayaptimi va nimaga ulangan.**
+
+```powershell
+Get-Process server | Format-Table Id, ProcessName, Path
+Get-NetTCPConnection -OwningProcess (Get-Process server).Id | Format-Table LocalPort, RemoteAddress, RemotePort, State
+```
+
+| `State` ustunida | Ma'nosi |
+|---|---|
+| `Listen`, port 28080 | Server kassalarni kutyapti, joyida |
+| `Established`, port 443 | Bulutga ulangan |
+| `SynSent` | So'rov ketdi, javob yo'q: to'silgan |
+
+**4. Ruxsatni buyruq bilan berish.** PowerShell'ni **administrator nomidan** oching:
+
+```powershell
+$p = (Get-Process server).Path
+New-NetFirewallRule -DisplayName "Biznex Server (kirish)" -Direction Inbound -Program $p -Action Allow -Profile Private
+New-NetFirewallRule -DisplayName "Biznex Server (chiqish)" -Direction Outbound -Program $p -Action Allow
+```
+
+:::caution[Tekshirgandan keyin o'zi ishlab ketsa]
+1–3 buyruqlar faqat **tekshiradi**, hech narsani tuzatmaydi. Ulardan keyin ulanib ketsa, tarmoq o'zi tiklangan. Muammo qaytsa, to'rtinchi qadamni bajaring.
+:::
+
+## 3. Kompyuter soati noto'g'ri
+
+![Sertifikat xatosi](../../../assets/muammolar/sertifikat.png)
+
+`certificate is not yet valid` — «sertifikat hali kuchga kirmagan». Bulut joyida, lekin kompyuter sanasi orqada qolgan: masalan, 2020-yilni ko'rsatyapti. Shuning uchun u bugungi sertifikatni «kelajakdan» deb o'ylaydi va ulanmaydi.
+
+Yangi versiyada bu xato «Internetga ulanib bo'lmadi» deb chiqishi mumkin. Internet ishlab tursa, birinchi navbatda soatga qarang.
+
+**Yechim:**
+
+1. Pastki o'ng burchakdagi soatni o'ng tugma bilan bosib, **Настройка даты и времени** ni oching.
+2. **Часовой пояс**: `(UTC+05:00) Ташкент`.
+3. **Устанавливать время автоматически** ni yoqing.
+4. **Синхронизировать сейчас** ni bosing.
+5. Yilni ham tekshiring, keyin server ilovasini qayta oching.
+
+:::caution[Soat har kuni ertalab yana orqada qolsa]
+Kompyuter ichidagi batareyka o'lgan. U tok o'chganda soatni yuritib turadi. Ustaga ayting, **CR2032** ga almashtiradi, arzon va besh daqiqalik ish.
+:::
+
+Soat faqat kirishga emas, boshqa narsalarga ham ta'sir qiladi: savdo noto'g'ri kunga yozilishi, soliq moduli esa chekni rad etishi mumkin. Kassalar va oshpaz ekranidagi soatni ham tekshirib qo'ying.
+
+## 4. Printer chiqarmayapti
+
+| Belgisi | Sabab | Yechim |
+|---|---|---|
+| Kecha ishlagan, bugun yo'q (tarmoq printeri) | Printer manzili o'zgargan | Printerning sinov chekidagi manzilni [server ilovasidagi](../printerlar/#tarmoqdagi) bilan solishtiring. Printerga ham doimiy IP bering |
+| USB printer jim | Windows uni «Автономно» qilib qo'ygan | **Принтеры и сканеры** da printerni ochib, **Работать автономно** belgisini oling |
+| Bir nechta chek navbatda turibdi | Birinchisi tiqilib qolgan | Chop etish navbatini tozalang, printerni o'chirib yoqing |
+| USB joyi almashtirilgandan keyin | Windows uni yangi printer deb hisoblaydi | Eski joyiga qaytaring yoki qaytadan tanlang |
+| Qog'oz oq chiqyapti | Lenta teskari qo'yilgan | Termoqog'ozning boshqa tomonini qarating |
+
+Tarmoq printeriga yo'l ochiqligini shunday tekshirasiz, manzilni o'zingiznikiga almashtiring:
+
+```powershell
+Test-NetConnection 192.168.1.50 -Port 9100
+```
+
+## 5. Boshqa uchraydigan holatlar
+
+| Holat | Sabab | Yechim |
+|---|---|---|
+| Har ertalab yoki tanaffusdan keyin hamma kassa uziladi | Server kompyuteri uxlab qolyapti | **Параметры → Система → Питание** da uyqu rejimini **Никогда** qiling |
+| Kechasi Windows yangilanib, server o'chib qolgan | Windows o'zi qayta yongan | **Центр обновления** da faol vaqtni belgilang. Ertalab server ochiqligini tekshiring |
+| Tok o'chsa, server ham o'chadi | Zaxira quvvat yo'q | Server va routerga UPS qo'ying |
+| Kassa kun davomida goh uziladi, goh ulanadi | Wi-Fi zaif | Kassani kabel bilan ulang yoki kuchaytirgich qo'ying. Router mikroto'lqinli pech yonida turmasin |
+| Server ochildi, kassalar esa ulanmaydi, 28080 band | Portni boshqa dastur olgan | Kompyuterni qayta yoqing. Takrorlansa, pastdagi buyruq natijasini Biznexga yuboring |
+| «Windows защитила ваш компьютер» oynasi | Windows yangi dasturni tanimadi | Fayl **Biznexdan** olingan bo'lsagina **Подробнее → Выполнить в любом случае** |
+| Dastur sekinlashdi, saqlamayapti | Diskda joy qolmagan | Kamida 10 GB bo'shating |
+
+Port kim tomonidan bandligini ko'rish:
+
+```powershell
+netstat -ano | findstr :28080
+```
+
+Oxirgi ustundagi raqam — dastur raqami (PID). Uni **Диспетчер задач → Подробности** da topasiz.
+
+## Xato matni bo'yicha tezkor jadval
+
+| Ekranda | Ma'nosi | Birinchi ish |
+|---|---|---|
+| `connection timeout` | Javob kelmadi | [Internet va himoya](#2-server-bulutga-ulanmayapti) |
+| `connection error`, `Failed host lookup` | Internet yoki DNS yo'q | Boshqa sayt ochilishini tekshiring |
+| `CERTIFICATE_VERIFY_FAILED` | Soat noto'g'ri | [Soatni to'g'rilang](#3-kompyuter-soati-notogri) |
+| `Connection refused` | Manzil to'g'ri, server ilovasi yopiq | Server ilovasini oching |
+| «Email yoki parol noto'g'ri» | Rostdan ham parol | Til (RU/EN) va Caps Lock'ni tekshiring |
+| «Bulutda vaqtinchalik xatolik» | Biznex tomonda | 5 daqiqa kutib, qayta urining |
+
+## Hayotiy misollar
+
+### 1. Bitta kassa ulanmaydi
+
+Hovlidagi kassa «Server topilmadi» deyapti, zaldagisi ishlayapti. Kassir brauzerda server manzilini ochdi: hech narsa chiqmadi. Qarasa, kassa «Choyxona_Guest» Wi-Fi'siga ulanib qolgan.
+
+**Natija:** ish tarmog'iga o'tkazdi, sahifa ochildi, kassa o'zi ulandi. Ustani kutib o'tirishmadi.
+
+### 2. Ta'tildan keyingi birinchi kun
+
+Restoran 10 kun yopiq turdi. Server ochildi, lekin bulutga kirmayapti: `certificate is not yet valid`. Kompyuterda 2019-yil turibdi, batareyka o'lgan ekan.
+
+**Natija:** soat to'g'rilandi, bir daqiqada kirdi. Batareyka ham almashtirildi, ertasi kuni takrorlanmadi.
+
+### 3. Antivirus yangilandi
+
+Tushda server bulutdan uzildi, internet esa bor. Telefon internetida ham ulanmadi, demak gap kompyuterda. Antivirus kechasi yangilanib, server ilovasini to'sib qo'ygan.
+
+**Natija:** ilova istisnolarga qo'shildi. Shu orada kassalar to'xtamadi, 26 ta chek keyin o'zi yuborildi.
+
+## Yordamga yozganda nimani yuborasiz?
+
+1. Xato oynasining **surati**, matni o'qiladigan bo'lsin.
+2. Server ilovasi versiyasi: [Yangilanish](../server/#yangilanish) bo'limida.
+3. Qachondan beri va nima o'zgardi: yangi router, antivirus, tok o'chishi.
+4. Brauzer tekshiruvi natijasi: kassada va serverning o'zida.
+
+:::danger[Parolni yubormang]
+Biznex xodimi sizdan parol yoki PIN so'ramaydi. Surat olishdan oldin emailingiz ko'rinib turgan bo'lsa, yopib qo'ying.
+:::
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Server va kassani ulash", izoh: "birinchi marta ulash", sahifa: "kassa/ulash" },
+  { nomi: "Server ilovasi", izoh: "ulanishlar va sinxronlash holati", sahifa: "kassa/server" },
+  { nomi: "Printerlar va chek ko'rinishi", izoh: "printer manzili va guruhlari", sahifa: "kassa/printerlar" },
+  { nomi: "Oshpaz ekrani (KDS)", izoh: "u ham serverga ulanadi", sahifa: "kassa/kds" },
+]} />

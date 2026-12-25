@@ -49,6 +49,7 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Oshpaz ekrani (KDS) | KDS | tasdiqlangan |
 | Server ilovasi | Server | tasdiqlangan |
 | Kassa sozlamalari | Cashier | tasdiqlangan |
+| Ulanish muammolari | Server, Cashier, Windows | tasdiqlangan |
 
 ## Ma'lumotnomalar (Справочники)
 

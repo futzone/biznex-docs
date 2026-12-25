@@ -6,7 +6,7 @@ import {
   Layers, LayoutDashboard, LayoutGrid, List, Package, Percent, Receipt, Recycle, Redo2, Rocket, Ruler, Scale, ScanLine, Shapes, ShoppingBag,
   SlidersHorizontal, Smartphone, Sparkles, Split, Store, Tag, Tags, Trash2, TrendingUp, Truck, Undo2, UserCircle, Users, Briefcase, UtensilsCrossed,
   Warehouse,
-  Lightbulb, Coffee, Croissant, Sandwich, Hotel, Network, Compass,
+  Lightbulb, WifiOff, Coffee, Croissant, Sandwich, Hotel, Network, Compass,
 } from '@lucide/astro';
 
 type Ikon = typeof Package;
@@ -44,6 +44,7 @@ const SAHIFALAR: Record<string, Ikon> = {
   'kassa/smena-yopish': LockKeyhole,
   'kassa/printerlar': Printer,
   'kassa/kds': ChefHat,
+  'kassa/muammolar': WifiOff,
   'kassa/server': Server,
   'kassa/sozlamalar': Settings2,
   'kundalik/dashboard': LayoutDashboard,
