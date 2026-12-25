@@ -1,0 +1,159 @@
+---
+title: Mijozlar (Клиенты)
+description: Doimiy mehmonlar ro'yxati, ularning xaridlari va ball yig'ish dasturi
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Jasur aka har juma 6–8 kishi bilan keladi, deraza yonidagi stolni yaxshi ko'radi. Buni faqat eski administrator bilardi, u ishdan ketdi. Endi Jasur akani hech kim tanimaydi.
+
+Bu bo'limda mehmonlar ro'yxati turadi: kim, telefoni, qancha marta kelgan, qancha pul ishlatgan, nimani yoqtiradi.
+
+## Sahifa ko'rinishi
+
+![Mijozlar ro'yxati](../../../assets/mijozlar/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Import** (Импорт) | Mijozlarni Excel'dan yuklash |
+| 2 | **Eksport** (Экспорт) | Ro'yxatni Excel'ga chiqarish |
+| 3 | **Qo'shish** (Добавить) | Yangi mijoz |
+| 4 | Kartalar | Mijozlar soni, VIP'lar, ularning umumiy xaridi va o'rtacha **LTV** |
+| 5 | Bo'limlar | Baza, Tahlil, Sodiqlik, Marketing, Reyting |
+| 6 | Qidiruv | Ism, telefon yoki email |
+| 7 | **Guruh** (Все группы) | Bronze, Silver, Gold, Platinum |
+| 8 | **Kanal** (Все каналы) | Faqat Telegram bot orqali kelganlar |
+| 9 | Saralash | Nomi, eng ko'p xarid yoki eng ko'p tashrif bo'yicha |
+| 10 | Mijoz | Xaridi, buyurtmalari, o'rtacha cheki va ballari |
+| 11 | Tugmalar | Ko'rish, tahrirlash, o'chirish |
+
+**LTV** — bitta mijoz siz bilan tanishganidan beri o'rtacha qancha pul ishlatgani.
+
+## Mijoz qo'shish
+
+![Yangi mijoz oynasi](../../../assets/mijozlar/yangi-mijoz.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **To'liq ism** (Полное имя) * | Majburiy |
+| 2 | **Telefon** (Номер телефона) | Telefon yoki email, kamida bittasi kerak. Telefon ma'qul: kassir shu bilan topadi |
+| 3 | **Tug'ilgan kun** (День рождения) | Tabriklash uchun |
+| 4 | **Guruh** (Группа клиента) | O'zingiz tanlaysiz |
+| 5 | **Teglar** (Теги) | Belgi: doimiy, korporativ va boshqa |
+| 6 | **Izohlar** (Заметки) | «Deraza yonidagi stolni yoqtiradi», «achchiq yemaydi» |
+
+Bitta telefon raqami bilan ikkita mijoz ochib bo'lmaydi.
+
+:::note[Guruh o'zi o'zgarmaydi]
+Mijoz ko'p xarid qilsa ham **Bronze** dan **Gold** ga o'zi o'tmaydi, siz o'zgartirasiz. Guruh chegirma ham bermaydi, u faqat ajratib ko'rish uchun. Yuqoridagi «VIP mijozlar» soniga Gold va Platinum kiradi.
+:::
+
+## Xaridi qanday hisoblanadi?
+
+Kassir buyurtmaga **mijozni biriktirsa**, xarid o'sha odamga yoziladi. Biriktirilmasa, sotuv hech kimga yozilmaydi.
+
+Kassada: buyurtma ochiq turganda **Mijoz biriktirish** (Прикрепить клиента) → telefon yoki ism bilan toping. Ro'yxatda bo'lmasa, shu yerning o'zida yangisini qo'shsa bo'ladi.
+
+:::tip[Butun bo'lim shunga bog'liq]
+Kassir mijozni biriktirmasa, ro'yxat, reyting va ballar bo'sh qoladi. Smena boshida eslatib qo'ying: «Doimiy mehmonlarning telefonini so'rang».
+:::
+
+## Mijoz kartasi
+
+**Ko'rish** (Просмотр) ni bosing.
+
+![Mijoz kartasi](../../../assets/mijozlar/karta.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Sarflagan puli | Hamma tashriflari bo'yicha |
+| 2 | Buyurtmalar | Necha marta buyurtma bergan |
+| 3 | **Buyurtmalar** (Заказы) | Qachon kelgan, nima yegan |
+| 4 | **Ball** (Баллы) | Nechta balli bor va qachon berilgan |
+| 5 | **Izohlar** (Заметки) | Siz yozgan eslatmalar |
+| 6 | **Tahrirlash** (Редактировать) | Ma'lumotini o'zgartirish |
+
+## Ball yig'ish dasturi
+
+**Sodiqlik** (Лояльность) bo'limi. Mijoz har xariddan bir foizini **ball** qilib oladi. 1 ball = 1 so'm.
+
+![Sodiqlik dasturi](../../../assets/mijozlar/sodiqlik.png)
+
+| № | Ekranda | Nima qilinadi |
+|---|---|---|
+| 1 | **Dasturni yoqish** (Включить программу) | Kassadagi sotuvlar uchun |
+| 2 | **Ball foizi** (Процент начисления) | Masalan, 3 |
+| 3 | Misol | Tizim o'zi hisoblab ko'rsatadi |
+| 4 | **Eslatma** | Hozircha faqat yig'iladi |
+
+Pastdagi **Saqlash** (Сохранить) ni bosishni unutmang.
+
+:::danger[Kassada ball bilan hali to'lab bo'lmaydi]
+Ballar hozircha faqat **yig'iladi**. Yoqsangiz, mijozga «keyingi safar ball bilan to'laysiz» deb va'da **bermang**. Va'da berib, kassada ishlamasa, mijoz xafa bo'ladi.
+:::
+
+Yana ikki narsani biling:
+- buyurtmaning bir qismi qaytarilsa ham, berilgan ball **ayrilmaydi**;
+- Telegram botdagi coin'lar **alohida**, ular [Telegram bot](../../boshqaruv/telegram-bot/#xabar-keshbek-va-promokod) da sozlanadi.
+
+## Tahlil va Reyting
+
+- **Tahlil** (Аналитика): guruhlar bo'yicha nechta mijoz, eng ko'p sarflaganlar va eng ko'p kelganlar.
+- **Reyting** (Рейтинг): tanlangan oy yoki davrda kim ko'p xarid qilgani, faqat shu filialda. Excel'ga chiqarsa bo'ladi.
+- **Marketing** (Маркетинг): SMS va xabar yuborish. Hozircha tayyor emas.
+
+## Excel'dan yuklash
+
+Daftar yoki eski dasturdagi ro'yxatni birdaniga kiritish mumkin.
+
+1. **Import** → **Shablonni yuklab olish** (Скачать шаблон).
+2. Shablonni to'ldiring: ism, email va telefon **uchalasi majburiy**.
+3. Faylni qaytarib yuklang. Xato qatorlar alohida ko'rsatiladi.
+
+:::caution[Emaili yo'q mijozlar yuklanmaydi]
+Ko'pchilikning emaili bo'lmaydi, import esa uni talab qiladi. Bunday mijozlarni **Qo'shish** bilan yoki kassada kiriting: u yerda telefonning o'zi yetadi.
+:::
+
+## Hayotiy misollar
+
+### 1. Doimiy mehmonni tanish
+
+1. Jasur akani qo'shing, izohga «Deraza yonidagi stol, achchiq yemaydi» deb yozing.
+2. Kassirga ayting: u kelganda buyurtmaga biriktirsin.
+
+**Natija:** administrator almashsa ham, Jasur akani hamma taniydi.
+
+### 2. Kimga sovg'a beramiz?
+
+Yil oxirida eng yaxshi 10 mehmonga sovg'a bermoqchisiz. **Reyting → Ixtiyoriy davr**, butun yil.
+
+**Natija:** taxminan emas, haqiqiy xarid bo'yicha 10 kishi va ularning telefoni.
+
+### 3. Kelmay qo'yganlar
+
+Jasur aka har hafta kelardi, keyin ko'rinmay qoldi.
+
+1. **Reyting** ni o'tgan oy uchun oching, keyin bu oy uchun.
+2. O'tgan oyda bor, bu oyda yo'q odamlarni belgilang.
+3. Kartasidagi **Buyurtmalar** (Заказы) dan oxirgi marta qachon kelganini ko'ring.
+
+**Natija:** qo'ng'iroq qilib, nega kelmayotganini so'raysiz. Balki o'tgan safar biror narsa yoqmagandir.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Mijoz ovqatlandi, xaridi 0 | Kassir buyurtmaga biriktirmagan. Yopilgan chekka keyin qo'shib bo'lmaydi |
+| «Bu telefon bazada bor» | U allaqachon qo'shilgan. Qidiruvga raqamini yozing |
+| «Birinchi» va «Oxirgi tashrif» bir xil sana | Hozircha ikkalasi ham ro'yxatga **qo'shilgan kunni** ko'rsatadi. Haqiqiy sanani kartadagi **Buyurtmalar** dan ko'ring |
+| Tug'ilgan kunida xabar boradimi? | Yo'q, o'zingiz qo'ng'iroq qilasiz |
+| [Bron](../bronlar/) qilgan mehmon shu yerda chiqadimi? | O'zi chiqmaydi, alohida qo'shing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Bronlar", ru: "Брони", izoh: "stolni oldindan band qilish", sahifa: "kundalik/bronlar" },
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "mijozning cheklari", sahifa: "kundalik/buyurtmalar" },
+]} />

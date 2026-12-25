@@ -28,6 +28,7 @@ export default defineConfig({
         // Bo'limsiz, tepada alohida havola bo'lib turadi (YonPanel.astro).
         { label: 'Boshlash', items: [{ autogenerate: { directory: 'boshlash' } }] },
         { label: 'Kundalik ish', items: [{ autogenerate: { directory: 'kundalik' } }] },
+        { label: 'Boshqaruv', items: [{ autogenerate: { directory: 'boshqaruv' } }] },
         // Yon paneldagi sarlavha: ichida faqat bo'limlar bo'lgan guruh (YonPanel.astro).
         {
           label: 'Tovarlar va omborlar',

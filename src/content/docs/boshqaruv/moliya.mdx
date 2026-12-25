@@ -1,0 +1,187 @@
+---
+title: Moliya (Финансы)
+description: Kassa smenalari, kirim-chiqim, qarzlar va pul qayerdaligi
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kechqurun kassir smenani topshirdi: 3 200 000 so'm naqd. Shu to'g'rimi? Sotuv 4 mln edi, lekin bir qismi karta, 150 000 ga suv olingan, ertalab kassada 200 000 bor edi. Miyada hisoblab bo'lmaydi. Bu bo'lim hisoblab turadi.
+
+## Bo'limlar
+
+Yuqorida 14 ta bo'lim bor. Kundalik ishga **uchtasi** yetadi: Smenalar, Kassa harakatlari va Qarzlar.
+
+| Bo'lim | Nima uchun |
+|---|---|
+| **Umumiy** (Обзор) | Bugungi tushum va xarajat |
+| **Smenalar** (Смены) | Har kassir smenasi: qancha sotdi, pul to'g'ri chiqdimi |
+| **Kassa harakatlari** (Кассовые операции) | Kassadan olingan va solingan pul |
+| **Qarzlar** (Долги) | Kim qancha qarz |
+| **Rahmat** | Rahmat orqali kelgan to'lovlar |
+| **Tranzaksiyalar** (Транзакции) | Hamma pul harakati bitta ro'yxatda |
+| **Hisoblar** (Счета) | Naqd va karta: jami va bugungi harakati |
+| **Hisobotlar** (Отчеты) | Bugungi sotuv, pul oqimi va filial holati |
+| **Fiskal cheklar** (Фискальные чеки) | Soliqqa yuborilgan cheklar |
+| **Ish haqi, Ish haqi to'lovlari** (Зарплата, Зарплатные выплаты) | [Oylik](../oylik/) sahifasida |
+| **Hisoblar rejasi** (План счетов) | Buxgalter uchun |
+| Yetkazib beruvchilar, To'lovlar (Поставщики, Оплаты) | Hozircha tayyor emas. Firmaga qarzni [Yetkazib beruvchilar](../../omborlar/yetkazib-beruvchilar/) dan ko'ring |
+
+## Umumiy ko'rinish
+
+![Moliya, umumiy](../../../assets/moliya/umumiy.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Bo'limlar | Yuqoridagi jadval |
+| 2 | **Pul chiqarish** (Изъятие) | Xarajatni yozish |
+| 3 | **Pul kiritish** (Внесение) | Boshqa kirimni yozish |
+| 4 | **Hisob qo'shish** (Добавить счет) | Hozircha ishlamaydi: oyna ochiladi, lekin hisob saqlanmaydi |
+| 5 | **Umumiy balans** (Общий баланс) | Boshidan beri qabul qilingan hamma to'lov |
+| 6 | **Naqd balans** (Остаток наличных) | Boshidan beri naqd to'lovlar |
+| 7 | **Bugungi daromad** (Выручка за сегодня) | Bugungi to'lovlar, qaytarilgani ayrilgan |
+| 8 | **Bugungi xarajatlar** (Расходы за сегодня) | Bugun yozilgan xarajatlar |
+| 9 | **Daromadga kirmagan** (Не входит в выручку) | Chegirma, bekor qilingan, qaytarilgan |
+| 10 | **Hisoblar** (Счета) | Naqd va karta alohida |
+
+:::caution[«Naqd balans» kassadagi pul emas]
+Bu **ishni boshlagandan beri** kelgan hamma naqd pul yig'indisi. Kassada hozir qancha borligini **Smenalar** dagi «Kutilgan naqd pul»dan ko'ring.
+:::
+
+## Kassa smenasi
+
+**Smena** — kassir ishni boshlagandan topshirgungacha bo'lgan vaqt. Odatda uni kassirning o'zi kassada ochib yopadi.
+
+![Yopilgan smena](../../../assets/moliya/smena.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Yangi smena boshlash** (Открыть смену) | Shu yerdan ochish. Kassir kassada ocholmasa kerak bo'ladi |
+| 2 | Holati | Yopilgan, puli mos |
+| 3 | **Hisob kuni** (Учетный день) | Tushum qaysi kunga yozilishi. Yarim tundan keyin yopilsa ham, ochilgan kunida qoladi |
+| 4 | Vaqti | Ochilgan, yopilgan va davomiyligi |
+| 5 | **Farq** (Расхождение) | **Eng muhim joyi.** 0 bo'lsa «Aniq» |
+| 6 | **Z-hisobot** (Z-отчет) | Smenaning to'liq hisobi |
+
+### X va Z hisobot
+
+- **X-hisobot** — smena **davomida** qarash. Smena yopilmaydi, istagancha oling.
+- **Z-hisobot** — smena **yopilganda** chiqadigan yakuniy hisob.
+
+![Z-hisobot](../../../assets/moliya/z-hisobot.png)
+
+| № | Qator | Nima |
+|---|---|---|
+| 1 | Sarlavha | Qaysi smena, kassir, vaqti |
+| 2 | **Savdo xulosasi** (Сводка продаж) | Cheklar soni, o'rtacha chek, tushum |
+| 3 | **Daromadga kirmagan** (Не входит в выручку) | Chegirma, bekor qilingan, qaytarilgan |
+| 4 | **To'lov turlari** (Платежи по типам) | Naqd, karta, qarz alohida |
+| 5 | **Kassa hisob-kitobi** (Сверка кассы) | Naqd pul qancha bo'lishi kerak edi |
+| 6 | Tugmalar | Chop etish va yuklab olish |
+
+### Kassada qancha bo'lishi kerak?
+
+Tizim shunday hisoblaydi:
+
+| | So'm |
+|---|---|
+| Ertalab kassada bor edi | 200 000 |
+| + Naqd sotuv | 3 100 000 |
+| + Naqd qaytarilgan qarz | 100 000 |
+| + Kassaga solingan | 0 |
+| − Kassadan olingan (suv) | 150 000 |
+| − Naqd qaytarilgan cheklar | 50 000 |
+| **= Bo'lishi kerak** | **3 200 000** |
+
+Kassir pulni sanab, haqiqiy sonni yozadi. 3 160 000 chiqsa, farq **−40 000**, ya'ni kamomad.
+
+## Kirim va chiqim
+
+Pulni ikki joyda yozish mumkin, **ular bir xil emas**:
+
+| | Kassada | Moliya bo'limida |
+|---|---|---|
+| Tugma | **Kirim / Chiqim** (Внесение / изъятие) | **Pul kiritish, Pul chiqarish** |
+| Nima uchun | Kassa **yashigidan** olingan pul | Yashikka tegishli bo'lmagan xarajat: ijara, svet, bankdan to'lov |
+| Smenadagi «bo'lishi kerak» o'zgaradimi? | **Ha** | **Yo'q** |
+
+:::danger[Kassadan olgan bo'lsangiz, kassada yozing]
+Kassir yashikdan 150 000 olib suv sotib oldi, siz esa buni Moliya bo'limida yozdingiz. Kechqurun smenada **150 000 kamomad** chiqadi, garchi hech kim o'g'irlamagan bo'lsa ham.
+:::
+
+### Xarajat yozish
+
+**Pul chiqarish** (Изъятие):
+
+![Pul chiqarish oynasi](../../../assets/moliya/chiqim.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Hisob** (Счет) * | Naqd yoki karta |
+| 2 | **Miqdor** (Сумма) * | Necha so'm |
+| 3 | **Kategoriya** (Категория) * | Ijara, kommunal, iste'mol mollari. O'zingiznikini qo'shsa ham bo'ladi |
+| 4 | **Izoh** (Описание) | «Dekabr ijarasi» |
+
+### Kassadagi harakatlar
+
+![Kassa harakatlari](../../../assets/moliya/kassa-harakatlari.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Davr | Bugun, kecha, hafta, oy |
+| 2 | Filtrlar | Kirim yoki chiqim, turi, xodimi |
+| 3 | **Jami kirim** (Итого внесений) | Kassaga solingan |
+| 4 | **Jami chiqim** (Итого изъятий) | Kassadan olingan |
+
+Pastdagi jadvalda kim, qachon va nima uchun olgani turadi.
+
+## Qarzlar
+
+Doimiy mehmon «ertaga beraman» dedi. Kassir to'lov turida **Qarzga** (В долг) ni tanlaydi va kimligini ko'rsatadi. Shundan keyin u **Qarzlar** da chiqadi.
+
+Pul qaytganda **Qaytarishni qabul qilish** (Принять возврат) ni bosing: summasi, naqd yoki karta, kim qabul qilgani. Bir qismini ham olsa bo'ladi. Xodimning qarzini **oyligidan ushlash** ham mumkin.
+
+Qaytgan qarz **yangi savdo emas**: tushum qarz berilgan kuni yozilgan. Shuning uchun u kunlik tushumni oshirmaydi.
+
+## Hayotiy misollar
+
+### 1. Kamomad yoki xato?
+
+Smenada −150 000. Kassirni ayblashdan oldin:
+
+1. **Z-hisobot** ni oching, to'lov turlarini terminal cheki bilan solishtiring.
+2. **Kassa harakatlari** da shu kuni yozilmagan chiqim bormi, so'rang.
+
+**Natija:** ko'pincha javob oddiy: karta to'lovi naqd deb urilgan yoki suv puli yozilmagan.
+
+### 2. Inkassatsiya
+
+Kassada 5 mln yig'ildi, 4 mln ni seyfga oldingiz. Kassir kassada **Chiqim** yozadi, turi: **Inkassatsiya**.
+
+**Natija:** smenada kamomad chiqmaydi. Bu xarajat ham emas, pul shunchaki joyini o'zgartirdi.
+
+### 3. Oy oxirida qancha qoldi?
+
+**Bugungi daromad** yetmaydi, butun oy kerak. **Tranzaksiyalar** da oyni tanlab, tepadagi **Excel** ni bosing. Bu tugma qaysi bo'limda bosilsa ham tranzaksiyalarni chiqaradi. Sof foydani esa [Hisobotlar](../hisobotlar/#foyda-va-zarar) dan ko'ring.
+
+**Natija:** masalliq, ijara va oylik ayrilgan tayyor son chiqadi, o'zingiz hisoblamaysiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Ochiq smena yo'q» | Kassir smena ochmagan. Smenasiz to'lov olib bo'lmaydi |
+| Smena kecha yopilmay qolgan | Pulni sanab, yoping. Tushum ochilgan kuniga yoziladi |
+| Umumiy tushum naqddan ko'p | Karta va qarzlar ham kiradi |
+| Xarajatni xato yozdim | Yozilgan xarajatni bu yerda o'chirib bo'lmaydi. Shuning uchun tasdiqlashdan oldin summani qayta o'qing |
+| Fiskal chek ketmabdi | **Fiskal cheklar** da holatini ko'ring, keyin Biznexga murojaat qiling |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Oylik", ru: "Зарплата", izoh: "xodimlar ish haqi", sahifa: "boshqaruv/oylik" },
+  { nomi: "Xodimlar", ru: "Сотрудники", izoh: "kim nima qilgani", sahifa: "boshqaruv/xodimlar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "firmaga qarz va to'lov", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Dashboard", ru: "Дашборд", izoh: "bugungi savdo", sahifa: "kundalik/dashboard" },
+]} />

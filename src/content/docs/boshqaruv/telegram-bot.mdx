@@ -1,0 +1,137 @@
+---
+title: Telegram bot
+description: Mijoz o'z botingizdan menyuni ko'radi va yetkazib berishga buyurtma beradi
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Mijozlar qo'ng'iroq qiladi: «Menyuda nima bor? Qancha turadi?». Telefon band, manzil noto'g'ri yozilgan. O'z botingiz bo'lsa, mijoz menyuni o'zi ko'radi, o'zi buyurtma beradi. Komissiya ham yo'q.
+
+**Integratsiyalar → Telegram Bot** (Интеграции → Telegram Bot). Bot bitta, hamma filial uchun: filialni mijoz botda tanlaydi.
+
+## Botni ulash
+
+![Telegram bot, ulanish](../../../assets/telegram-bot/ulanish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **BotFather tokeni** (Токен BotFather) | Botning kaliti |
+| 2 | **Ulash** (Подключить) | Tokenni tekshirib, ulaydi |
+| 3 | **SMS bilan tasdiqlash** (Подтверждение по SMS) | Mijoz raqamini SMS kodi bilan tasdiqlaydi. Har SMS pullik, odatda shart emas |
+| 4 | **To'lov turlari** (Способы оплаты) | Naqd yoki onlayn |
+
+Qadamlar:
+
+1. Telegramda **@BotFather** ni oching, `/newbot` deb yozing.
+2. Botga nom bering, masalan «Azizbek Milliy Taomlar».
+3. U bergan uzun kodni (token) nusxalab, shu yerga qo'ying va **Ulash** ni bosing.
+4. Botingizga `/start` yozib ko'ring. Javob bersa, tayyor.
+
+:::danger[Tokenni hech kimga bermang]
+Token kimda bo'lsa, bot o'shaniki. Guruhga tashlamang, rasmga olib yubormang.
+:::
+
+### Buyurtma xabari kimga boradi?
+
+Ulangandan keyin **Bot admini** (Админ бота) maydoni chiqadi. Menejerning `@username` ini yozing. Shundan keyin menejer botni ochib, **Start** bosishi **shart**, aks holda xabar bormaydi.
+
+Butun jamoa ko'rsin desangiz, botni ishchi guruhga qo'shing va bot admini guruhda `/bind` deb yozsin.
+
+### Onlayn to'lov
+
+**Onlayn (Rahmat)** yoqilsa, mijoz oldindan to'laydi. Filialga Rahmat kaliti kiritilgan bo'lishi kerak. Pul to'langan buyurtma bekor bo'lsa, pul o'zi qaytadimi yoki siz qaytarasizmi, shu yerda tanlanadi.
+
+## Mijoz ko'radigan do'kon
+
+**Mini App** — bot ichida ochiladigan menyu.
+
+![Mini App](../../../assets/telegram-bot/mini-app.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Havola va QR** (Ссылка и QR) | Bot havolasi. Stolga, qadoqqa va Instagramga qo'ying |
+| 2 | **Bannerlar** (Баннеры) | Menyu tepasidagi reklama rasmi, 1050×500 |
+| 3 | **Aksiyalar** (Акции) | E'lonlar: sarlavha, rasm, muddati |
+
+:::caution[Mijozga bot havolasini bering]
+Rasmdagi «Mini App havolasi» faqat o'zingiz tekshirishingiz uchun. Mijoz undan kirsa, ro'yxatdan o'tmagan bo'lib qoladi.
+:::
+
+### Botdagi menyu va narx
+
+![Botdagi menyu](../../../assets/telegram-bot/menyu.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Foiz | Narxga ustama. 0 — zaldagi narx, 10 — 10% qimmatroq |
+| 2 | Ko'z belgisi | Taomni botda yashirish |
+
+Yangi taom botga **o'zi tushadi**. Botda kerak bo'lmasa, yashirib qo'ying.
+
+Pastroqda **Ommaviy profil** (Публичный профиль) bor: restoran haqida, telefon, Instagram va do'kon rangi.
+
+Yetkazish narxi va eng kam buyurtma summasi [Sozlamalar → Yetkazib berish](../sozlamalar/#yetkazib-berish) (Настройки → Доставка) da yoziladi.
+
+## Sharhlar
+
+**Fikrlar** (Отзывы) da mijozlar bahosi turadi. **Javob berilmagan** (Без ответа) ni tanlab, har kuni javob yozing: javobingiz mijozga botda ko'rinadi.
+
+## Xabar, keshbek va promokod
+
+![Xabarlar va keshbek](../../../assets/telegram-bot/xabarlar.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Ommaviy xabar** (Рассылка) | Botga kirgan **hamma** mijozga bitta xabar |
+| 2 | **Yuborish** (Отправить) | Navbat bilan ketadi |
+| 3 | **Coin to'plash** (Начисление коинов) | Har buyurtmadan mijozga keshbek. 1 coin = 1 so'm |
+| 4 | **Coin bilan to'lash** (Оплата коинами) | Buyurtmaning qancha qismini coin bilan to'lash mumkin. Hammasini emas |
+
+:::danger[Yuborilgan xabar qaytmaydi]
+**To'xtatish** faqat hali ketmaganlarini to'xtatadi. Yuborishdan oldin narx va sanani qayta o'qing.
+:::
+
+Rasmli xabar yubormoqchi bo'lsangiz, uni bot adminining Telegramidan botning o'ziga yuboring. Bot «Hammaga yuborish»ni so'raydi.
+
+Pastroqda **Promokodlar** (Промокоды): kod, chegirma, muddat, necha marta ishlatilishi. Chegirma taomlarga tegishli, yetkazib berishga emas.
+
+## Hayotiy misollar
+
+### 1. Qadoqdagi QR
+
+Somsaxona har qadoqqa QR yopishtirdi: «Keyingi buyurtma botda, 5% keshbek». Coin to'plashga 5% yozildi.
+
+**Natija:** 60 000 lik buyurtmadan mijozga 3 000 coin tushadi. Keyingi safar u ilovaga emas, sizga keladi.
+
+### 2. Sust seshanba
+
+Seshanba kunlari savdo kam. Soat 11:00 da xabar: «Bugun manti 20% arzon, kod: SESHANBA». Promokodga 20% va bugungi muddat qo'yilgan.
+
+**Natija:** ertasiga kod ishlamaydi, o'chirishni eslab yurmaysiz.
+
+### 3. Buyurtma keldi, hech kim ko'rmadi
+
+Menejer admin qilib yozilgan, lekin botda **Start** bosmagan. Xabar bormagan.
+
+**Natija:** menejer botga kirib Start bosadi, qo'shimcha qilib ishchi guruh ham ulanadi. Endi xabarni bir necha kishi ko'radi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Token qabul qilinmayapti | To'liq nusxalanganini tekshiring yoki BotFatherdan yangisini oling |
+| Onlayn to'lov ko'rinmayapti | Filialga Rahmat kaliti kiritilmagan |
+| Mijoz qachon tayyor bo'lishini biladimi? | Buyurtma holati o'zgarsa, bot unga o'zi yozadi |
+| Keshbekni o'zgartirsam, eskisi nima bo'ladi? | To'plangan coin qoladi. Yangi qoida yangi buyurtmalarga |
+| [Mijozlar](../../kundalik/mijozlar/) dagi sodiqlik dasturi shu emasmi? | Yo'q, u alohida. Botda faqat shu yerdagi qoida ishlaydi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Integratsiyalar", ru: "Интеграции", izoh: "Uzum Tezkor va Yandex Eats", sahifa: "boshqaruv/integratsiyalar" },
+  { nomi: "Mijozlar", ru: "Клиенты", izoh: "mijozlar ro'yxati", sahifa: "kundalik/mijozlar" },
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "botdan kelgan buyurtmalar ham shu yerda", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Sozlamalar", ru: "Настройки", izoh: "yetkazish narxi", sahifa: "boshqaruv/sozlamalar" },
+]} />

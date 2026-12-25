@@ -1,0 +1,179 @@
+---
+title: Sozlamalar (Настройки)
+description: To'lov turlari, xizmat rejimi, yetkazish narxi va kassa qoidalari
+sidebar:
+  order: 7
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kassada «Payme» tugmasi turibdi, sizda esa Payme yo'q. Kassir adashib bosadi, kechqurun hisob chiqmaydi. Bunday narsalar shu yerda bir marta to'g'rilanadi.
+
+Sozlamalar tepada tanlangan **filial** uchun ishlaydi. O'zgartirgach, **Saqlash** ni bosing.
+
+## Bo'limlar
+
+![Sozlamalar](../../../assets/sozlamalar/umumiy.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Ishga tayyorlik** (Готовность к запуску) | [Filialni ishga tushirish](../../boshlash/ishni-boshlash/) ro'yxati |
+| 2 | Bo'limlar | Pastdagi jadval |
+| 3 | **Barchasini saqlash** (Сохранить все) | Shu bo'limdagi o'zgarishlarni saqlaydi |
+| 4 | **Ish vaqtlari** (Рабочие часы) | Hafta kunlari bo'yicha. Hozircha ma'lumot uchun |
+| 5 | Soatlar | Ochilish va yopilish. Yarim tundan o'tsa ham bo'ladi |
+| 6 | **Barchaga nusxalash** (Применить ко всем) | Shu kun vaqtini hamma kunga qo'yadi |
+
+| Bo'lim | Nima uchun | Kerakligi |
+|---|---|---|
+| **Profil** (Профиль) | Ismingiz, telefon, manzil | Bir marta |
+| **Umumiy** (Общие) | Hisob kuni, kassa qoidalari, valyuta | **Muhim** |
+| **To'lov** (Оплата) | Kassadagi to'lov tugmalari | **Muhim** |
+| **Buyurtmalar** (Заказы) | Restoran yoki fastfood | **Muhim** |
+| **Yetkazib berish** (Доставка) | Narxi va eng kam buyurtma | Yetkazsangiz |
+| **Chop etish** (Печать) | Chekdagi logotip | Bir marta |
+| **Mablag' manbalari** (Источники средств) | Mol qaysi puldan olingani: kassa, karta | Xohlasangiz |
+| **Xarajat kategoriyalari** (Категории расходов) | Ijara, svet, gaz. [Moliya](../moliya/#xarajat-yozish) da tanlanadi | Bir marta |
+| **Dinamik taom** (Динамическое блюдо) | Menyuda yo'q, kassir joyida tuzgan taomning soliq kodi va sexi. Faqat brauzerdagi kassada bor | Kamdan-kam |
+| **Hisob** (Аккаунт) | Kassa qulfi va bekor qilish | **Muhim** |
+| **Yordam** (Помощь) | Biznex telefoni | Kerak bo'lganda |
+
+## Ba'zi tugmalar hozircha ishlamaydi
+
+:::caution[Yoqsangiz ham kassada hech narsa o'zgarmaydi]
+Bular saqlanadi, lekin kassa ularga qaramaydi:
+
+| Bo'lim | Sozlama |
+|---|---|
+| Umumiy | Ish vaqtlari, sana va vaqt formati |
+| To'lov | Tepadagi uchta katta tugma: Naqd, Karta, Onlayn |
+| Buyurtmalar | Raqam prefiksi, avtomatik tasdiqlash |
+| Chop etish | Avtomatik chek, oshxona tiketi |
+| Hisob | Qaytarish uchun PIN, menejer tasdiqlashi |
+
+Qaytarish va chegirmani cheklash uchun [xodim huquqlaridan](../xodimlar/#kimga-nima-ruxsat) foydalaning, u ishlaydi.
+:::
+
+## Kassa qoidalari
+
+**Umumiy** (Общие) bo'limida, pastroqda.
+
+![Hisob kuni va kassa](../../../assets/sozlamalar/hisob-kuni.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Hisob kuni** (Учетный день) | Tungi savdo qaysi kunga yozilishi. Soat 02:00 gacha ishlasangiz, oxirini 03:00 qiling |
+| 2 | **Ogohlantirish chegarasi** (Порог предупреждения) | Kassada shundan ko'p naqd yig'ilsa, kassirga eslatadi. 0 bo'lsa, o'chiq |
+| 3 | **Smena oxirida qolgan naqd** (Наличные в конце смены) | Kassada qoldirilgan qaytim pulini keyingi smenaga taklif qiladi |
+
+Undan pastda yana to'rttasi bor:
+
+| Sozlama | Yoqilsa |
+|---|---|
+| **Bir vaqtda bir nechta kassa** (Несколько касс) | Har kassir o'z smenasini ochadi. O'chirilsa, filialda bitta smena |
+| **Qisman qaytarishda xizmat haqi** (Сервисный сбор при возврате) | Bitta taom qaytsa, uning xizmat haqi ham qaytadi |
+| **Omborda qolmaganini sotmaslik** (Не продавать при нулевом остатке) | Qoldig'i 0 bo'lgan tovar kassada sotilmaydi. Omborni aniq yuritmasangiz, **yoqmang**: bor narsani ham sotolmay qolasiz |
+| **Stop-listdagi taomni taqiqlash** (Запрещать продавать блюда из стоп-листа) | Tugagan taomni faqat huquqi bor xodim sotadi. O'chiq bo'lsa, kassir ogohlantirish ko'radi, lekin sotaveradi |
+
+## To'lov turlari
+
+![To'lov turlari](../../../assets/sozlamalar/tolov.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Katta tugmalar | Hozircha ishlamaydi, tegmang |
+| 2 | **To'lov turlari** (Способы оплаты) | **Kassadagi tugmalar shu ro'yxatdan chiqadi** |
+| 3 | **Qo'shish** (Добавить) | O'zingizning tugmangiz, masalan «Uzum terminal» |
+| 4 | Yoqish | O'chirsangiz, kassada ko'rinmaydi |
+| 5 | Qalam | Tahrirlash. **Tizim** (Системный) turlarining nomi o'zgarmaydi |
+
+Yangi tur qo'shganda **Qanday hisoblanadi** (Как учитывается) so'raladi. Terminal bo'lsa, **Karta** ni tanlang: hisobotda karta puliga qo'shiladi.
+
+## Xizmat rejimi
+
+Butun kassaning ishlash tartibini belgilaydi.
+
+![Xizmat rejimi](../../../assets/sozlamalar/buyurtma.png)
+
+| № | Rejim | Qanday ishlaydi | Kimga |
+|---|---|---|---|
+| 1 | **Restoran** (Ресторан) | Avval ovqat, keyin to'lov | Oshxona, choyxona, kafe |
+| 2 | **Fastfood** (Фастфуд) | Avval to'lov, keyin tayyorlanadi, navbat raqami bilan | Lavash, burger |
+| 3 | **Bistro** (Бистро) | Ovqat tayyor turibdi. To'lov bilan savdo tugaydi, oshxona cheki chiqmaydi | Somsaxona, nonvoyxona, kulinariya |
+| 4 | **Raqam prefiksi** (Префикс) | Hozircha ishlamaydi | |
+
+:::danger[Ish vaqtida almashtirmang]
+Avval smenani yoping va kassa dasturini yangilang, keyin rejimni o'zgartiring.
+:::
+
+Pastroqda **O'chirish sabablari** (Причины удаления) bor. Oshxonaga ketgan taom o'chirilganda kassir shulardan birini tanlaydi. **Ombordan yechish** (Списывать) belgilangan bo'lsa, masalliq ombordan o'zi ayriladi:
+
+| Sabab | Ombordan yechish |
+|---|---|
+| Taom tushib ketdi | Ha, masalliq ketgan |
+| Mehmon fikridan qaytdi, hali pishmagan | Yo'q |
+
+## Yetkazib berish
+
+![Yetkazib berish](../../../assets/sozlamalar/yetkazish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Miqdor birligi** (Единица количества) | Dona yoki kilo. Kabobni kiloga sotsangiz, kilogramm |
+| 2 | **Minimal summa** (Минимальная сумма заказа) | Bundan kam buyurtma olinmaydi |
+| 3 | **Minimal porsiya** (Минимальное количество порций) | Summa bilan **birga** tekshiriladi |
+| 4 | **Yetkazish narxi** (Стоимость доставки) | Har buyurtmaga qo'shiladi |
+
+Pastda **bepul yetkazish chegarasi** va mijoz o'qiydigan matn bor: «Chilonzor bo'ylab, 40–60 daqiqa». Uzum va Yandex o'z narxini o'zi hisoblaydi, bu yerdagisi ularga tegishli emas.
+
+## Kassa xavfsizligi
+
+**Hisob** (Аккаунт) bo'limi.
+
+![Xavfsizlik](../../../assets/sozlamalar/xavfsizlik.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Qaytarish uchun PIN** (ПИН-код для возврата) | Hozircha ishlamaydi |
+| 2 | **Menejer tasdiqlashi** (Подтверждение менеджера) | Hozircha ishlamaydi |
+| 3 | **Sessiya vaqti** (Тайм-аут сессии) | Kassaga shuncha daqiqa tegilmasa, qulflanadi va PIN so'raydi |
+| 4 | **Oshxona taomini bekor qilish** (Отмена блюда) | [Oshxona](../../kundalik/oshxona/#bekor-qilish-qanday-ishlaydi) dagi sozlamaning o'zi |
+
+## Hayotiy misollar
+
+### 1. Birinchi kun
+
+Yangi somsaxona. Egasi 5 daqiqada: rejimni **Bistro** qiladi, Payme va Click ni o'chiradi, logotip yuklaydi, hisob kuni oxirini 23:00 qoldiradi.
+
+**Natija:** kassirda faqat kerakli tugmalar. To'lov bilan savdo tugaydi.
+
+### 2. Tungi choyxona
+
+Soat 02:00 gacha ishlaydi. Hisob kuni oxiri 23:00 turgani uchun yarim tundan keyin ochilgan smena ertangi kunga yozilyapti. Oxirini 03:00 qilasiz.
+
+**Natija:** tungi tushum o'z kunida turadi. Eski smenalar o'zgarmaydi.
+
+### 3. Ochiq qolgan kassa
+
+Kassir choyga chiqdi, ofitsiant uning nomidan chegirma urib yubordi. **Sessiya vaqti** ni 5 dan 2 daqiqaga tushirasiz.
+
+**Natija:** kassa tez qulflanadi, har kim o'z PIN'i bilan kiradi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| O'zgartirdim, kassada ko'rinmayapti | Saqlash bosilganmi? Keyin kassa va server dasturini qayta oching |
+| Kartani o'chirdim, kassada turibdi | Tepadagi katta tugmani emas, pastdagi ro'yxatdagini o'chiring |
+| Xizmat haqi qayerda? | [Stollar](../../kundalik/stollar/) bo'limida |
+| Uzum va Telegram qayerda? | [Integratsiyalar](../integratsiyalar/) da |
+| Chekda so'm belgisi buzilib chiqyapti | Umumiy → **Chekda pul birligini ko'rsatish** (Показывать валюту в чеке) ni o'chiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Xodimlar", ru: "Сотрудники", izoh: "kimga nima ruxsat", sahifa: "boshqaruv/xodimlar" },
+  { nomi: "Hisob sozlamalari", ru: "Настройки учета", izoh: "ombor sozlamalari", sahifa: "omborlar/hisob-sozlamalari" },
+  { nomi: "Oshxona", ru: "Кухня", izoh: "printerlar va sexlar", sahifa: "kundalik/oshxona" },
+  { nomi: "Moliya", ru: "Финансы", izoh: "smena va xarajatlar", sahifa: "boshqaruv/moliya" },
+]} />

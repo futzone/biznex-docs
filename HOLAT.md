@@ -15,12 +15,14 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Oshxona | Кухня | tasdiqlangan |
 | Stollar | Столы | tasdiqlangan |
 | Bronlar | Брони | tasdiqlangan |
-| Mijozlar | Клиенты | kutilmoqda |
-| Xodimlar | Сотрудники | kutilmoqda |
-| Moliya | Финансы | kutilmoqda |
-| Hisobotlar | Отчеты | kutilmoqda |
-| Integratsiyalar | Интеграции | kutilmoqda |
-| Sozlamalar | Настройки | kutilmoqda |
+| Mijozlar | Клиенты | tasdiqlangan |
+| Xodimlar | Сотрудники | tasdiqlangan |
+| Moliya | Финансы | tasdiqlangan |
+| Oylik | Финансы → Зарплата | tasdiqlangan |
+| Hisobotlar | Отчеты | tasdiqlangan |
+| Integratsiyalar | Интеграции | tasdiqlangan |
+| Telegram bot | Интеграции → Telegram Bot | tasdiqlangan |
+| Sozlamalar | Настройки | tasdiqlangan |
 
 ## Ma'lumotnomalar (Справочники)
 

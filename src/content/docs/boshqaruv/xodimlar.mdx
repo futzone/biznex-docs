@@ -1,0 +1,169 @@
+---
+title: Xodimlar (Сотрудники)
+description: Xodim qo'shish, PIN-kod, kimga nima ruxsat va kim nima qilganini ko'rish
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kassada 40 000 so'm kam chiqdi. Uch kassir ham bitta PIN bilan ishlaydi, hammasi «men emasman» deydi. Har kimning **o'z PIN'i** bo'lganda, javobni bir daqiqada topardingiz.
+
+## Sahifa ko'rinishi
+
+![Xodimlar ro'yxati](../../../assets/xodimlar/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Xodim qo'shish** (Добавить сотрудника) | Yangi xodim |
+| 2 | **Rollar va huquqlar** (Роли и права) | Kimga nima ruxsat berilgan |
+| 3 | **Xavfsizlik sozlamalari** (Настройки безопасности) | [Hozircha ishlamaydi](#xavfsizlik-sozlamalari) |
+| 4 | **Audit jurnali** (Журнал аудита) | Kim, qachon, nima qilgani |
+| 5 | **Smenalar va davomat** (Смены и посещаемость) | Kim nechada keldi va ketdi |
+| 6 | Qidiruv | Xodim ismi |
+| 7 | **⋮** | Xodim bilan bajariladigan amallar |
+
+## Xodim qo'shish
+
+**Lavozim** va **rol** ikki xil narsa:
+- **Lavozim** (Должность) — ishda kim: kassir, oshpaz, tozalovchi;
+- **Rol** (Роль) — dasturda nima qila olishi.
+
+![Shaxsiy ma'lumotlar va lavozim](../../../assets/xodimlar/forma-1.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Ism va familiya** (Имя и фамилия) * | Familiyasiz ham bo'ladi |
+| 2 | **Telefon** (Телефон) | Bog'lanish uchun |
+| 3 | **Lavozim** (Должность) * | Kassir, ofitsiant, oshpaz va boshqa |
+| 4 | **Rol** (Роль) | Tanlamasangiz, lavozimiga mos rol o'zi beriladi |
+
+Pastga tushing:
+
+![Oylik, PIN-kod va parol](../../../assets/xodimlar/forma-2.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Oklad** (Оклад) | O'zgarmas ish haqi, yonida kunlik, haftalik yoki oylik ekani |
+| 2 | **Foiz** (Процент) | Sotuvidan foiz. Masalan, ofitsiantga 5 |
+| 3 | **Har buyurtmadan bonus** (Бонус за заказ) | Har chek uchun aniq summa |
+| 4 | **PIN-kod** * | 4–6 raqam, kassaga shu bilan kiradi |
+| 5 | **Yaratish** (Сгенерировать) | Tasodifiy PIN |
+| 6 | **Parol** (Пароль) | Faqat kompyuterdan kirishi kerak bo'lganlarga |
+
+**Qo'shish** (Добавить) ni bosing va PIN'ni xodimning o'ziga ayting.
+
+:::caution[Parolni shu yerning o'zida bering]
+Menejer yoki buxgalter boshqaruv panelidan foydalansa, **email va parolni xodimni qo'shayotganda** yozing. Keyin tahrirlab yozilgan parol ishlamaydi: tizim xato bermaydi, lekin xodim kira olmaydi.
+:::
+
+## Xodim bilan amallar
+
+Qator oxiridagi **⋮**:
+
+| Amal | Qachon |
+|---|---|
+| **Rolni o'zgartirish** (Изменить роль) | Ofitsiant kassir bo'ldi |
+| **Baholash** (Оценить) | Ishiga yulduzcha qo'yish |
+| **Faoliyat tarixi** (История активности) | Faqat shu xodim nima qilgani |
+| **PIN-kodni tiklash** (Сбросить ПИН-код) | Unutdi yoki boshqalar bilib qoldi |
+| **Faolsizlantirish** (Деактивировать) | Ishdan ketdi yoki ta'tilda. Kassaga kira olmaydi, tarixi qoladi |
+| **Xodimni o'chirish** (Удалить) | Xato qo'shilgan. Qaytarib bo'lmaydi |
+
+:::tip[Ishdan ketgan odam]
+O'chirmang, **faolsizlantiring**, va ketgan **kuniyoq**. Eski PIN bilan kassaga kirib qolish mumkin bo'lmasin.
+:::
+
+## Kimga nima ruxsat?
+
+![Kassir roli huquqlari](../../../assets/xodimlar/rollar.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Eslatma | Huquqlar bu yerda faqat **ko'rinadi**. O'zgartirish **Head Office** da, uni egasi ochadi |
+| 2 | Rol | Nechta huquqi borligi: kassirda 108 tadan 17 tasi |
+| 3 | Tanlangan rol | O'ngda uning hamma huquqi |
+| 4 | Yoqilgan | Menyuni ko'ra oladi |
+| 5 | O'chirilgan | Yangi taom qo'sha olmaydi |
+
+Har huquq ostida u nimani ochishi yozilgan. Xodim «menda bu tugma yo'q» desa, avval shu yerga qarang.
+
+## Kim nima qilgan?
+
+**Audit jurnali** (Журнал аудита) hamma muhim ishni yozib boradi. Uni o'chirib yoki tuzatib bo'lmaydi.
+
+![Audit jurnali](../../../assets/xodimlar/audit.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Qidiruv | Xodim, amal yoki taom nomi. Yonida **Filtrlar** (Фильтры) ham bor |
+| 2 | **Amal** (Действие) | Nima qilindi |
+| 3 | Kim | Xodim va uning lavozimi |
+| 4 | **Tafsilot** (Детали) | Rasmda: smena yopildi, kutilgan pul, haqiqiysi va farqi |
+
+:::note[Bitta istisno]
+Ombor hujjatini ochib, **saqlamay** chiqsangiz ham jurnalda «Ombor hujjati: yaratildi» yozuvi qolishi mumkin. Hujjat haqiqatan borligini ombor bo'limidan tekshiring.
+:::
+
+## Davomat
+
+![Smenalar va davomat](../../../assets/xodimlar/davomat.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Smena qo'shish** (Добавить смену) | Kim, qaysi kuni, soat nechadan nechagacha |
+| 2 | Bo'lim | Oshxona, zal, boshqaruv |
+| 3 | Davr | Bugun, kecha, hafta, oy |
+| 4 | **Kelish** (Приход) | Xodim kelganda belgilanadi |
+| 5 | **Ketish** (Уход) | Ketganda belgilanadi |
+| 6 | **Jami soat** (Всего часов) | O'zi hisoblanadi |
+
+Kelish-ketishni **menejer shu yerda** belgilaydi. Bu kassa smenasi emas: kassani kassir o'zi ochib yopadi, u [Moliya](../moliya/#kassa-smenasi) bo'limida.
+
+## Xavfsizlik sozlamalari
+
+:::danger[Bu sahifaga ishonmang]
+**Xavfsizlik sozlamalari** (Настройки безопасности) hozircha faqat **namuna**. U yerdagi «Telegram ulangan» yozuvi ham, Alisher va Lola haqidagi ogohlantirishlar ham haqiqiy emas. Belgilarni yoqsangiz ham, xabar **kelmaydi**.
+:::
+
+Qaytarish va o'chirilgan taomlarni **Audit jurnali** dan yoki [Buyurtmalar](../../kundalik/buyurtmalar/) da «Bekor qilindi» filtri bilan ko'ring.
+
+## Hayotiy misollar
+
+### 1. Kassada 40 000 kam
+
+1. **Audit jurnali** da shu kunni va **Moliya** (Финансы) ni tanlang.
+2. «Kassa smenasi: yopildi» qatorlarida **farq** ga qarang.
+
+**Natija:** farq Sardorning smenasida chiqqan. Uchalasidan emas, undan so'raysiz.
+
+### 2. Yangi ofitsiant, birinchi kun
+
+1. Xodim qo'shing: lavozimi **Ofitsiant**, foizi 5, PIN'ni **Yaratish**.
+2. PIN'ni o'ziga ayting va boshqalarga bermasligini tushuntiring.
+
+**Natija:** birinchi buyurtmasidan boshlab sotuvi alohida hisoblanadi, oy oxirida foizi tayyor turadi.
+
+### 3. Menejer chegirma bera olmayapti
+
+**Rollar va huquqlar** da uning roliga qaraysiz, chegirma huquqi o'chiq. Yoqish uchun egasi **Head Office** ga kiradi.
+
+**Natija:** menejer kassadan chiqib qayta kirgach, tugma paydo bo'ladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Bu PIN-kod boshqa xodimga biriktirilgan» | Boshqa raqam yozing yoki **Yaratish** ni bosing |
+| PIN 4 raqamli edi, endi 6 so'rayapti | Soliq talabi yoqilgan filiallarda 6 raqam bo'lishi shart |
+| Tozalovchiga PIN kerakmi? | Yo'q, tozalovchi va kuryerdan so'ralmaydi |
+| Xodim ikki filialda ishlaydi | Filialni egasi Head Office'da biriktiradi |
+| Oylik qayerda hisoblanadi? | [Oylik](../oylik/) sahifasida. Bu yerda faqat shartini yozasiz |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Ishni boshlash", ru: "Запуск филиала", izoh: "birinchi kassir", sahifa: "boshlash/ishni-boshlash" },
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "xodimlar bo'yicha sotuv", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Moliya", ru: "Финансы", izoh: "kassa smenasi va oylik", sahifa: "boshqaruv/moliya" },
+]} />

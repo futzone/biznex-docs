@@ -1,0 +1,106 @@
+---
+title: Integratsiyalar (Интеграции)
+description: Uzum Tezkor va Yandex Eats buyurtmalari to'g'ridan-to'g'ri kassaga tushadi
+sidebar:
+  order: 5
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Uzum buyurtmasi alohida planshetga keladi. Kassir uni ko'rib, kassaga qo'lda qayta uradi. Tushlikda bitta buyurtma e'tibordan chetda qoladi, kuryer keladi, ovqat esa pishmagan. Ulab qo'ysangiz, buyurtma kassaga **o'zi tushadi**.
+
+**Integratsiya** — boshqa xizmatni Biznexga ulash.
+
+## Bo'lim ko'rinishi
+
+![Integratsiyalar](../../../assets/integratsiyalar/umumiy.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Yoqilgan** (Включено) | Nechta xizmat ulangan |
+| 2 | Darajasi | **Filial** (На уровне филиала): har filial alohida ulanadi. **Tashkilot** (На уровне организации): bittasi hamma filialga |
+| 3 | Holati | O'chiq yoki yoqilgan. Yoqilganida kassa bilan aloqa bor-yo'qligi ham ko'rinadi |
+| 4 | **Ulash** (Подключить) | Sozlamalarini ochadi. Ulangandan keyin **Sozlash** (Настроить) bo'ladi |
+
+| Xizmat | Nima beradi |
+|---|---|
+| **Uzum Tezkor, Yandex Eats** | Filial ilovada ko'rinadi, buyurtma kassaga tushadi. Shu sahifada |
+| **Telegram Bot** | O'z botingiz orqali buyurtma. [Telegram bot](../telegram-bot/) sahifasida |
+
+## Uzum Tezkor va Yandex Eats
+
+Ikkalasining sozlamasi bir xil. Avval xizmat bilan **shartnoma** tuziladi, keyin bu yerda yoqiladi.
+
+![Uzum Tezkor sozlamalari](../../../assets/integratsiyalar/uzum.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Asosiy tugma | Yoqilsa, filial ilovada ko'rinadi |
+| 2 | **Buyurtma qabul qilish** (Прием заказов) | **Vaqtincha** to'xtatish. Filial ilovada qoladi, yangi buyurtma kelmaydi, ochiqlari oxirigacha boradi |
+| 3 | Aloqa | Yashil: hammasi joyida. Sariq: kassa serveri javob bermayapti, **buyurtma kelmaydi** |
+| 4 | **Komissiya, %** (Комиссия) | Shartnomangizdagi foiz. Hozircha faqat saqlab qo'yiladi: hisobotlarda komissiya o'zi ayrilmaydi |
+| 5 | **Saqlash** (Сохранить) | Bosmasangiz, hech narsa o'zgarmaydi |
+| 6 | **Menyu** (Меню) | Qaysi taom ilovada bor va qancha turadi |
+
+:::caution[Kassa serveri nima?]
+Restorandagi kompyuterda ishlaydigan Biznex dasturi. Kompyuter o'chsa yoki internet uzilsa, taxminan bir daqiqada xizmatga «filial yopiq» deb aytiladi. Shuning uchun ish vaqtida uni o'chirmang.
+:::
+
+### Menyu
+
+Ulangandan keyin **Menyu** (Меню) bo'limida ilovadagi taomlar ko'rinadi:
+
+- **Yashirish** (Скрыть из меню): taom ilovada chiqmaydi, zalda sotilaveradi. Yo'lda buziladigan taomlar uchun.
+- **Narxini o'zgartirish** (Изменить цену): faqat shu ilovadagi narx. Zaldagi narxni keyin oshirsangiz, bu narx ham shu nisbatda oshadi.
+- **ИКПУ kiritish** (Указать ИКПУ): soliq kodi. Nomini yozsangiz, ro'yxatdan topib beradi.
+
+:::danger[Taom Uzumda ko'rinmayapti]
+Ko'pincha sabab bitta: **ИКПУ kodi yozilmagan**. Uzum kodsiz taomni qabul qilmaydi. Bunday taomlar **Muammoli** (С проблемой) filtrida turadi. Yandexda bu talab yo'q.
+
+Combolar esa hozircha ilova menyusiga chiqmaydi.
+:::
+
+### Buyurtma kelganda
+
+1. Kassada xizmat belgisi bilan yangi buyurtma chiqadi. Kassir uni **oshxonaga yuboradi**, shu qabul qilish hisoblanadi.
+2. Kuryer yetib kelsa, kassada xabar ko'rinadi.
+3. Kuryer olib ketgach, kassir **Kuryer olib ketdi** ni bosadi.
+
+Bunday buyurtmada kassir **pul olmaydi**: mehmon ilovada to'lagan, sizga pulni xizmat o'tkazadi. Tarkibini ham kassada o'zgartirib bo'lmaydi.
+
+## Hayotiy misollar
+
+### 1. Tushlikda oshxona ulgurmayapti
+
+Soat 13:00, zal to'la, Uzumdan ham ketma-ket kelyapti. **Buyurtma qabul qilish** ni o'chirib, saqlaysiz. 14:30 da qayta yoqasiz.
+
+**Natija:** ochiq buyurtmalar tugallanadi, yangisi kelmaydi. Kechikkani uchun yomon baho ham yo'q.
+
+### 2. Komissiyani narxga qo'shish
+
+Komissiya 25%. Osh zalda 35 000. Uzumda ham 35 000 tursa, sizga 26 250 tegadi. **Menyu** da Uzum narxini 45 000 qilasiz.
+
+**Natija:** komissiyadan keyin 33 750 qoladi, zal narxi esa o'zgarmaydi.
+
+### 3. Ertalabdan bitta ham buyurtma yo'q
+
+Kartada «Kassa jim» (Касса молчит) turibdi. Tozalovchi kechqurun kompyuterni rozetkadan sug'urib qo'ygan ekan.
+
+**Natija:** kompyuterni yoqasiz, bir-ikki daqiqada yashil bo'ladi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Yoqdim, buyurtma kelmayapti | Aloqa sariq emasmi, qabul qilish yoqiqmi va xizmat bilan shartnoma bormi, shularni tekshiring |
+| Taom tugab qoldi | Oshpaz yoki kassir uni stop-listga qo'ysin, ilovada ham to'xtaydi. Biroz kechikishi mumkin |
+| Kassir narxni tuzatolmayapti | Bunday buyurtma kassada o'zgarmaydi. O'zgartirishni xizmat orqali qiling |
+| Ikkinchi filialda ko'rinmayapti | Har filial alohida ulanadi. Tepadan filialni tanlab, qayta sozlang |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Telegram bot", ru: "Telegram Bot", izoh: "o'z botingiz orqali buyurtma", sahifa: "boshqaruv/telegram-bot" },
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "hamma buyurtma, qayerdan kelgani bilan", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "taom narxi va soliq kodi", sahifa: "malumotnomalar/taomlar" },
+]} />

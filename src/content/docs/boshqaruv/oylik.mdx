@@ -1,0 +1,108 @@
+---
+title: Oylik (Зарплата)
+description: Xodimga qancha hisoblandi, qancha berildi va qancha qoldi
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Oy oxiri. Ofitsiantga oklad, ustiga sotuvidan foiz, o'rtada ikki marta avans olgan. Har xodim uchun daftar varaqlab hisoblaysiz va baribir bittasi «kam berdingiz» deydi. Bu yerda hisob tayyor turadi.
+
+Yon panelda **Moliya → Ish haqi** (Финансы → Зарплата), keyin yana **Ish haqi** (Зарплата).
+
+## Avval shartini yozing
+
+Har xodimning oklad, foiz va bonusi [xodim kartasida](../xodimlar/#xodim-qoshish) yoziladi. Yozilmasa, jadvalda 0 chiqadi.
+
+## Jadval
+
+![Ish haqi jadvali](../../../assets/oylik/jadval.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Ish haqi** (Зарплата) | Yonidagi **Xodimlar analitikasi** da kim qancha sotgani |
+| 2 | Davr | Hisob **shu kunlar** uchun chiqadi |
+| 3 | **Oklad** (Оклад) | Tanlangan kunlarga to'g'ri kelgani |
+| 4 | **Foiz** (Процент) | Kartadagi foiz |
+| 5 | **Foiz summa** (Сумма процента) | Sotuvidan tushgani |
+| 6 | **Buyurtma bonusi** (Бонус за заказы) | Cheklar uchun bonus |
+| 7 | **Hisoblangan** (Начислено) | Oklad + foiz + bonus |
+| 8 | **To'langan** (Выплачено) | Avans va oylik |
+| 9 | **Qoldiq** (Остаток) | Hali berish kerak bo'lgani |
+| 10 | **To'lov** (Выплата) | Berilganini yozish |
+
+**Sof sotuv** (Чистые продажи) xodim sotgani, qaytarilgani ayrilgan holda.
+
+## Qanday hisoblanadi?
+
+Ofitsiant Nodira: oylik oklad 3 000 000, foizi 2%. Oyda 60 000 000 so'mlik sotdi, ikki marta 500 000 dan avans oldi.
+
+| | So'm |
+|---|---|
+| Oklad (30 kun) | 3 000 000 |
+| Foiz: 60 000 000 × 2% | 1 200 000 |
+| **Hisoblangan** | **4 200 000** |
+| Avanslar | − 1 000 000 |
+| **Qoldiq** | **3 200 000** |
+
+:::caution[Oklad kunlarga bo'linadi]
+Oylik oklad doim **30 ga** bo'linib, tanlangan kunlarga ko'paytiriladi:
+- 1–25-dekabr tanlansa: 3 000 000 ÷ 30 × 25 = **2 500 000**;
+- 1–31-dekabr tanlansa: × 31 = **3 100 000**, ya'ni kelishilgandan 100 000 ko'p.
+
+31 kunlik oyda aniq oklad chiqishi uchun **Ixtiyoriy** (Произвольно) davrda 30 kunni tanlang va foiz summasini butun oydan oling. Yoki farqni qo'lda hisobga oling.
+:::
+
+Xodim oy o'rtasida ishga kirgan bo'lsa, kartasidagi **ishga kirgan sanadan** hisoblanadi. Uni yozmasangiz, oy boshidan hisoblab yuboradi.
+
+Dam olish kunlari ayrilmaydi: tizim xodim kelgan-kelmaganini emas, kalendar kunlarini sanaydi.
+
+## Pul berish
+
+1. Xodim qatorida **To'lov** (Выплата) ni bosing.
+2. Summani yozing va turini tanlang: **Ish haqi** (Зарплата) yoki **Avans** (Аванс).
+3. Pul kassadan berilgan bo'lsa, **Kassadan berilgan** (Выдано из кассы) da kassirning o'sha yozuvini tanlang.
+
+:::tip[3-qadam nega kerak?]
+Kassir kassada «xodimga to'lov» deb yozdi, siz esa bu yerda oylik yozdingiz. Bog'lamasangiz, bitta pul **ikki marta** xarajat bo'lib ketadi.
+:::
+
+Berilganlarning hammasi **Ish haqi to'lovlari** (Зарплатные выплаты) bo'limida. Xato yozilsa, o'sha yerda **Bekor qilish** (Отменить) ni bosib, sababini yozing. Yozuv o'chmaydi, bekor qilingan bo'lib turadi.
+
+## Hayotiy misollar
+
+### 1. O'n beshinchi kuni avans
+
+Beshta xodimga 500 000 dan berdingiz. Har biriga **To'lov → Avans** yozasiz.
+
+**Natija:** oy oxirida qoldiq o'zi kamaygan bo'ladi. «Avans oldingmi?» degan savol qolmaydi.
+
+### 2. «Mening foizim kam»
+
+Ofitsiant norozi. **Xodimlar analitikasi** da ismini bosasiz: hamma buyurtmasi, soni va summasi chiqadi.
+
+**Natija:** birga ko'rib chiqasiz. Boshqa ofitsiant PIN'i bilan urilgan cheklar bo'lsa, darrov bilinadi.
+
+### 3. Ishdan ketgan xodim
+
+20-dekabrda ketdi. Davrni 1–20-dekabr qilib, qoldiqni ko'rasiz, to'laysiz, keyin uni [faolsizlantirasiz](../xodimlar/#xodim-bilan-amallar).
+
+**Natija:** ortiqcha kun hisoblanmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Oklad 0 | Xodim kartasida yozilmagan |
+| Foizi 0, sotuvi bor | Kartada foiz yozilmagan |
+| Sotuvi 0, u esa ishlagan | Boshqa odamning PIN'i bilan ishlagan |
+| Qoldiq minusda | Hisoblanganidan ko'p berilgan |
+| Kecha ishlamagan, oklad hisoblanyapti | Tizim kelgan kunini bilmaydi. Farqni o'zingiz ayiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Xodimlar", ru: "Сотрудники", izoh: "oklad va foiz shu yerda yoziladi", sahifa: "boshqaruv/xodimlar" },
+  { nomi: "Moliya", ru: "Финансы", izoh: "kassa va xarajatlar", sahifa: "boshqaruv/moliya" },
+]} />
