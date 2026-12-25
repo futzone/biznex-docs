@@ -1,0 +1,113 @@
+---
+title: Aylanma-saldo qaydnomasi (Оборотно-сальдовая ведомость)
+description: Davr boshida qancha edi, qancha kirdi, qayerga ketdi va qancha qoldi
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Hafta tugadi. 30 kg go'sht olgandingiz, omborda 12 kg turibdi. Qolgan 18 kilosi qayerga ketdi? Shu sahifa har mahsulot uchun bitta qatorda javob beradi.
+
+Nomi qo'rqitmasin. **Aylanma** — davr ichidagi kirim va chiqim. **Saldo** («savdo» emas) — buxgalterlar tilida qoldiq. Hammasi oddiy hisob:
+
+> Boshidagi qoldiq + kirgani − ketgani = oxiridagi qoldiq
+
+## Sahifa ko'rinishi
+
+![Aylanma-saldo qaydnomasi](../../../assets/osv/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Davr** (За период) | Ochilganda shu hafta turadi. Bugun, o'tgan oy yoki yil ham bor. Aniq kunlar uchun **Boshqa** (Другой) ni tanlang |
+| 2 | **Ombor** (Склад) | Bitta, bir nechta yoki hammasi |
+| 3 | **Qidiruv** (Поиск) | Nomi yoki kodi bo'yicha |
+| 4 | **Kategoriya** (Категория) | Masalan, faqat sabzavotlar |
+| 5 | **Yangilash** (Обновить) | Davr, ombor yoki kategoriyani o'zgartirgach bosing |
+| 6 | **Excel** | Faylga chiqarish |
+| 7 | **Tovar** (Товар) | Kodi, nomi, guruhi va o'lchov birligi |
+| 8 | **Davr boshiga qoldiq** (Остатки на начало) | Hafta boshlanganda qancha edi |
+| 9 | **Kirim** (Приход) | Davrda qancha kirdi |
+
+Har ustunda ikki son bor: **miqdor** (Кол-во) va **tannarx summasi** (Сумма с/н), ya'ni shuncha mahsulotning puli.
+
+## O'ngga suring
+
+Eng kerakli ustunlar o'ngda. Jadvalni gorizontal suring.
+
+![Kirim va chiqim ustunlari](../../../assets/osv/ortasi.png)
+
+| № | Ustun | Bunga nima kiradi |
+|---|---|---|
+| 1 | **Kirim** (Приход) | [Nakladnoylar](../../hujjatlar/nakladnoylar/), xaridor qaytargani, [ajratishdan](../../hujjatlar/ajratish-aktlari/) va [qayta ishlashdan](../../hujjatlar/qayta-ishlash-aktlari/) chiqqan mahsulot |
+| 2 | **Sotuv** (Продажи) | Kassada sotilgan taomlarga ketgani va chiqim nakladnoylari |
+| 3 | **Ichki ko'chirish** (Внутр. перемещения) | Omborlararo ko'chirish **va** [tayyorlash aktlari](../../hujjatlar/tayyorlash-aktlari/). Minus ketganini, plyus kelganini bildiradi |
+| 4 | **Hisobdan chiqarish** (Списания) | Chirigani, to'kilgani, yetkazib beruvchiga qaytarilgani, ajratish va qayta ishlashga ketgani |
+| 5 | **Inventarizatsiya ortiqchasi** (Излишки инвентаризации) | Sanaganda ko'p chiqqani |
+
+![Kamomad va oxirgi qoldiq](../../../assets/osv/oxiri.png)
+
+| № | Ustun | Bunga nima kiradi |
+|---|---|---|
+| 1 | **Inventarizatsiya kamomadi** (Недостача инвентаризации) | Sanaganda yetmagani. **Eng avval shunga qarang** |
+| 2 | **Davr oxiriga qoldiq** (Остатки на конец) | Oxirida qancha qoldi |
+
+**Tannarx korreksiyasi** (Коррекция себестоимости) odatda 0 turadi. Mahsulot minusga ketib, keyin kirim qilinsa, tizim narx farqini shu yerga yozadi.
+
+:::note[Omborlararo ko'chirish ko'rinmayaptimi?]
+**Hamma** ombor tanlansa, ko'chirish nol chiqadi: biridan ketgani ikkinchisiga kelgan. Rasmda ham shunday, shashlikxonaga berilgan 10 kg ko'rinmaydi. Uni ko'rish uchun bitta omborni tanlang.
+:::
+
+:::caution[Pastdagi «jami» qatori]
+Umumiy sonlar o'z ustunidan bir katak o'ngga surilib chiqadi. Adashmaslik uchun jamini **Excel** faylidan oling.
+:::
+
+## Hayotiy misollar
+
+### 1. 18 kg go'sht qayerga ketdi?
+
+Mol go'shti qatorini chapdan o'ngga o'qiymiz:
+
+| Ustun | kg |
+|---|---|
+| Boshida | 0 |
+| Kirim | +30 |
+| Ichki ko'chirish (qiyma tayyorlandi) | −4,2735 |
+| Hisobdan chiqarish (2 kg qaytarildi, 10 kg bo'laklandi) | −12 |
+| Kamomad | −1,5 |
+| **Oxirida** | **12,2265** |
+
+**Natija:** 16 kilosi hujjatli, savol faqat 1,5 kg bo'yicha. Bu 146 862 so'm.
+
+### 2. Qaysi mahsulotda yo'qotish ko'p?
+
+1. Davrni o'tgan oyga qo'ying, **Yangilash** ni bosing.
+2. **Kamomad** ustunidagi **Summa** (Сумма с/н) sarlavhasini ikki marta bosing.
+
+**Natija:** eng ko'p pul yo'qotayotgan mahsulotlar tepaga chiqadi. 200 g ziravor emas, 3 kg go'sht bilan shug'ullanasiz.
+
+### 3. Pomidor kirdi, lekin sotuvda yo'q
+
+Pomidorda kirim 40 kg, sotuv 0. Salat esa kuniga 30 ta sotiladi.
+
+**Sababi:** salatning [retseptida](../../malumotnomalar/taomlar/) pomidor yo'q, shuning uchun ombordan ayrilmayapti.
+
+**Natija:** retseptni to'g'rilaysiz, keyingi haftadan hisob to'g'ri yuradi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Mahsulotim ro'yxatda yo'q | Bu davrda qoldig'i ham, harakati ham bo'lmagan |
+| Aynan qaysi hujjat ekanini ko'rmoqchiman | [Tovar harakati](../tovar-harakati/) da har hujjat alohida turadi |
+| Oxirgi qoldiq [Ombor qoldiqlari](../ombor-qoldiqlari/) dan farq qilyapti | Ikkalasida sana va ombor bir xil ekanini tekshiring |
+| Qiyma kirimda 0 | U sotib olinmagan, tayyorlangan. **Ichki ko'chirish** ustunida turibdi |
+| **Amallar** va **Ko'rinish** ichidagilar kulrang | Bular hozircha ishlamaydi. Chop etish uchun Excel'ga chiqaring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovar harakati", ru: "Движение товара", izoh: "bitta mahsulotning hamma hujjati", sahifa: "hisobotlar/tovar-harakati" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "hozir nima bor", sahifa: "hisobotlar/ombor-qoldiqlari" },
+  { nomi: "Inventarizatsiyalar", ru: "Инвентаризации", izoh: "kamomad qanday topiladi", sahifa: "hujjatlar/inventarizatsiyalar" },
+]} />

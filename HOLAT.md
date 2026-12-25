@@ -76,21 +76,6 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Ajratish aktlari | Акты разбора | tasdiqlangan |
 | Sotuv aktlari | Акты реализации | tasdiqlangan |
 
-## Hisobotlar (Отчеты)
-
-| Sahifa | Ekrandagi ruscha nomi | Holat |
-|---|---|---|
-| Ombor qoldiqlari | Остатки на складах | kutilmoqda |
-| Kengaytirilgan aylanma qaydnoma | Расширенная оборотно-сальдовая ведомость | kutilmoqda |
-| Tovar harakati | Движение товара | kutilmoqda |
-| Davr bo‘yicha sotuv | Отчет о продажах за период | kutilmoqda |
-| Tovar hisoboti | Товарный отчет | kutilmoqda |
-| Sertifikatlar | Сертификаты | kutilmoqda |
-| Tovarning taomlarga kirishi | Отчет о вхождении товара в блюда | kutilmoqda |
-| Yetkazib beruvchi narxlari | Прайс-листы поставщиков | kutilmoqda |
-| Sozlanadigan hisobotlar | Настраиваемые отчеты | kutilmoqda |
-| OLAP saqlash nazorati | OLAP отчет по контролю хранения | kutilmoqda |
-
 ## Yangiliklar
 
 | Sahifa | Holat |
@@ -98,11 +83,18 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Biznex yangiliklari | tasdiqlangan |
 | Qo'llanma yangiliklari | tasdiqlangan |
 
-## Hisobot sahifalari yozilganda qo'yiladigan havolalar
+## Ombor hisobotlari (Отчеты)
 
-| Qayerda | Qaysi matn | Qaysi sahifaga |
+| Sahifa | Ekrandagi ruscha nomi | Holat |
 |---|---|---|
-| `omborlar/yetkazib-beruvchilar` | «Firmaning narxlar ro'yxati» bo'limiga «Batafsil» havolasi | `hisobotlar/yetkazib-beruvchi-narxlari` |
-| `malumotnomalar/taom-va-tovar-toifalari` | «Ombor qoldiqlari» va «Tovar hisoboti» | `hisobotlar/ombor-qoldiqlari`, `hisobotlar/tovar-hisoboti` |
-| `malumotnomalar/tovarlar` | Tovar harakati | `hisobotlar/tovar-harakati` |
-| `malumotnomalar/yarim-tayyor-mahsulotlar` | Taomlarga kirishi bo'yicha hisobot | `hisobotlar/tovarning-taomlarga-kirishi` |
+| Ombor qoldiqlari | Остатки на складах | tasdiqlangan |
+| Aylanma-saldo qaydnomasi | Оборотно-сальдовая ведомость | tasdiqlangan |
+| Tovar harakati | Движение товара | tasdiqlangan |
+| Sotuv hisoboti | Отчет о продажах | tasdiqlangan |
+| Tovar hisoboti | Товарный отчет | tasdiqlangan |
+| Tovarning taomlarga kirishi | Отчет о вхождении товара в блюда | tasdiqlangan |
+| Sertifikatlar | Сертификаты | tasdiqlangan |
+| Yetkazib beruvchi narxlari | Прайс-листы поставщиков | tasdiqlangan |
+| Sozlanadigan hisobotlar | Настраиваемые отчеты | tasdiqlangan |
+
+OLAP hisobot (`inventory:olap`) qo'llanmaga kiritilmaydi: dasturda ham hozircha yashiriladi.

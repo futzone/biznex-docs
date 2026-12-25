@@ -1,0 +1,126 @@
+---
+title: Tovarning taomlarga kirishi (Отчет о вхождении товара в блюда)
+description: Bitta masalliq qaysi taomlarda bor va hamma retseptda birdaniga almashtirish
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Mol go'shti 95 000 dan 115 000 ga chiqdi. Qaysi taomlar qimmatlashadi? Menyuda 80 ta taom bor, har birining [retseptini](../../malumotnomalar/taomlar/) ochib chiqish yarim kun. Bu sahifada go'shtni tanlaysiz, hammasi bitta ro'yxatda chiqadi.
+
+## Sahifa ko'rinishi
+
+![Mol go'shti qaysi taomlarda bor](../../../assets/taomlarga-kirishi/sahifa.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Tovar** (Товар) | Qaysi masalliq. Avval shuni tanlang |
+| 2 | **Sanaga** (На дату) | Retseptlar shu kundagi holatida olinadi |
+| 3 | **Ko'rinish** (Вид) | Jadval yoki [Daraxt](#daraxt-korinishi) |
+| 4 | **Yangilash** (Обновить) | Tovarni tanlagach bosing |
+| 5 | Katakcha | Faqat ba'zi retseptlarni o'zgartirish uchun |
+| 6 | **Brutto** (Брутто) | Retseptda ombordan qancha olinadi |
+| 7 | **Chakana narx** (Розничная цена) | Taomning menyudagi narxi |
+| 8 | **Tannarx** (Себестоимость) | Retseptdagi hamma masalliq puli |
+
+:::caution[Retsept nechta porsiyaga yozilgan?]
+Brutto va tannarx bir porsiyaga emas, **butun retseptga** chiqadi, chakana narx esa bir porsiyaniki. Rasmda oshning tannarxi 119 508, narxi 35 000. Bu zarar emas: retsept **10 porsiyaga** yozilgan, bittasi 11 951 so'mga tushadi.
+
+Nechta porsiyaga yozilganini [taom retseptidagi](../../malumotnomalar/taomlar/#texnologik-karta-retsept) **Qo'yish normasi** (Норма закладки) dan ko'rasiz.
+:::
+
+O'rtadagi ustunlar: tozalashda va pishirishda necha foiz yo'qoladi, **netto** (tozalangani) va tayyor bo'lgandagi vazni.
+
+O'ngga sursangiz, eng foydalilari chiqadi:
+
+![Tovarning taomdagi ulushi](../../../assets/taomlarga-kirishi/foiz.png)
+
+| № | Ustun | Ma'nosi |
+|---|---|---|
+| 1 | **Tannarx** (Себестоимость) | Butun taomniki. **\*** taxminiy ekanini bildiradi |
+| 2 | **Tovar qiymati** (Стоимость товара) | Shundan go'shtning o'zi necha so'm |
+| 3 | **Foiz** (Процент) | Go'sht taom tannarxining necha foizi. 90% bo'lsa, go'sht qimmatlashsa, taom ham qimmatlashadi |
+
+## Daraxt ko'rinishi
+
+Mantida mol go'shti yo'qdek ko'rinadi, chunki retseptida **qiyma** yozilgan. Qiyma esa go'shtdan tayyorlanadi. **Ko'rinish: Daraxt** (Дерево) buni ham topadi.
+
+![Daraxt ko'rinishi](../../../assets/taomlarga-kirishi/daraxt.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Ko'rinish | **Daraxt** tanlangan, keyin **Yangilash** |
+| 2 | **Daraja** (Уровень) | 1: go'sht to'g'ridan-to'g'ri kirgan. 2: [yarim tayyor mahsulot](../../malumotnomalar/yarim-tayyor-mahsulotlar/) orqali |
+| 3 | Manti | Faqat daraxtda chiqdi: go'sht → qiyma → manti |
+
+:::tip[Narx yoki allergen tekshirayotgan bo'lsangiz]
+Doim **Daraxt** ni tanlang. Jadvalda bir qism taomlar ko'rinmay qoladi.
+:::
+
+## Hamma retseptda almashtirish
+
+Kungaboqar yog'ini boshqa yog'ga almashtirdingiz. 30 ta retseptni bittalab ochmaysiz: **Almashtirish** (Заменить) ni bosing.
+
+![Ingredientni almashtirish](../../../assets/taomlarga-kirishi/almashtirish.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Interval** (Интервал) | Qaysi kundan. Vaqtincha bo'lsa, davr tanlanadi |
+| 2 | **Almashtirish** (Заменить на) | Yangi mahsulot |
+| 3 | **Qayta hisoblash** (Направление пересчета) | **To'g'ri**: olinadigan miqdor o'zgarmaydi. **Teskari**: likopchadagi tayyor vazn o'zgarmaydi |
+| 4 | **Koeffitsient** (Коэффициент) | Yangisidan necha barobar ketadi. Bir xil bo'lsa 1, 20% ko'p bo'lsa 1,2 |
+| 5 | **Yo'qotish %** (% потерь) | Tozalash va pishirishdagi yo'qotish. Tugma ularni kartadan oladi |
+
+Katakchalar belgilanmagan bo'lsa, **hamma** retseptda almashadi. Faqat ba'zilarida kerak bo'lsa, avval o'shalarini belgilang.
+
+:::caution[Sanani tekshiring]
+Bugungi sana tursa, yangi retsept bugundan ishlaydi, kechagi sotuvlar eskicha qoladi. **O'tgan** sana qo'ysangiz, o'sha kundan beri sotilgan taomlarning masallig'i ham qayta hisoblanadi.
+:::
+
+Yonidagi **Tahrirlash** (Редактировать) belgilangan retseptlarda faqat yo'qotish foizlarini o'zgartiradi.
+
+## Hayotiy misollar
+
+### 1. Go'sht qimmatlashdi
+
+1. **Mol go'shti**, **Daraxt**, **Yangilash**.
+2. **Foiz** ustunini kattadan kichikka tartiblang.
+
+**Natija:** 80% dan yuqorilari birinchi navbatda qimmatlashadi. 5% bo'lgan taomlarning narxiga tegmasangiz ham bo'ladi.
+
+### 2. Retseptdagi xato topildi
+
+Go'shtli taomlar ro'yxatida brutto ustuniga qaraysiz: lag'mon bir porsiyaga 0,1 kg, sho'rva 0,12 kg, qovurma esa **1,5 kg**. Uning normasi ham 1 porsiya.
+
+**Sababi:** 150 gramm o'rniga 1,5 yozilgan, tizim uni 1,5 kg deb tushungan.
+
+**Natija:** [retseptini](../../malumotnomalar/taomlar/) ochib 0,15 ga tuzatasiz. Ombordan go'sht ham endi to'g'ri ayriladi.
+
+### 3. Tovarni o'chirishdan oldin
+
+Ro'yxatda «Piyoz» ikki marta ochilib qolgan. Ortiqchasini o'chirsangiz, retseptlar buziladi.
+
+1. Ortiqcha piyozni shu hisobotda tanlang.
+2. **Almashtirish** bilan asosiysiga o'tkazing.
+3. Hisobot «Tovar hech bir texnologik kartaga kirmaydi» desa, bemalol o'chirasiz.
+
+**Natija:** birorta taom masalliqsiz qolmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hisobot bo'sh | Tovar tanlanmagan yoki **Yangilash** bosilmagan |
+| Yangi taomim ro'yxatda yo'q | Retsepti sanadan keyin yozilgan. Sanani bugungiga qo'ying |
+| Chakana narx bo'sh | Bu qiyma kabi yarim tayyor mahsulot yoki modifikator, alohida sotilmaydi |
+| Kilogramm ustuni bo'sh | Tovar donada yuritiladi, masalan tuxum |
+| **Almashtirish** kulrang | Avval hisobotni tuzing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Taomlar", ru: "Блюда", izoh: "retseptni ochib tuzatish", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Yarim tayyor mahsulotlar", ru: "Заготовки", izoh: "qiyma, sous va xamir", sahifa: "malumotnomalar/yarim-tayyor-mahsulotlar" },
+  { nomi: "Tovarlar", ru: "Товары", izoh: "masalliq kartasi", sahifa: "malumotnomalar/tovarlar" },
+]} />

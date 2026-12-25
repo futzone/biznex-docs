@@ -1,0 +1,76 @@
+---
+title: Yetkazib beruvchi narxlari (Прайс-листы поставщиков)
+description: Bitta mahsulotni kim arzonroq berishini bir jadvalda solishtirish
+sidebar:
+  order: 8
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Piyoz kerak. YB MCHJ 5 500 deydi, Chorsu 5 000. Beshta firmaning narxi beshta qog'ozda yoki Telegramda yotibdi. Bu sahifada ular yonma-yon turadi.
+
+## Avval narxlar yozilgan bo'lsin
+
+Bu hisobot faqat **ko'rsatadi**. Narxning o'zi [yetkazib beruvchida](../../omborlar/yetkazib-beruvchilar/#firmaning-narxlar-royxati) yoziladi:
+
+1. **Yetkazib beruvchilar** da firmani tanlab, **Prays-list** (Прайс-лист) ni bosing.
+2. **Amallar → Yaratish** (Действия → Создать): narx qaysi kundan amal qilishini yozing.
+3. Har qatorda tovarni tanlab, narxini kiriting.
+4. **Saqlash va yopish** (Сохранить и закрыть).
+
+## Sahifa ko'rinishi
+
+![Yetkazib beruvchi narxlari](../../../assets/yetkazib-beruvchi-narxlari/sahifa.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Sana** (Дата) | Shu kuni amal qilgan narxlar. O'zgartirgach **Yangilash** ni bosing |
+| 2 | Qidiruv | Tovar yoki firma nomi |
+| 3 | **Amallar** (Действия) | Prays-listni ochish, yozuvni o'chirish yoki tiklash |
+| 4 | **Yetkazib beruvchi tovari** (Товар поставщика) | Firmadagi nomi va kodi |
+| 5 | **Yetkazib beruvchi** (Поставщик) | Kim beradi |
+| 6 | **Narx** (Цена с НДС) | QQS bilan |
+| 7 | **Tizimdagi tovar** (Товар в системе) | Bizdagi nomi |
+
+Rasmda piyoz ikki marta turibdi: Chorsu 5 000, YB MCHJ 5 500 so'm.
+
+:::caution[«Tovarni o'chirish» va «yozuvni o'chirish» boshqa-boshqa]
+**Prays-list yozuvini o'chirish** faqat shu narxni olib tashlaydi. **Yetkazib beruvchi tovarini o'chirish** esa o'sha tovarni **hamma sanadagi** narxlari bilan o'chiradi, tiklaganda narxlar qaytmaydi.
+:::
+
+## Hayotiy misollar
+
+### 1. Piyozni kimdan olamiz?
+
+Qidiruvga «piyoz» deb yozing.
+
+**Natija:** Chorsu 500 so'm arzon. Haftasiga 100 kg bo'lsa, oyiga 200 000 so'm tejaysiz.
+
+### 2. Firma narxni bildirmay ko'taribdi
+
+Guruch nakladnoyda 8 700, kelishuv esa 8 000 edi. Sanaga nakladnoy kunini qo'yib tekshirasiz: 8 000.
+
+**Natija:** farqni qaytarib so'rashga asos bor. Keyingi safar o'zi ushlasin desangiz, [firma sozlamasida](../../omborlar/yetkazib-beruvchilar/) **Narx chetlanganda amal** ni «Ogohlantirish»ga qo'ying.
+
+### 3. Bir yilda qancha qimmatlashdi?
+
+Sanani o'tgan yilning shu kuniga qo'ying, **Excel**. Keyin bugungi sana bilan yana chiqaring.
+
+**Natija:** ikki faylni yonma-yon qo'yib, kim ko'proq ko'targanini ko'rasiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Jadval bo'sh | Firmalarga narxlar ro'yxati ochilmagan yoki sana ularning boshlanishidan oldin |
+| «moslanmagan» yozuvi nima? | Firmadagi nom bizdagi tovarga bog'lanmagan. [Tashqi tovarlar](../../malumotnomalar/tashqi-tovarlar/) da bog'lang |
+| Narxni shu yerda o'zgartirsam bo'ladimi? | Qatorni tanlab, **Amallar → Prays-listni ochish** ni bosing |
+| Bozordan olaman, firma yo'q | Prays-list shart emas, narx nakladnoydan ko'rinadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "narxlar ro'yxati shu yerda yoziladi", sahifa: "omborlar/yetkazib-beruvchilar" },
+  { nomi: "Ichki narxlar ro'yxati", ru: "Внутренний прайс-лист", izoh: "hamma firma uchun bitta narx", sahifa: "narxlar/ichki-narxlar-royxati" },
+  { nomi: "Tashqi tovarlar", ru: "Внешние товары", izoh: "firmadagi nomlarni bog'lash", sahifa: "malumotnomalar/tashqi-tovarlar" },
+]} />

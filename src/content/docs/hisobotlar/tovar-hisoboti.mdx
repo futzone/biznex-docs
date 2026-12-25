@@ -1,0 +1,108 @@
+---
+title: Tovar hisoboti (Товарный отчет)
+description: Davrdagi hamma ombor hujjatlari va ularning puli bitta ro'yxatda
+sidebar:
+  order: 5
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Oy tugadi, buxgalter so'raydi: «Omborga qancha mol kirdi, qancha chiqdi, qancha qoldi? So'mda, hujjatlari bilan». Shu sahifani ochib, Excel'ga chiqarib berasiz.
+
+[Tovar harakati](../tovar-harakati/) har **mahsulotni** ko'rsatadi. Bu yerda esa har **hujjat** bitta qator va faqat **puli**.
+
+## Sahifa ko'rinishi
+
+![Tovar hisoboti](../../../assets/tovar-hisoboti/sahifa.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Davr** (За период) | Ochilganda shu hafta turadi |
+| 2 | **Ombor** (Склад) | Bitta, bir nechta yoki hammasi |
+| 3 | **Hujjat turlari** (Типы документов) | Keraksiz turlarni olib tashlash |
+| 4 | **Tannarx korreksiyasini qo'shish** (Включать коррекцию себестоимости) | Yoqilgan holda qoldiring, aks holda hisob to'g'ri kelmasligi mumkin |
+| 5 | **Yangilash** (Обновить) | O'zgartirgach bosing |
+| 6 | Ikki bo'lim | Tovar hisoboti va [Mahsulot sarfi](#mahsulot-sarfi) |
+| 7 | **Kirim** (Приход) | Omborga kirgan hamma narsa |
+| 8 | **Chiqim** (Расход) | Ombordan chiqqan hamma narsa |
+| 9 | Pastki qator | **Asosiy javob shu yerda** |
+
+Pastki qatorni shunday o'qing:
+
+| | So'm |
+|---|---|
+| Boshiga qoldiq (Остатки на начало) | 0 |
+| + Jami kirim (Итого по приходу) | 7 720 984 |
+| − Jami chiqim (Итого по расходу) | 2 868 892 |
+| **= Oxiriga qoldiq** (Остатки на конец) | **4 852 092** |
+
+:::caution[Kirim — sotib olingani degani emas]
+Bu yerda **ichki** harakatlar ham bor. Shashlikxonaga berilgan go'sht kirimda ham, chiqimda ham turadi: 979 082 so'm bir ombordan chiqib, boshqasiga kirgan. Qiyma tayyorlansa ham shunday.
+
+Yetkazib beruvchidan qancha olganingizni bilish uchun faqat **Приходная накладная** qatorlarini qo'shing. Rasmda bu 5 280 000 so'm.
+:::
+
+Jadval tagidagi oq katakda 10 589 877 turibdi. U kirim bilan chiqimning **yig'indisi**, hech narsani bildirmaydi. Unga qaramang.
+
+### Hujjat turini olib tashlash
+
+Ro'yxatni ochib, keraksiz turning belgisini oling va **Yangilash** ni bosing.
+
+![Kirim nakladnoylari olib tashlangach chiqqan farq](../../../assets/tovar-hisoboti/farq.png)
+
+Shundan keyin pastda qizil **«Farq»** (Расхождение) yozuvi chiqadi (1). Bu xato emas: bir qism hujjatlar yashirilgani uchun kirim va chiqim qoldiqqa to'g'ri kelmayapti. Buxgalterga beradigan hisobotda **hamma tur** belgilangan bo'lsin.
+
+## Mahsulot sarfi
+
+Ikkinchi bo'lim, **Mahsulot sarfi** (Расход продуктов), har mahsulotni ko'rsatadi.
+
+![Mahsulot sarfi](../../../assets/tovar-hisoboti/sarf.png)
+
+| № | Ustun | Ma'nosi |
+|---|---|---|
+| 1 | Bo'lim | Mahsulot sarfi |
+| 2 | **Boshiga qoldiq** (Остаток на начало) | Davr boshida |
+| 3 | **Kirim** (Приход) | Qancha qo'shildi |
+| 4 | **Chiqim** (Расход) | Qancha ketdi |
+| 5 | **Oxiriga qoldiq** (Остаток на конец) | Qancha qoldi |
+| 6 | **Tannarx** (Себестоимость) | Qolganining puli |
+
+Chiqim **nimaga** ketganini bilmoqchi bo'lsangiz, [Aylanma-saldo qaydnomasi](../aylanma-saldo/) ni oching: u yerda sotuv, chirigani va kamomad alohida.
+
+## Hayotiy misollar
+
+### 1. Buxgalterga oylik hisobot
+
+1. **Davr: O'tgan oy**, ombor **Hammasi**, hujjat turlari **Hammasi**.
+2. **Yangilash**, keyin **Excel**.
+
+**Natija:** hamma hujjat raqami, sanasi va summasi bilan bitta faylda. Pastki qatordagi to'rtta sonni ham yozib bering.
+
+### 2. YB MCHJ dan bu hafta nechta yetkazish bo'ldi?
+
+**Nomi** (Наименование) sarlavhasini bosing, bir xil firmalar yonma-yon turadi.
+
+**Natija:** kirimda uchta nakladnoy: 1 600 000, 250 000 va 3 030 000. Chiqimda ikkita qaytarish. Firma hisob-kitobi bilan solishtirasiz.
+
+### 3. Chiqim nega birdan ko'paydi?
+
+O'tgan hafta chiqim 2 mln, bu hafta 5 mln. **Tovar summasi** ustunini kattadan kichikka tartiblang.
+
+**Natija:** tepada 2 500 000 so'mlik hisobdan chiqarish akti turibdi. Muzlatgich buzilib, go'sht ketgan ekan.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Bitta hujjat ikki marta chiqyapti | Ko'chirish, tayyorlash va bo'laklashda shunday bo'ladi: bir qatori chiqim, biri kirim |
+| Nakladnoyim ro'yxatda yo'q | U o'tkazilmagan yoki sanasi boshqa davrga tushadi |
+| Summa nakladnoydagidan farq qiladi | Bu yerda tannarx: yetkazib berish puli ham qo'shilgan bo'lishi mumkin |
+| **Amal** ichidagi ТОРГ-29, ОП-14 nega ishlamaydi? | Bu bosma shakllar hozircha tayyor emas. Excel'dan foydalaning |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Aylanma-saldo qaydnomasi", ru: "Оборотно-сальдовая ведомость", izoh: "chiqim nimaga ketgani", sahifa: "hisobotlar/aylanma-saldo" },
+  { nomi: "Tovar harakati", ru: "Движение товара", izoh: "bitta mahsulotning hujjatlari", sahifa: "hisobotlar/tovar-harakati" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "firma bilan hisob-kitob", sahifa: "omborlar/yetkazib-beruvchilar" },
+]} />

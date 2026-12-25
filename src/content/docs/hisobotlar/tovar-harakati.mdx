@@ -1,0 +1,114 @@
+---
+title: Tovar harakati (Движение товара)
+description: Bitta mahsulotning har bir kirimi va chiqimi, hujjati va sanasi bilan
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kechqurun go'shtni tarozida o'lchadingiz: 2,2 kg. Ertalab esa 30 kg kelgan edi. Oshpaz «hammasi ovqatga ketdi» deydi. Shu sahifada go'shtning butun kuni soatma-soat yozilgan.
+
+[Aylanma-saldo qaydnomasi](../aylanma-saldo/) **qancha** ketganini aytadi, bu sahifa esa **qaysi hujjat bilan** ketganini.
+
+## Sahifa ko'rinishi
+
+![Tovar harakati](../../../assets/tovar-harakati/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Mahsulot** (Продукт) | Ro'yxatdan tanlanadi |
+| 2 | **+** | Tanlangan mahsulotni hisobotga qo'shadi. Bir nechta qo'shsa ham bo'ladi |
+| 3 | **Omborlar** (Склады) | Bitta ombor yoki hammasi |
+| 4 | **Davr** (За период) | Ochilganda oxirgi bir oy turadi |
+| 5 | **Rangli ajratish** (Цветовая индикация) | Qatorlarni bo'yash |
+| 6 | **Yangilash** (Обновить) | Tanlaganlaringizni qo'llaydi |
+| 7 | **Amal** (Действие) | Hujjatni ochish, chop etish, Excel |
+| 8 | Qidiruv | Jadvaldagi har qanday so'z: hujjat raqami, firma nomi |
+| 9 | Ranglar izohi | Pastda |
+
+| Rang | Ma'nosi |
+|---|---|
+| Yashil | Mol keldi |
+| Havorang | Boshqaga sotildi yoki berildi (chiqim nakladnoyi) |
+| Pushti | Hisobdan chiqarildi |
+| Qizil | **Shu hujjatdan keyin qoldiq minusga tushgan** |
+| Qalin yozuv | Inventarizatsiyada farq chiqqan |
+
+## Bitta mahsulotni ko'rish
+
+1. **Mahsulot** da nomini yozib tanlang.
+2. **+** ni bosing. Mahsulot nomi pastda paydo bo'ladi.
+3. **Yangilash** ni bosing.
+
+:::caution[«+» ni unutmang]
+Mahsulotni tanlab, «+» ni bosmasangiz, hisobot hamma mahsulotni ko'rsataveradi.
+:::
+
+![Mol go'shti harakati](../../../assets/tovar-harakati/gosht.png)
+
+| № | Nima bo'ldi | Main Sklad'da qoldi |
+|---|---|---|
+| 1 | Tanlangan mahsulot. **×** bilan olib tashlanadi | |
+| 2 | 09:00 da YB MCHJ dan 30 kg keldi | 30 kg |
+| 3 | 2 kg buzuq chiqdi, qaytarildi | 28 kg |
+| 4 | 10 kg shashlikxonaga berildi. Bitta hujjat **ikki qator**: biridan ketdi, ikkinchisiga keldi | 18 kg |
+| 5 | 4,2735 kg qiymaga ketdi | 13,7265 kg |
+| 6 | 10 kg bo'laklandi | 3,7265 kg |
+| 7 | Sanaganda 1,5 kg yetmadi | 2,2265 kg |
+
+**Qoldiq** (Остаток) har qatorda **shu hujjatdan keyingi** qoldiq va faqat **o'sha omborniki**. Shashlikxona qatoridagi 10 kg Main Sklad'ga tegishli emas.
+
+Qatorni ikki marta bossangiz, **hujjatning o'zi** ochiladi.
+
+### Puli
+
+Jadvalni o'ngga suring:
+
+![Narx ustunlari](../../../assets/tovar-harakati/narx.png)
+
+| № | Ustun | Ma'nosi |
+|---|---|---|
+| 1 | **Birlik tannarxi** (Себестоимость за ед.) | O'sha paytda bir kilosi necha so'm bo'lgani |
+| 2 | **Qiymati** (Стоимость) | Shu hujjatdagi miqdorning puli |
+| 3 | **Qoldiq, so'm** (Остаток, сум) | Shundan keyin omborda qolgani necha pul |
+
+## Hayotiy misollar
+
+### 1. Oshpaz rostini aytyaptimi?
+
+Yuqoridagi go'shtda 27,8 kg chiqim bor. 26,3 kilosi hujjatli: qaytarish, shashlikxona, qiyma, bo'laklash.
+
+**Natija:** savol faqat 1,5 kg bo'yicha, u inventarizatsiya qatorida qalin yozilgan. Hamma go'shtni emas, shuni so'raysiz.
+
+### 2. Guruch qachon minusga tushdi?
+
+1. Guruchni qo'shib, **Yangilash** ni bosing.
+2. Birinchi **qizil** qatorni toping. Undan oldin yetishmagan kirim bor.
+
+**Natija:** 14-dekabrda minusga tushgan. 13-dekabrda kelgan ikki qop [nakladnoyga](../../hujjatlar/nakladnoylar/) yozilmagan ekan. O'sha sana bilan yozasiz, minus yo'qoladi.
+
+### 3. Yog' qimmatlashdimi?
+
+Yog'ni tanlab, davrni 3 oy qiling. Yashil qatorlarda **birlik tannarxiga** qarang: 18 000, 18 500, 21 000.
+
+**Natija:** [yetkazib beruvchi](../../omborlar/yetkazib-beruvchilar/) bilan gaplashish yoki menyu narxini ko'rib chiqish vaqti kelgan.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hisobot bo'sh | Davr noto'g'ri yoki mahsulotda harakat bo'lmagan |
+| «Birinchi 2000 qator ko'rsatildi» | Juda ko'p yozuv. Mahsulotni tanlang yoki davrni qisqartiring |
+| Qoldiq sakrab yuribdi: 18, keyin 10, keyin 13 | Turli omborlar aralash. Bitta omborni tanlang |
+| Birinchi qatordagi qoldiq kirimdan katta | Davr boshlanguncha ham omborda bor edi |
+| «Tannarx korreksiyasi» qatori nima? | Tizim o'zi yozgan narx farqi. Miqdor o'zgarmaydi |
+| Hujjatni o'zgartirmoqchiman | Qatorni ikki marta bosib oching, tuzatish hujjatning o'zida bo'ladi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Aylanma-saldo qaydnomasi", ru: "Оборотно-сальдовая ведомость", izoh: "hamma mahsulot bitta jadvalda", sahifa: "hisobotlar/aylanma-saldo" },
+  { nomi: "Ombor qoldiqlari", ru: "Остатки на складах", izoh: "hozir nima bor", sahifa: "hisobotlar/ombor-qoldiqlari" },
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "yozilmagan kirimni kiritish", sahifa: "hujjatlar/nakladnoylar" },
+]} />

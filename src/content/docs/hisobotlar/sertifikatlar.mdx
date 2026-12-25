@@ -1,0 +1,88 @@
+---
+title: Sertifikatlar (Сертификаты)
+description: Kelgan mahsulotlardan qaysi birida sifat hujjati yo'q
+sidebar:
+  order: 7
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Tekshiruvchi keldi: «Go'shtingizning sertifikatini ko'rsating». Qog'ozi bor edi, lekin qayerda, muddati qachon tugaydi, hech kim bilmaydi. Bu sahifa qaysi mahsulot **hujjatsiz** kelganini oldindan ko'rsatadi.
+
+**Sifat sertifikati** — mahsulot xavfsizligini tasdiqlovchi hujjat. Uni yetkazib beruvchi beradi.
+
+## Sahifa ko'rinishi
+
+![Sertifikatlar hisoboti](../../../assets/sertifikatlar/sahifa.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Davr** (За период) | Ochilganda oxirgi bir oy turadi |
+| 2 | **Qidirish** (Поиск по товару) | Mahsulot nomi bo'yicha |
+| 3 | **Yangilash** (Обновить) | Davrni o'zgartirgach bosing |
+| 4 | **Sertifikat** (Сертификат) | Hujjat holati |
+| 5 | Sana | Hujjat bor, shu kungacha amal qiladi |
+| 6 | **Sertifikatsiz** (Без сертификата) | Hujjat yo'q. Pastda ularning soni ham yoziladi |
+
+**Muddatsiz** (Бессрочный) yozuvi hujjat bor va tugash sanasi yo'q degani.
+
+Har qator **bitta yetkazish**. Tuxum ikki marta kelgan bo'lsa, ikki qator chiqadi, chunki birida hujjat bo'lib, ikkinchisida bo'lmasligi mumkin.
+
+## Sertifikatni qayerda yozaman?
+
+Bu sahifada emas, [tovar kartasida](../../malumotnomalar/tovarlar/): **Rasmlar** (Изображения) bo'limi.
+
+![Kartaga sertifikat yozish](../../../assets/sertifikatlar/karta.png)
+
+| № | Maydon | Nima qilinadi |
+|---|---|---|
+| 1 | **Rasmlar** (Изображения) | Kartadagi shu bo'limni oching |
+| 2 | **Amallar → Yaratish** (Действия → Создать) | Yangi hujjat qatori |
+| 3 | **Davr** (За период) | Hujjat qachondan qachongacha amal qiladi |
+| 4 | **Yetkazib beruvchi** (Поставщик) | Hujjatni bergan firma |
+| 5 | **Raqami** (Номер) | Qog'ozdagi raqam |
+| 6 | **Tasvirni yuklash** (Загрузить изображение) | Qog'ozni telefonga olib, rasmini qo'ying |
+
+Oxirida **Saqlash va yopish** (Сохранить и закрыть).
+
+:::note[Qachon hujjat «bor» hisoblanadi?]
+Ikki shart birga bajarilsa:
+- hujjat **mahsulot kelgan kuni** amal qilgan. Bugun yangilangan hujjat o'tgan oygi yetkazishni yopmaydi;
+- hujjat **o'sha firmaniki**. Firma ko'rsatilmasa, u hamma yetkazib beruvchiga to'g'ri keladi.
+:::
+
+## Hayotiy misollar
+
+### 1. Tekshiruvdan oldin
+
+1. Davrni oxirgi 3 oy qilib, **Yangilash** ni bosing.
+2. Qizil qatorlarni **Excel** ga chiqaring.
+
+**Natija:** qaysi firmadan qanday hujjat so'rash kerakligi tayyor ro'yxatda.
+
+### 2. Muddati tugayapti
+
+Go'sht sertifikati 31-yanvargacha. **Sertifikat** ustunini bosib tartiblasangiz, muddati yaqinlari yonma-yon turadi.
+
+**Natija:** YB MCHJ ga bir hafta oldin qo'ng'iroq qilib, yangisini so'raysiz.
+
+### 3. Hujjatni kiritdim, baribir qizil
+
+Tuxum 23-dekabrda kelgan, hujjatni esa 25-dekabrdan boshlab yozgansiz.
+
+**Natija:** boshlanish sanasini qog'ozdagidek qo'ysangiz (masalan, 1-dekabr), qizil yozuv ketadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Sertifikat yozmasam, dastur ishlaydimi? | Ha, u hech narsani to'xtatmaydi. Bu faqat nazorat uchun |
+| Mahsulotim ro'yxatda yo'q | Bu davrda [nakladnoy](../../hujjatlar/nakladnoylar/) bilan kelmagan yoki nakladnoy o'tkazilmagan |
+| Bozordan oldim, hujjati yo'q | «Sertifikatsiz» bo'lib turaveradi. Go'sht, sut va tuxumni hujjat beradigan joydan olgan ma'qul |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovarlar", ru: "Товары", izoh: "sertifikat kartada yoziladi", sahifa: "malumotnomalar/tovarlar" },
+  { nomi: "Yetkazib beruvchilar", ru: "Поставщики", izoh: "firma bilan bog'lanish", sahifa: "omborlar/yetkazib-beruvchilar" },
+]} />

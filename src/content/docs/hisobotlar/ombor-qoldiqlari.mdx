@@ -1,0 +1,146 @@
+---
+title: Ombor qoldiqlari (Остатки на складах)
+description: Qaysi omborda nima va qancha bor, puli qancha, nima tugayapti
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Payshanba kechqurun. Ertaga 100 kishilik osh bor. Bozorga chiqishdan oldin bilishingiz kerak: guruch yetadimi, go'sht qancha qoldi? Omborga tushib o'lchash o'rniga shu sahifani ochasiz.
+
+Bu hisobot, hujjat emas: bu yerda faqat **ko'riladi**. Sonni o'zgartirish uchun [nakladnoy](../../hujjatlar/nakladnoylar/), [akt](../../hujjatlar/hisobdan-chiqarish-aktlari/) yoki [inventarizatsiya](../../hujjatlar/inventarizatsiyalar/) yoziladi.
+
+## Sahifa ko'rinishi
+
+![Ombor qoldiqlari](../../../assets/ombor-qoldiqlari/sahifa.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Sana** (Посмотреть остатки на дату) | Shu kunning **oxiridagi** qoldiq. O'tgan sanani ham tanlasa bo'ladi |
+| 2 | **Ombor** (Склад) | Bitta ombor yoki hammasi |
+| 3 | **Qidiruv** (Поиск по товару) | Tovar nomi bo'yicha |
+| 4 | **Ko'rinish** (Вид) | Omborlar bo'yicha yoki yig'ma. [Pastda](#ikki-xil-korinish) |
+| 5 | **Qoldiq mezoni** (Критерий остатков) | Faqat kam qolganlar, ortiqchalar yoki muddati o'tganlar |
+| 6 | **O'chirilgan pozitsiyalar** (Удаленные позиции) | O'chirilgan tovarlarni ham ko'rsatish |
+| 7 | **Yangilash** (Обновить) | Hisobotni qayta tuzish |
+| 8 | **Excel** | Faylga chiqarish |
+| 9 | **Amallar** (Действия) | Tanlangan tovar tarixini ochish |
+| 10 | Jadval | Har ombordagi miqdor, jami va **tannarxi** |
+
+**Tannarx** (Себестоимость) — shu mahsulotga sarflangan pul. Rasmda 193 kg guruch 1 544 000 so'm turibdi, ya'ni kilosi 8 000 so'mdan.
+
+**«–» belgisi** mahsulot bu omborda hech qachon bo'lmaganini bildiradi. **0** esa bor edi, tugadi degani.
+
+:::caution[O'zgartirgach «Yangilash» ni bosing]
+Sana, ombor yoki mezonni almashtirsangiz, jadval **eskicha qoladi** va qizil «Parametrlar o'zgardi» yozuvi chiqadi. **Yangilash** bosilgachgina yangi raqamlar keladi. Qidiruv va ko'rinish esa darhol ishlaydi.
+:::
+
+## Ikki xil ko'rinish
+
+**Omborlar bo'yicha** (По складам): har ombor alohida ustun. «Go'sht qaysi omborda?» degan savolga shu javob beradi.
+
+**Yig'ma hisobot** (Сводный отчет): omborlar ketma-ket, yonida bir birlik tannarxi va eng kam, eng ko'p chegaralar.
+
+![Yig'ma hisobot](../../../assets/ombor-qoldiqlari/umumiy.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Ko'rinish** (Вид) | Yig'ma hisobot tanlangan |
+| 2 | Ombor nomi | Qavsda nechta mahsulot borligi |
+| 3 | **Miqdor** (Количество) | Rangi bor, pastga qarang |
+| 4 | **Minimum** (Минимум) | Shundan kam qolmasligi kerak |
+
+| Son rangi | Ma'nosi |
+|---|---|
+| Qora | Hammasi joyida |
+| To'q sariq | Minimumdan kam qoldi |
+| Ko'k | Maksimumdan ko'p, ortiqcha olingan |
+| Qizil | **Minus**. Tizimga ko'ra bor narsadan ko'p ishlatilgan |
+
+Eng pastdagi umumiy miqdorga e'tibor bermang: unda kilogramm va dona qo'shilib ketgan. Umumiy **tannarx** esa to'g'ri, u omboringizdagi mol necha pul turishini ko'rsatadi.
+
+## Nima tugayapti?
+
+**1.** Avval tovar kartasida chegarani yozing: [Tovar](../../malumotnomalar/tovarlar/) → **Qo'shimcha ma'lumot → Zaxira darajalari** (Дополнительная информация → Уровни запасов).
+
+![Eng kam miqdorni yozish](../../../assets/ombor-qoldiqlari/minimum.png)
+
+| № | Ekranda | Nima qilinadi |
+|---|---|---|
+| 1, 2 | Bo'limlar | Qo'shimcha ma'lumot → Zaxira darajalari |
+| 3 | **Standart minimum** (Минимум по умолчанию) | Masalan, 5 |
+| 4 | **O'rnatish** (Установить) | Shu sonni omborlarga qo'yadi |
+| 5 | **Min. daraja** (Мин. уровень) | Har omborga alohida son yozish mumkin |
+
+Ombor qatori **bo'sh** bo'lsa, u yerda bu mahsulot kuzatilmaydi. Shuning uchun go'sht umuman turmaydigan nonvoyxona qatorini bo'sh qoldiring, aks holda u doim «tugadi» bo'lib chiqadi.
+
+**2.** Hisobotda mezonni **Minimumdan past** (Меньше минимальных) qilib, **Yangilash** ni bosing.
+
+![Kam qolgan mahsulotlar](../../../assets/ombor-qoldiqlari/kam-qolgan.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Mezon | Minimumdan past |
+| 2 | **Yangilash** (Обновить) | Bosish shart |
+| 3 | Natija | Main Sklad'da mol go'shti 2,2265 kg qolgan, 5 kg bo'lishi kerak edi |
+
+Shu ro'yxat ertangi bozorlik bo'ladi.
+
+### Muddati o'tganlar
+
+**Muddati o'tgan mahsulotlar** (Просроченные продукты) mezoni saqlash muddati tugaganlarni chiqaradi. U tovar kartasida **Saqlash muddati** (Срок хранения) yozilgan bo'lsagina ishlaydi.
+
+## Bu son qayerdan chiqdi?
+
+Qatorni tanlab, **Amallar** (Действия) ni oching:
+
+- [**Tovar harakati**](../tovar-harakati/) (Движение товара): har bir kirim va chiqim, sanasi bilan.
+- [**Aylanma-saldo qaydnomasi**](../aylanma-saldo/) (Оборотно-сальдовая ведомость): boshida qancha edi, qancha kirdi, qancha chiqdi, qancha qoldi.
+
+Kulrang turgan amallar hozircha ishlamaydi.
+
+## Hayotiy misollar
+
+### 1. Ertaga 100 porsiya osh
+
+Kerak: 10 kg guruch, 10 kg go'sht. Hisobotda guruch 193 kg, mol go'shti esa Main Sklad'da 2,2 kg va shashlikxonada 10 kg.
+
+**Natija:** guruch olinmaydi. Go'sht jami yetadi, lekin shashlikxonaniki shashlikka kerak. Bozordan 8 kg olasiz.
+
+### 2. Guruch minusda
+
+Guruch −12 kg. Haqiqatda esa omborda ikki qop turibdi.
+
+Deyarli har doim sababi bitta: mol keldi, [nakladnoy](../../hujjatlar/nakladnoylar/) yozilmadi. Oshga esa guruch ayrilaveradi.
+
+1. **Tovar harakati** dan oxirgi kirimni ko'ring.
+2. Yozilmagan nakladnoyni o'z sanasi bilan kiriting.
+
+**Natija:** qoldiq to'g'rilanadi, tannarx ham. Minusni inventarizatsiya bilan yopmang: narx yozilmay qoladi.
+
+### 3. Omborda qancha pul yotibdi?
+
+Oy oxirida egasi so'radi. Sanaga oyning oxirgi kunini, omborga **Hammasi** ni qo'yib, **Yangilash** ni bosing.
+
+**Natija:** o'ng pastdagi tannarx yig'indisi javob: 4 852 091 so'm.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Sanani o'zgartirdim, raqamlar o'sha | **Yangilash** ni bosing |
+| Haqiqatda boshqacha | Yozilmagan hujjat bor yoki [sanash](../../hujjatlar/inventarizatsiyalar/) vaqti kelgan |
+| Taom (osh, manti) ro'yxatda yo'q | Taomning o'zi omborda turmaydi, [masalliqlari](../../malumotnomalar/taomlar/) turadi |
+| Ustunda faqat ikkita ombor, menda to'rtta | Mahsulot bo'lmagan ombor ustuni chiqmaydi |
+| Kecha to'g'ri edi, bugun kechagi son boshqacha | Kimdir kechagi sana bilan hujjat yozgan. **Tovar harakati** dan ko'ring |
+| O'chirilgan tovar chiqib turibdi | Uning qoldig'i minusda. To'g'rilanmaguncha ko'rinadi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Tovar harakati", ru: "Движение товара", izoh: "son nega shunday ekani", sahifa: "hisobotlar/tovar-harakati" },
+  { nomi: "Inventarizatsiyalar", ru: "Инвентаризации", izoh: "haqiqiy qoldiq bilan solishtirish", sahifa: "hujjatlar/inventarizatsiyalar" },
+  { nomi: "Nakladnoylar", ru: "Накладные", izoh: "kelgan molni yozish", sahifa: "hujjatlar/nakladnoylar" },
+  { nomi: "Omborlar", ru: "Склады", izoh: "ombor ochish va sozlash", sahifa: "omborlar/omborlar" },
+]} />

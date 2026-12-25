@@ -1,0 +1,34 @@
+---
+title: Sozlanadigan hisobotlar (Настраиваемые отчеты)
+description: Hozir qanday holatda va o'rniga nimadan foydalanish mumkin
+sidebar:
+  order: 9
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+:::caution[Hozircha ishlamaydi]
+Sahifa ochiladi, lekin tugmalari kulrang va ro'yxati bo'sh. Buzilgan emas, hali tayyor bo'lmagan.
+:::
+
+![Sozlanadigan hisobotlar sahifasi](../../../assets/sozlanadigan/sahifa.png)
+
+Reja shunday: hisobotni bir marta sozlaysiz (qaysi hujjatlar, qaysi ustunlar), nom berib saqlaysiz. Keyingi oy qayta sozlamasdan, bitta bosishda ochasiz.
+
+## Hozir o'rniga nima qilaman?
+
+| Nima kerak | Qayerdan |
+|---|---|
+| Hamma hujjat, so'mda | [Tovar hisoboti](../tovar-hisoboti/) |
+| Kirim, chiqim, kamomad har mahsulot bo'yicha | [Aylanma-saldo qaydnomasi](../aylanma-saldo/) |
+| Bitta mahsulotning tarixi | [Tovar harakati](../tovar-harakati/) |
+| Taomlar foydasi | [Sotuv hisoboti](../sotuv-hisoboti/) |
+
+Har oy bir xil hisobot kerak bo'lsa, **Excel** tugmasi bilan chiqarib, ortiqcha ustunlarni faylda yashirib qo'ying.
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Aylanma-saldo qaydnomasi", ru: "Оборотно-сальдовая ведомость", izoh: "hamma mahsulot bitta jadvalda", sahifa: "hisobotlar/aylanma-saldo" },
+  { nomi: "Tovar hisoboti", ru: "Товарный отчет", izoh: "hamma hujjat so'mda", sahifa: "hisobotlar/tovar-hisoboti" },
+]} />

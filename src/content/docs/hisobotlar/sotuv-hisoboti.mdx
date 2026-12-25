@@ -1,0 +1,107 @@
+---
+title: Sotuv hisoboti (Отчет о продажах)
+description: Qaysi taom qancha sotildi, qancha pul keltirdi va qancha foyda qoldirdi
+sidebar:
+  order: 4
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Lag'mon oshxonada eng ko'p sotiladi, hamma u bilan faxrlanadi. Lekin oy oxirida qarasangiz, eng ko'p **foydani** manti qoldirgan ekan. Bu sahifa sotuvni foyda bilan birga ko'rsatadi.
+
+[Buyurtmalar → Hisobotlar](../../kundalik/buyurtmalar/#sotuv-hisoboti) da faqat tushum bor. Bu yerda esa **masalliq puli ayrilgan** foyda ham chiqadi.
+
+## Sahifa ko'rinishi
+
+![Sotuv hisoboti](../../../assets/sotuv-hisoboti/sahifa.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Davr** (За период) | Ochilganda **bugun** turadi. Hafta, oy yoki o'z kunlaringizni tanlang |
+| 2 | **Qidiruv** (Поиск) | Taom nomi bo'yicha |
+| 3 | **Modifikatorlarni yig'ish** (Свернуть модификаторы) | Qo'shimchalarni taomga qo'shib yoki alohida ko'rsatish |
+| 4 | **Yangilash** (Обновить) | Davrni o'zgartirgach bosing |
+| 5 | **Kategoriya** va **Guruh** (Категория, Группа) | Kategoriya kartadan olinadi, guruh esa menyudagi bo'lim |
+| 6 | **Nomenklatura elementi** (Элемент номенклатуры) | Taom yoki tovar nomi |
+| 7 | **O'rtacha narx** (Средняя цена) | Ikkita: chegirmasiz va chegirma bilan |
+| 8 | **Miqdor** (Количество) | Nechta sotilgani. Tarozida sotiladiganida kilogramm |
+| 9 | **Tushum** (Выручка) | Bu ham ikkita: chegirmagacha va chegirmadan keyin |
+| 10 | **Yalpi foyda** (Валовая прибыль) | Tushumdan masalliq puli ayrilgani |
+
+O'ngga sursangiz, yana bitta ustun bor: **Ustama, %** (Наценка).
+
+Rasmda sotuv yo'q, shuning uchun jadval bo'sh. Kulrang maydonlar hozircha ishlamaydi.
+
+## Raqamlarni o'qish
+
+Misol uchun bir oylik ikki taom:
+
+| Taom | Miqdor | Tushum | Masallig'i | Yalpi foyda | Ustama |
+|---|---|---|---|---|---|
+| Lag'mon | 400 | 14 000 000 | 8 000 000 | 6 000 000 | 75% |
+| Manti | 350 | 12 250 000 | 4 900 000 | 7 350 000 | 150% |
+
+- **Yalpi foyda** = tushum − masalliq. Oylik, ijara va gaz bu yerda **ayrilmagan**.
+- **Ustama** = foyda ÷ masalliq × 100. 150% degani: 100 so'mlik masalliqdan 150 so'm foyda.
+
+Lag'mon ko'proq sotilgan, lekin manti 1 350 000 so'm ko'p foyda qoldirgan.
+
+:::note[Yulduzcha «*»]
+Foyda yonida **\*** bo'lsa, tannarx **taxminiy**: ombordan ayrilgani topilmagan va hozirgi [retsept](../../malumotnomalar/taomlar/) bo'yicha hisoblangan. Foyda umuman bo'sh bo'lsa, retsept yo'q yoki masalliq hali kirim qilinmagan.
+:::
+
+### Qo'shimchalar
+
+[Modifikatorlar](../../malumotnomalar/modifikatorlar/) (qo'shimcha go'sht, sous) odatda **alohida qatorda** turadi. Belgini yoqsangiz, ularning puli ham, masallig'i ham taomga qo'shiladi. Umumiy jami ikkalasida bir xil.
+
+## Nima hisobga kiradi?
+
+| Holat | Hisobotda |
+|---|---|
+| Yakunlangan chek | Kiradi, **to'langan** kuni bilan |
+| Ochiq yoki bekor qilingan chek | Kirmaydi |
+| Bir qismi qaytarilgan | **Qaytarilgan kuni** ayriladi. Kechagi savdo o'zgarmaydi |
+| Yarimta-yarimta taom (yarmi bir xil, yarmi boshqa) | Har biriga 0,5 dan |
+| Firmaga [chiqim nakladnoyi](../../hujjatlar/nakladnoylar/) bilan berilgan mol | Kirmaydi, faqat kassa sotuvi |
+
+## Hayotiy misollar
+
+### 1. Qaysi taomni reklama qilamiz?
+
+1. **Davr: O'tgan oy**, **Yangilash**.
+2. **Yalpi foyda** sarlavhasini ikki marta bosing.
+
+**Natija:** eng foydali taomlar tepada. Bannerga lag'mon emas, mantini qo'yasiz.
+
+### 2. Shashlik ko'p sotiladi, foyda kam
+
+Shashlikda ustama 40%, qolganlarida 120–150%.
+
+1. [Taom kartasida](../../malumotnomalar/taomlar/) retseptini tekshiring: 200 g o'rniga 300 g yozilgandir.
+2. To'g'ri bo'lsa, go'sht qimmatlashgan. [Tovar harakati](../tovar-harakati/) da oxirgi narxlarini ko'ring.
+
+**Natija:** yo retsept xatosi topiladi, yo menyu narxini oshirishga asos bo'ladi.
+
+### 3. Chegirma qancha turdi?
+
+Hafta davomida 10% chegirma berdingiz. **Chegirmasiz tushum** 20 000 000, **Tushum** 18 200 000.
+
+**Natija:** aksiya 1 800 000 so'mga tushgan. Sotuv shunga yarasha oshganmi, o'tgan hafta bilan solishtiring.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Hisobot bo'sh | Davr **Bugun** bo'lib turgandir. Kattaroq davrni tanlab, **Yangilash** ni bosing |
+| Hamma foyda bo'sh | Taomlarda retsept yo'q yoki masalliq [kirim qilinmagan](../../hujjatlar/nakladnoylar/) |
+| Tushum kassadagidan kam | Xizmat haqi va xona haqi taomga kirmaydi |
+| Miqdor 0,5 yoki 2,35 chiqyapti | Yarimta sotilgan yoki tarozida tortilgan |
+| Kunma-kun ko'rsam bo'ladimi? | Hozircha yo'q. Har kun uchun davrni alohida tanlang |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "har bir chek va xodimlar bo'yicha", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Taomlar", ru: "Блюда", izoh: "retsept va narx", sahifa: "malumotnomalar/taomlar" },
+  { nomi: "Sotuv aktlari", ru: "Акты реализации", izoh: "sotuvga ombordan nima ketgani", sahifa: "hujjatlar/sotuv-aktlari" },
+]} />

@@ -5,6 +5,7 @@ import qoralamaHavolalar from './src/integratsiyalar/qoralama-havolalar.mjs';
 // Bo'limlar ilovaning yon paneli tartibida. Yangi bo'lim papkasida birinchi sahifa
 // paydo bo'lganda shu yerga qo'shiladi; sahifalar tartibi — frontmatter `sidebar.order`.
 export default defineConfig({
+  site: 'https://wiki.biznex.uz',
   integrations: [
     starlight({
       title: "Biznex qo'llanma",
@@ -35,6 +36,7 @@ export default defineConfig({
             { label: 'Ichki narxlar', items: [{ autogenerate: { directory: 'narxlar' } }] },
             { label: 'Omborlar', items: [{ autogenerate: { directory: 'omborlar' } }] },
             { label: 'Ombor hujjatlari', items: [{ autogenerate: { directory: 'hujjatlar' } }] },
+            { label: 'Ombor hisobotlari', items: [{ autogenerate: { directory: 'hisobotlar' } }] },
           ],
         },
         { label: 'Yangiliklar', items: [{ autogenerate: { directory: 'yangiliklar' } }] },
