@@ -1,0 +1,87 @@
+---
+title: Server va kassani ulash
+description: Restorandagi kompyuterni bir marta sozlash, keyin kassa o'zi ulanadi
+sidebar:
+  order: 1
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Kassada ikkita dastur ishlaydi:
+
+| Dastur | Nima qiladi | Qayerda |
+|---|---|---|
+| **Biznex Server** | Menyu, buyurtma va cheklarni saqlaydi, printerga yuboradi | Bitta kompyuterda, doim yoniq |
+| **Biznex Cashier** | Kassir shu yerda ishlaydi | Kassada. Bir nechta bo'lishi mumkin |
+
+Nega ikkita? Internet uzilsa ham kassalar server orqali ishlayveradi. Internet kelganda savdo bulutga o'zi yuboriladi.
+
+## 1. Serverga kirish
+
+Server dasturini oching.
+
+![Serverga kirish](../../../assets/kassa/server-kirish.png)
+
+| № | Ekranda | Nima yoziladi |
+|---|---|---|
+| 1 | **Email** | Biznex akkauntingiz, back office'ga kiradigan |
+| 2 | **Parol** | Shu akkaunt paroli |
+| 3 | **Cloud'ga login** | Kirish |
+
+Kirgach, menyu, stollar va xodimlar yuklanadi. Tepada ikkala belgi yashil bo'lsin:
+
+![Server holati](../../../assets/kassa/server-holat.png)
+
+| № | Belgi | Yashil bo'lsa |
+|---|---|---|
+| 1 | **Online** | Kassalar ulana oladi |
+| 2 | **Cloud online** | Internet bor, savdo bulutga ketyapti |
+
+**Tashkilot va filial** bo'limida filial nomi to'g'riligini tekshiring.
+
+:::caution[Serverni o'chirmang]
+Server o'chsa, hamma kassa to'xtaydi. Kompyuter uxlab qolmaydigan qilib sozlangan bo'lsin.
+:::
+
+## 2. Kassani ulash
+
+Kassa dasturi serverni **o'zi topadi**. Ikkalasi bitta Wi-Fi yoki tarmoqda bo'lishi kerak.
+
+![Kassani serverga ulash](../../../assets/kassa/kassa-ulash.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Topilgan server | Ustiga bosing, ulanadi |
+| 2 | **Rescan** | Qayta qidirish |
+| 3 | **Scan QR code** | Serverdagi QR kodni o'qish. QR server dasturining **Discovery / QR** bo'limida |
+| 4 | **Manual URL** | Manzilni qo'lda yozish |
+
+Bu bir marta qilinadi. Ertaga dastur ochilganda o'zi ulanadi.
+
+Pastdagi **Demo mode** mashq uchun: namuna ma'lumotlar bilan ishlaydi, hech narsa saqlanmaydi. Yangi kassirni o'rgatishga qulay.
+
+## 3. Printer
+
+Printerlar ham, qaysi taom qaysi printerdan chiqishi ham **server ilovasining o'zida** sozlanadi: **Printer guruhlari** bo'limi. Guruh ochasiz, printerini tanlaysiz va taomlarni biriktirasiz. Qadamma-qadam: [Printerlar va chek ko'rinishi](../printerlar/).
+
+Printer sozlanmagan bo'lsa, kassada qizil yozuv chiqadi: «Чек не напечатан». Savdo baribir saqlanadi.
+
+## Tilni almashtirish
+
+Kassada [Sozlamalar → Til](../sozlamalar/#korinish) (Настройки → Язык): o'zbekcha, ruscha yoki inglizcha. Chek tili alohida tanlanadi, chunki uni mehmon o'qiydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Server topilmayapti | Ikkala qurilma bitta tarmoqdami? Server yoqilganmi? Keyin **Rescan** |
+| Internet uzildi, savdo to'xtaydimi? | Yo'q. Internet kelganda hammasi o'zi yuboriladi |
+| Yangi taom kassada ko'rinmayapti | Serverda **Cloud online** yashilmi, tekshiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Kirish va smena ochish", izoh: "kassir ishni boshlaydi", sahifa: "kassa/smena-ochish" },
+  { nomi: "Printerlar va chek ko'rinishi", izoh: "qaysi taom qaysi printerdan", sahifa: "kassa/printerlar" },
+  { nomi: "Server ilovasi", izoh: "har bo'limi haqida", sahifa: "kassa/server" },
+]} />

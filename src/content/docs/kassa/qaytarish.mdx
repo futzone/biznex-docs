@@ -1,0 +1,116 @@
+---
+title: Bekor qilish va qaytarish
+description: Xato urilgan taom, fikridan qaytgan mehmon va to'langan chekni qaytarish
+sidebar:
+  order: 5
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Xato bo'ladi: ofitsiant noto'g'ri eshitdi, mehmon fikridan qaytdi, shashlik kuyib ketdi. Nima qilish **qachon** bilinganiga bog'liq.
+
+| Holat | Nima qilasiz |
+|---|---|
+| Hali oshxonaga yuborilmagan | Taomni savatdan o'chirasiz, bo'ldi |
+| Oshxonaga ketgan, puli to'lanmagan | **O'chirish**: sabab va ko'pincha rahbar PIN'i |
+| Puli to'langan | **Qaytarish** |
+
+## Oshxonaga ketgan taomni o'chirish
+
+Savatda taomni tanlab, qizil savatchani bosing. Sababi so'raladi:
+
+![Bekor qilish sababi](../../../assets/kassa/sabab.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Tayyor sabablar | Mijoz bekor qildi, xato buyurtma, tugagan, narx xato |
+| 2 | Izoh | Xohlasangiz |
+| 3 | **Ombordan yechish** (Списать ингредиенты) | Taom **pishib bo'lgan** bo'lsa yoqing: go'sht baribir ketgan |
+| 4 | **Tasdiqlash** (Подтвердить) | Davom etish |
+
+Keyin PIN so'ralishi mumkin. Kassirda bu huquq bo'lmasa, **rahbar** o'z PIN'ini teradi:
+
+![Huquq yo'q](../../../assets/kassa/huquq.png)
+
+Rasmda kassir o'z PIN'ini tergan va kassa qizil yozuv bilan rad etgan: «Azikda tasdiqlash huquqi yo'q». Kimga ruxsat berish [Xodimlar](../../boshqaruv/xodimlar/#kimga-nima-ruxsat) da hal qilinadi.
+
+## To'langan chekni qaytarish
+
+1. **Yopilgan buyurtmalar** (Закрытые заказы) ni oching.
+
+![Yopilgan buyurtmalar](../../../assets/kassa/yopilgan.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Qidiruv | Chek raqami, xodim yoki taom |
+| 2 | **Yopilgan** (Закрыт) | Shu smenadagi cheklar |
+| 3 | **O'tgan kunlar** (Прошлые дни) | Kechagi va undan oldingi |
+| 4 | Chek | Ustiga bosing |
+
+2. Chekni ochib, **Qaytarish** ni bosing.
+
+![Chek](../../../assets/kassa/chek.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | To'lov | Qanday to'langan. Pul shu yo'l bilan qaytadi |
+| 2 | Tarix | Qachon ochilgan, qachon to'langan |
+| 3 | **Qayta chop etish** (Повторная печать) | Chek yo'qolsa |
+| 4 | **Qaytarish** | Qaytarish oynasi |
+
+3. Nima qaytishini belgilang.
+
+![Qaytarish](../../../assets/kassa/qaytarish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Belgi | Qaysi taom qaytadi |
+| 2 | Soni | 3 tadan 1 tasi |
+| 3 | **Mijoz olmadi** | Taom butun, masalliq omborga qaytadi |
+| 4 | **Yaroqsiz / tashlandi** | Taom tashlandi, omborga **qaytmaydi** |
+| 5 | Jami | Mehmonga beriladigan pul |
+
+:::danger[Boshida hamma taom belgilangan]
+Oyna ochilganda **butun chek** tanlangan bo'ladi. Bitta taom qaytsa, qolganlarining belgisini olib tashlang. Aks holda hamma pul qaytadi.
+:::
+
+Chegirma ham hisobga olinadi. Rasmda shashlik 20 000, lekin 10% chegirma bilan sotilgan, shuning uchun **18 000** qaytadi.
+
+:::caution[Kartaga qaytarish]
+Bank terminali kassaga ulanmagan bo'lsa, terminalda ham o'zingiz qaytarish qiling. Ulangan bo'lsa, **butun chek** terminal orqali o'zi qaytadi, chekning bir qismini esa baribir terminalda qo'lda qaytarasiz.
+:::
+
+## Hayotiy misollar
+
+### 1. Kuygan shashlik
+
+Mehmon bitta shashlikni qaytardi, puli to'langan. Bitta shashlik, sababi **Yaroqsiz / tashlandi**.
+
+**Natija:** mehmonga puli qaytdi, ombordagi go'sht esa ko'payib qolmadi.
+
+### 2. Noto'g'ri stol
+
+5-stol taomi 6-stolga urilgan. O'chirish shart emas: [stolni ko'chirasiz](../buyurtma/#boshqa-amallar).
+
+**Natija:** oshxonada chalkashlik yo'q, hisobotda bekor qilish ham yo'q.
+
+### 3. Shubhali bekor qilishlar
+
+Rahbar bir kassirda bekor qilish ko'pligini ko'rdi. [Nazorat](../../boshqaruv/hisobotlar/#nazorat) hisobotida sabab va summalarini tekshiradi.
+
+**Natija:** ayb kassirda emas, menyuda ekan: «Lag'mon»ning ikki xili yonma-yon turgani uchun adashishgan.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Rahbar yo'q, taomni o'chira olmayapman | Huquqi bor boshqa xodim PIN'i ham bo'ladi |
+| Qaytarishni bosdim, ikkinchi marta kerakmi? | Yo'q. «Возврат записан» chiqqan bo'lsa, yozilgan |
+| Qaytgan pul kechki hisobga kiradimi? | Ha, naqd qaytarilgani kassadan ayriladi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Buyurtmalar", ru: "Заказы", izoh: "rahbar hamma chekni ko'radi", sahifa: "kundalik/buyurtmalar" },
+  { nomi: "Hisobotlar", ru: "Отчеты", izoh: "kim ko'p bekor qilyapti", sahifa: "boshqaruv/hisobotlar" },
+]} />

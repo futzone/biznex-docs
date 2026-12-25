@@ -24,6 +24,20 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Telegram bot | Интеграции → Telegram Bot | tasdiqlangan |
 | Sozlamalar | Настройки | tasdiqlangan |
 
+## Kassa (Biznex Server va Cashier)
+
+| Sahifa | Ilova | Holat |
+|---|---|---|
+| Server va kassani ulash | Server, Cashier | tasdiqlangan |
+| Kirish va smena ochish | Cashier | tasdiqlangan |
+| Buyurtma olish | Cashier | tasdiqlangan |
+| To'lov va chek | Cashier | tasdiqlangan |
+| Bekor qilish va qaytarish | Cashier | tasdiqlangan |
+| Smenani yopish | Cashier | tasdiqlangan |
+| Printerlar va chek ko'rinishi | Server | tasdiqlangan |
+| Server ilovasi | Server | tasdiqlangan |
+| Kassa sozlamalari | Cashier | tasdiqlangan |
+
 ## Ma'lumotnomalar (Справочники)
 
 | Sahifa | Ekrandagi ruscha nomi | Holat |

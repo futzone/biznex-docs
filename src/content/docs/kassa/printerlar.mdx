@@ -1,0 +1,140 @@
+---
+title: Printerlar va chek ko'rinishi
+description: Qaysi taom qaysi printerdan chiqadi va chekda nima yoziladi
+sidebar:
+  order: 7
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Shashlik cheki mangalga, non cheki tandirga, mehmon cheki kassaga chiqishi kerak. Hammasi bitta printerdan chiqsa, oshpaz har safar kassaga yuguradi.
+
+Bu **server ilovasida** sozlanadi, **Printer guruhlari** bo'limida.
+
+:::note[Printer va oshxona ekrani — ikki xil narsa]
+- **Qog'oz chek** kerak bo'lsa, shu sahifa: server ilovasi → **Printer guruhlari**.
+- Oshpazda **ekran** (planshet) bo'lsa, taomlar [Oshxona](../../kundalik/oshxona/) bo'limida biriktiriladi.
+- Ikkalasi ham bo'lsa, ikkala joyda ham sozlaysiz.
+:::
+
+## Guruh nima?
+
+**Guruh** — «shu taomlar shu printerdan chiqsin» degan qoida. Masalan:
+
+| Guruh | Turi | Printer | Taomlar |
+|---|---|---|---|
+| Kassa | Kassa cheki | Kassadagi | Kerak emas |
+| Mangal | Taom cheki | Mangal yonidagi | Shashlik, qiyma kabob |
+| Oshxona | Taom cheki | Oshxonadagi | Osh, lag'mon, manti |
+
+## 1. Guruh oching
+
+**Printer guruhlari** da **Guruh qo'shish** ni bosing.
+
+![Printer guruhi qo'shish](../../../assets/kassa/printer-guruh.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Nomi** | «Mangal», «Kassa» |
+| 2 | **Tur** | **Taom cheki**: oshpazga. **Kassa cheki**: mehmonga, hisob va to'lov cheki |
+| 3 | **Printer qo'shish** | Pastdagi oyna |
+| 4 | **Qo'shish** | Guruhni saqlaydi |
+
+Eng kamida bitta **Kassa cheki** guruhi bo'lsin, aks holda mehmonga chek chiqmaydi.
+
+## 2. Printerni tanlang
+
+### Kompyuterga ulangan (USB)
+
+![Tizim printeri](../../../assets/kassa/printer-tizim.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Tizim printeri** | Windows'da o'rnatilgan printer |
+| 2 | **Tarmoq (TCP)** | Kabel yoki Wi-Fi orqali ulangan |
+| 3 | **Printer** | Ro'yxatdan tanlang. Ko'rinmasa, yonidagi yangilash belgisini bosing |
+| 4 | **Qo'shimcha** | Qog'oz eni 58 yoki 80 mm, yozuv kodlashi. Odatda tegilmaydi |
+
+Ro'yxat bo'sh bo'lsa, printer Windows'ga hali o'rnatilmagan.
+
+### Tarmoqdagi
+
+Oshxonadagi printer odatda shunday ulanadi.
+
+![Tarmoq printeri](../../../assets/kassa/printer-tarmoq.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Host** | Printer manzili, masalan 192.168.1.50. Printerning sinov chekida yozilgan bo'ladi |
+| 2 | **Port** | 9100, o'zgartirmang |
+
+## 3. Taomlarni biriktiring
+
+Guruh ochilgach, uning yonida to'rtta belgi chiqadi: **test chop**, **mahsulotlarni biriktirish**, **tahrirlash**, **o'chirish**.
+
+1. **Mahsulotlarni biriktirish** ni bosing.
+2. Shu printerdan chiqadigan taomlarni belgilang. Toifa nomi yonidagi belgi **butun toifani** tanlaydi.
+3. **Test chop** bilan qog'oz chiqishini tekshiring.
+
+:::danger[Yangi taom qo'shsangiz]
+Uni guruhga ham biriktiring. Hech qaysi guruhda bo'lmagan taom **qog'ozga chiqmaydi**: kassada sotiladi, oshpaz esa bilmaydi.
+:::
+
+## Chek ko'rinishi
+
+**Chek sozlamalari** bo'limi. O'ngda chek qanday chiqishi darrov ko'rinadi.
+
+![Chek ko'rinishi](../../../assets/kassa/chek-shabloni.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Chek turi | **Pre-chek**: to'lovdan oldingi hisob. **Kassa cheki**: to'lovdan keyin. **Taom cheki**: oshpazga |
+| 2 | **Saqlash** | O'zgarishlarni saqlaydi. Yonidagi belgi standart ko'rinishga qaytaradi |
+| 3 | **Chek telefon raqami** | Chekdagi raqam. Faqat shu yerda yoziladi, back office'dagi telefon chiqmaydi |
+| 4 | **Chek footer rasmi** | Chek pastidagi rasm, masalan Telegram botingiz QR kodi |
+| 5 | Ikki chiziq | Ushlab surib, qator o'rnini almashtirasiz |
+| 6 | Belgi | Olib tashlasangiz, qator chekda chiqmaydi |
+| 7 | **Qalin**, joylashuv | Qalin yozuv, chapda, markazda, o'ngda |
+| 8 | Kattaligi | Oddiy, katta, 2×, 3× |
+| 9 | **58mm, 80mm** | Qog'ozingiz eni bo'yicha ko'rish |
+
+Tepadagi **logotip** bu yerda emas, back office'dagi [Sozlamalar → Chop etish](../../boshqaruv/sozlamalar/#bolimlar) da yuklanadi.
+
+**Pre-chek** bo'limida qog'ozni butunlay o'chirsa ham bo'ladi. Unda **Hisob** tugmasi buyurtmani to'lovga tayyorlaydi, qog'oz esa chiqmaydi.
+
+## Hayotiy misollar
+
+### 1. Oshpaz raqamni ko'rmayapti
+
+Mangal tutunida mayda yozuv o'qilmaydi. **Taom cheki** da «Joy/Stol» qatorini **2×** va **Qalin** qilasiz.
+
+**Natija:** stol raqami ikki metrdan ko'rinadi.
+
+### 2. Yangi taom oshxonaga bormadi
+
+Menyuga norin qo'shildi. Mehmon yarim soat kutdi, oshpaz esa eshitmagan ham. Norin hech qaysi guruhda yo'q ekan.
+
+**Natija:** «Oshxona» guruhiga biriktirasiz. Keyingi buyurtma chekda chiqadi.
+
+### 3. Bitta taom ikki joyga
+
+Kabob mangalda pishadi, garnirini oshxona beradi. Taomni ikkala guruhga ham biriktirasiz.
+
+**Natija:** ikkala joyda ham chek chiqadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| «Чек не напечатан: чековый принтер не настроен» | **Kassa cheki** turidagi guruh yo'q yoki unda printer yo'q |
+| Hamma taom chiqyapti, bittasi yo'q | O'sha taom guruhga biriktirilmagan |
+| Test chiqdi, buyurtma chiqmayapti | Guruhga taomlar biriktirilganmi, tekshiring |
+| Yozuv chetidan kesilib qolyapti | Qog'oz eni noto'g'ri tanlangan: 58 yoki 80 mm |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Server ilovasi", izoh: "boshqa bo'limlari", sahifa: "kassa/server" },
+  { nomi: "Oshxona", ru: "Кухня", izoh: "oshpaz ekranlari", sahifa: "kundalik/oshxona" },
+  { nomi: "Kassa sozlamalari", izoh: "kassaning o'z printeri", sahifa: "kassa/sozlamalar" },
+]} />

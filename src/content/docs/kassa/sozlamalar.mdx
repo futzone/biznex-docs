@@ -1,0 +1,111 @@
+---
+title: Kassa sozlamalari
+description: Yozuv kattaligi, til, tayyor izohlar, printer, tarozi va bank terminali
+sidebar:
+  order: 9
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Yozuv maydami? Kassir har kuni «piyozsiz» deb qo'lda yozyaptimi? Bular shu yerda bir daqiqada to'g'rilanadi.
+
+Ish stolida **Sozlamalar** (Настройки) ni bosing. Bu yerdagi o'zgarishlarning ko'pi faqat **shu kassaga** ta'sir qiladi.
+
+## Ko'rinish
+
+![Kassa sozlamalari, tepa qismi](../../../assets/kassa/kassa-sozlama-1.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Kiosk rejim** (Режим киоска) | Butun ekran. Kassir boshqa dasturga chiqib ketmaydi. F11 ham shu |
+| 2 | **Interfeys o'lchami** (Размер интерфейса) | Yozuv va tugmalar kattaligi, 4 xil |
+| 3 | **Menyu rasmlari** (Фото в меню) | Taom kartasida rasmi chiqadi |
+| 4 | **Menyu sozlamalari** (Настройки меню) | Taomlar joylashuvi va rangi, pastda |
+| 5 | **Assorti** (Ассорти) | Bir bosishda bir nechta taom, pastda |
+| 6 | **Stol sozlamalari** (Настройки столов) | Zaldagi stol kartalari ko'rinishi |
+| 7 | **Virtual klaviatura** (Виртуальная клавиатура) | Sensorli ekranda kerak. Oddiy klaviatura bo'lsa, o'chiring |
+| 8 | **Eslatma tavsiyalari** (Быстрые примечания) | Tayyor izohlar: «piyozsiz», «achchiq kam». Kassir yozmaydi, tanlaydi |
+
+Pastroqda **Til** (Язык) va **Chek tili** (Язык чека) bor. Chekni mehmon o'qiydi, shuning uchun kassa ruscha, chek o'zbekcha bo'lishi mumkin.
+
+### Menyu ko'rinishi
+
+![Menyu sozlamalari](../../../assets/kassa/menyu-sozlama.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Bo'limlar | Toifalar, mahsulotlar, savat, yuqori qator, tugmalar |
+| 2 | **Joylashuvi** | Toifalar tepada, yonda yoki plitka bo'lib |
+| 3 | O'lchamlar | Yozuv va oraliqlar. Surib, natijasini darrov ko'rasiz |
+| 4 | **Standart** | Hammasini boshlang'ich holatga qaytaradi |
+
+Bir kassada chiroyli qilib sozlasangiz, tepadagi **Eksport** belgisi bilan faylga saqlab, boshqa kassada **Import** qilsa bo'ladi.
+
+### Assorti
+
+Mehmonlar doim birga oladigan taomlar: choy, non, achchiq-chuchuk. **Yangi assorti** (Новое ассорти) ochib, nomini va taomlarini qo'shasiz. Kassada u bitta tugma bo'lib chiqadi, bossangiz, uchalasi savatga tushadi.
+
+Narxi o'zgarmaydi, har taom o'z narxida.
+
+## Printer, ofitsiant va smenalar
+
+![Kassa sozlamalari, pastki qismi](../../../assets/kassa/kassa-sozlama-2.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Test chop etish** (Тестовая печать) | Server printeridan sinov cheki |
+| 2 | **Lokal printer** (Локальный принтер) | Shu kassaning **o'z** printeri. Ikkita kassa bo'lsa, har biri o'zidan chiqaradi |
+| 3 | **Ofitsiant to'lov qabul qila oladi** (Официант может принимать оплату) | O'chiq bo'lsa, pulni faqat kassir va menejer oladi. Yoqish uchun **menejer PIN'i** kerak |
+| 4 | **Ochiq smenalar** (Открытые смены) | Boshqa kassada yopilmay qolgan smenani majburiy yopish |
+| 5 | **Yangilanishni tekshirish** (Проверить обновления) | Yangi versiya. Ish tugagandan keyin qiling |
+
+Lokal printer sozlanmasa, chek server orqali chiqadi. Oshxona cheklari esa har doim [server ilovasida](../printerlar/) sozlanadi.
+
+## Tarozi va bank terminali
+
+Bular faqat **Windows** kassada chiqadi.
+
+| Qurilma | Nima beradi |
+|---|---|
+| **Elektron tarozi** (Электронные весы) | Kiloga sotiladigan taomda vazn o'zi yoziladi |
+| **Bank terminali** (Банковский терминал) | Karta to'lovida summa terminalga **o'zi boradi**, kassir termaydi |
+
+Ikkalasida ham qurilma ulangan **COM-port** ni ro'yxatdan tanlaysiz. Terminalda **Portni sinash** (Проверить порт) tugmasi bor.
+
+Bank terminalini avval **Biznex** filialingiz uchun yoqib berishi kerak. Yoqilmagan bo'lsa, karta to'lovi odatdagidek: kassir summani terminalda o'zi teradi.
+
+## Hayotiy misollar
+
+### 1. Ko'zoynak taqadigan kassir
+
+Yozuvlar mayda, adashyapti. **Interfeys o'lchami** ni **Katta** (Крупный) qilasiz.
+
+**Natija:** xato urishlar kamayadi. Boshqa kassadagi yozuv o'zgarmaydi.
+
+### 2. Yopilmay qolgan smena
+
+Ikkinchi kassa kechqurun o'chib qolgan, smenasi ochiq. Birinchi kassada **Ochiq smenalar** ga kirib, pulini sanab yopasiz.
+
+**Natija:** ochiq buyurtmalari keyingi smenaga o'tadi, yo'qolmaydi.
+
+### 3. Hamma «choy, non, salat» deydi
+
+Har stolda uch marta bosish kerak. «Dasturxon» degan assorti ochasiz.
+
+**Natija:** bitta bosish. Tushlikda navbat tezroq yuradi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Tarozi va terminal bo'limi yo'q | Kassa Windows'da emas yoki terminal hali yoqilmagan |
+| Ba'zi bandlar menda ko'rinmayapti | Huquqqa bog'liq. Rahbardan so'rang |
+| Sozlamani buzib qo'ydim | Menyu sozlamalarida **Standart** ni bosing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Server ilovasi", izoh: "hamma kassaga tegishli sozlamalar", sahifa: "kassa/server" },
+  { nomi: "Printerlar va chek ko'rinishi", izoh: "oshxona va kassa cheklari", sahifa: "kassa/printerlar" },
+  { nomi: "Sozlamalar", ru: "Настройки", izoh: "back office'dagi sozlamalar", sahifa: "boshqaruv/sozlamalar" },
+]} />

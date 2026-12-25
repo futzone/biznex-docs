@@ -1,0 +1,137 @@
+---
+title: Buyurtma olish
+description: Stolni tanlash, taom qo'shish, izoh yozish va oshxonaga yuborish
+sidebar:
+  order: 3
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+2-stolga to'rt kishi o'tirdi: uchta shashlik, bitta osh, bitta lag'mon, limon. Shashlikning biri piyozsiz. Shuni bir daqiqada oshxonaga yetkazamiz.
+
+## 1. Stolni tanlang
+
+**Zal sxemasi** (Схема зала) ni oching.
+
+![Stollar](../../../assets/kassa/zal.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Zallar | Yonidagi son: band stollar / hammasi |
+| 2 | Filtr | Bo'sh, band, bron qilingan |
+| 3 | Qizil stol | **Band.** Summasi, kim xizmat qilayotgani va necha daqiqa o'tgani ko'rinadi |
+| 4 | **Tez chek** (Быстрый чек) | Stolsiz, olib ketishga |
+
+Yashil stol bo'sh. Ustiga bossangiz, menyu ochiladi.
+
+## 2. Taomlarni qo'shing
+
+Taom ustiga bosing, u o'ngdagi savatga tushadi. Yana bossangiz, soni ko'payadi.
+
+![Buyurtma oynasi](../../../assets/kassa/buyurtma.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Qidiruv | Taom nomi |
+| 2 | Toifalar | Ichimliklar, milliy taomlar |
+| 3 | Buyurtma | Raqami, stoli, kim ochgani |
+| 4 | **− +** | Soni. Oldin savatdagi taom ustiga bosing. **123** sonni yozish uchun |
+| 5 | Quti | Shu taomni olib ketishga |
+| 6 | Qalam | Oshpazga izoh |
+| 7 | Savatcha | Taomni o'chirish |
+| 8 | **Chegirma, xizmat haqi** | Chegirmaga bossangiz, oynasi ochiladi |
+| 9 | **Saqlash** (Сохранить) | Oshxonaga yuboradi |
+| 10 | **Hisob** (Счет) | Mehmonga hisob |
+
+### O'lchami va qo'shimchasi bor taomlar
+
+Lag'monni bossangiz, avval o'lchami so'raladi (kichik, o'rta, katta), keyin qo'shimchalari:
+
+![Qo'shimchalar](../../../assets/kassa/qoshimcha.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Allergenlar** (Аллергены) | Mehmon so'rasa, shu yerdan aytasiz |
+| 2 | Pullik qo'shimcha | Go'sht +15 000 |
+| 3 | **Bepul: 1** (Бесплатно) | Bitta salat bepul. Yonida narxi tursa ham, qo'shilmaydi |
+| 4 | **Savatga qo'shish** | Yakuniy narxi bilan |
+
+Ba'zi taomda qo'shimchani tanlash **majburiy**: osh salatsiz qo'shilmaydi. **Далее** tugmasi kulrang tursa, tanlov qilinmagan.
+
+## 3. Oshxonaga yuboring
+
+**Saqlash** ni bosing. «Oshxonaga yuborildi» (Отправлено на кухню) chiqadi, taomlarda holat paydo bo'ladi:
+
+![Oshxonaga yuborildi](../../../assets/kassa/yuborildi.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Kutilmoqda** (Ожидает) | Oshpaz hali boshlamagan |
+| 2 | Izoh | Oshpaz ham ko'radi |
+
+Mehmon yana nimadir so'rasa, o'sha stolni ochib qo'shasiz va yana **Saqlash**.
+
+:::caution[Saqlashni unutmang]
+Saqlanmagan taom oshxonaga **bormaydi**. Tugma ko'k bo'lsa, hali yuborilmagan.
+:::
+
+## Boshqa amallar
+
+Yuqoridagi **uch nuqta**:
+
+![Buyurtma menyusi](../../../assets/kassa/menyu.png)
+
+| № | Band | Qachon kerak |
+|---|---|---|
+| 1 | **Olib ketish** (С собой) | Mehmon o'tirmay ketadigan bo'ldi |
+| 2 | **Stolni ko'chirish** (Перенести стол) | Boshqa stolga o'tishdi |
+| 3 | **Bo'lish** (Разделить) | Har kim o'ziga to'laydi. [To'lov](../tolov/#hisobni-bolish) da |
+| 4 | **Chegirma** (Скидка) | [To'lov](../tolov/#chegirma) da |
+| 5 | **Mehmonlar soni** (Количество гостей) | Hisobotda ko'rinadi |
+| 6 | **Bekor qilish** (Отмена) | [Butun buyurtmani](../qaytarish/) |
+| 7 | **Stop-list** (Стоп-лист) | Taom tugadi, hech kim sotmasin |
+
+Ko'chirishda bo'sh stolni bosasiz, bo'ldi:
+
+![Stol ko'chirish](../../../assets/kassa/kochirish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Qidiruv | Stol raqami |
+| 2 | Stol | Qaysi stolga o'tkaziladi |
+
+## Hayotiy misollar
+
+### 1. Alohida hisob so'rashdi
+
+Bitta stolda ikki do'st, har biri o'ziga to'laydi. Yuqoridagi **+ Hisob** (+ Счет) bilan shu stolga ikkinchi hisob ochasiz.
+
+**Natija:** stol bitta, chek ikkita.
+
+### 2. Yarmi uyga
+
+To'rtta mantidan ikkitasi olib ketishga. Alohida qator qilib qo'shib, qutini bosasiz.
+
+**Natija:** oshpaz qaysi birini idishga solishni ko'radi.
+
+### 3. Osh tugadi
+
+Soat 14:00, qozon bo'shadi. **Stop-list** ga qo'shasiz.
+
+**Natija:** boshqa kassada ham «tugagan» bo'lib ko'rinadi. Ofitsiant yo'q taomni va'da qilib qo'ymaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Taom bosilsa, qo'shilmayapti | Tanlov oynasi ochilgan. Majburiy qo'shimchani tanlang |
+| Taomlar xira, bosilmaydi | Hisob chiqarilgan. **Ochish** (Открыть) ni bosing |
+| Yozish uchun klaviatura kirillcha | Pastki chap burchakdagi globusni bosing |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "To'lov va chek", izoh: "keyingi qadam", sahifa: "kassa/tolov" },
+  { nomi: "Stollar", ru: "Столы", izoh: "zal va stollarni qo'shish", sahifa: "kundalik/stollar" },
+  { nomi: "Oshxona", ru: "Кухня", izoh: "taom qaysi oshpazga chiqadi", sahifa: "kundalik/oshxona" },
+]} />

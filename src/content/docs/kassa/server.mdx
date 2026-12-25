@@ -1,0 +1,145 @@
+---
+title: Server ilovasi
+description: Biznex Server'ning har bo'limi, nima tekshiriladi va nimaga tegilmaydi
+sidebar:
+  order: 8
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Server ilovasini har kuni ochish shart emas, u o'zi ishlaydi. Bu yerga **kassa ulanmay qolsa**, **printer qo'shilsa** yoki **internet uzilsa** kirasiz.
+
+## Bo'limlar
+
+| Bo'lim | Nima uchun | Kimga |
+|---|---|---|
+| **Overview** | Server ishlayaptimi | Hammaga |
+| **Tashkilot va filial** | Qaysi filialga ulangan | O'rnatishda |
+| **Ulanishlar** | Qaysi kassalar ulangan | Kassa ulanmasa |
+| **Sync / Outbox** | Savdo bulutga ketyaptimi | Internet uzilganda |
+| **Discovery / QR** | Kassani QR bilan ulash | O'rnatishda |
+| **Printer guruhlari** | Qaysi taom qaysi printerga | [Alohida sahifada](../printerlar/) |
+| **Chek sozlamalari** | Chekda nima yoziladi | [Alohida sahifada](../printerlar/#chek-korinishi) |
+| **KDS guruhlar** | Oshpaz ekranlari ro'yxati, faqat ko'rish | [Oshxona](../../kundalik/oshxona/) da o'zgaradi |
+| **Sozlamalar** | Til va kassa qoidalari | Bir marta |
+| **Yangilanishlar** | Yangi versiya | Vaqti-vaqti bilan |
+| **Cloud, Limitlar, Loglar** | Texnik ma'lumot | Biznex yordamchisi so'rasa |
+
+## Ishlayaptimi? Bir qarashda
+
+Tepada ikki belgi turadi:
+
+![Server holati](../../../assets/kassa/server-holat.png)
+
+| № | Belgi | Yashil | Yashil emas |
+|---|---|---|---|
+| 1 | **Online** | Server ishlayapti | Kassalar ishlamaydi. Ilovani qayta oching |
+| 2 | **Cloud online** | Internet bor | Kassalar **ishlayveradi**, savdo navbatda turadi |
+
+## Ulanishlar
+
+![Ulangan qurilmalar](../../../assets/kassa/ulanishlar.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Soni | Nechta qurilma ulangan |
+| 2 | Qurilma | Kassir, oshxona, ofitsiant yoki mijoz ekrani |
+| 3 | **online** | Hozir aloqada |
+
+Kassangiz ro'yxatda yo'q bo'lsa, u boshqa tarmoqda. [Qayta ulang](../ulash/#2-kassani-ulash).
+
+## Savdo bulutga ketyaptimi?
+
+**Sync / Outbox** bo'limi.
+
+![Sinxronlash](../../../assets/kassa/sync.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Pending** | Navbatda turgan yozuvlar. **0** bo'lsa, hammasi ketgan |
+| 2 | **Last drain failed** | Ketmay qolganlari. 0 bo'lishi kerak |
+| 3 | **Last success** | Menyu oxirgi marta qachon yangilangan |
+| 4 | **Pull** | Menyu, stol va xodimlarni hozir yangilash |
+
+Back office'da narxni o'zgartirdingiz, kassada eskisi turibdi? Odatda bir necha soniyada o'zi yangilanadi. Yangilanmasa, **Pull** ni bosing.
+
+:::tip[Internet uzildi]
+Vahima qilmang. **Pending** o'sib boradi: 5, 12, 40. Internet kelgach, o'zi 0 ga tushadi. Shu vaqt ichida **chiqish** va **tozalash** ni bosmang.
+:::
+
+## Sozlamalar
+
+Tepada **Til** bor: o'zbekcha, kirill, ruscha, inglizcha. Undan pastdagi uchtasi kassaga ta'sir qiladi:
+
+![Kassa qoidalari](../../../assets/kassa/server-sozlama.png)
+
+| № | Sozlama | Yoqilsa |
+|---|---|---|
+| 1 | **Xodim rejimi (faqat PIN)** | Kassir ismini tanlamaydi, darrov PIN teradi. Xodim ko'p bo'lsa, tezroq |
+| 2 | **Majburiy buyurtmani yopish** | Kassir **boshqa ofitsiantning** buyurtmasidan ham to'lov oladi. Ofitsiant ketib qolganda kerak |
+| 3 | **Zalda stol vaqtini ko'rsatish** | Band stolda «1 soat 35 daq» chiqadi |
+
+**Bind sozlamalari**, **Cloud WebSocket** va **Lifecycle interval'lari** ga tegmang. Ularni faqat Biznex yordamchisi o'zgartiradi: xato qiymatda hamma kassa uziladi.
+
+### Xavfli tugmalar
+
+![Xavfli tugmalar](../../../assets/kassa/server-tozalash.png)
+
+| № | Tugma | Nima qiladi |
+|---|---|---|
+| 1 | **Tozalash** | Shu kompyuterdagi buyurtma, smena va to'lovlarni **o'chiradi** |
+| 2 | **Reset to defaults** | Texnik sozlamalarni boshlang'ich holatga qaytaradi. Kassalar qisqa vaqt uziladi |
+
+:::danger[Chiqish ham o'chiradi]
+O'ng yuqoridagi **chiqish** belgisi oddiy chiqish emas: kompyuterdagi hamma ma'lumotni o'chiradi. Bulutga ketmagan savdo **qaytmaydi**.
+
+Chiqish yoki tozalashdan oldin: smenalar yopiq va **Pending: 0** bo'lsin. Aks holda dastur to'xtatadi va ogohlantiradi. «Baribir» degan tugmani bosmang.
+:::
+
+## Yangilanish
+
+![Yangilanishlar](../../../assets/kassa/yangilanish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Joriy versiya** | Yordam so'raganda shu raqamni ayting |
+| 2 | **Yangilanishni tekshirish** | Yangisi bormi |
+
+Yangilanish vaqtida kassalar qisqa muddat uziladi. **Ish tugagandan keyin** qiling.
+
+## Hayotiy misollar
+
+### 1. Internet ikki soat yo'q edi
+
+Tushlikda provayder uzildi. Kassalar ishladi, 38 ta chek urildi. Rahbar uydan qaraydi: savdo to'xtab qolgandek.
+
+**Natija:** 15:00 da internet keldi, **Pending** 0 ga tushdi, rahbarda hamma chek o'z vaqti bilan ko'rindi.
+
+### 2. Ofitsiant ketib qoldi
+
+7-stol hisob so'rayapti, uni ochgan ofitsiant esa ketgan. Kassir to'lov ololmayapti. **Majburiy buyurtmani yopish** ni yoqasiz.
+
+**Natija:** ogohlantirish chiqadi, kassir tasdiqlab, pulni oladi. Kim yopgani yozib qo'yiladi.
+
+### 3. Kompyuterni almashtirish
+
+Eski kompyuter sekin. Avval smenalarni yopib, **Pending: 0** ni ko'rasiz. Keyin yangisiga serverni o'rnatib, akkauntga kirasiz.
+
+**Natija:** menyu, stol va xodimlar o'zi yuklanadi. Printerlarni esa qaytadan qo'shasiz.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Serverni yopib qo'ysam bo'ladimi? | Yo'q, kassalar to'xtaydi. **Serverni to'xtatish** faqat ta'mirlash uchun |
+| Boshqa filialga o'tkazmoqchiman | **Tashkilot va filial** da. Smenalar yopiq va hamma savdo bulutga ketgan bo'lishi kerak |
+| «Cloud sessiyasi tugagan» | Akkaunt paroli o'zgargan. Qayta kiring, savdolar joyida qoladi |
+| KDS guruhlarda «biriktirilmagan mahsulotlar» | Ular oshpaz **ekranida** ko'rinmaydi. Faqat qog'oz chek ishlatsangiz, e'tibor bermang |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Server va kassani ulash", izoh: "birinchi marta o'rnatish", sahifa: "kassa/ulash" },
+  { nomi: "Printerlar va chek ko'rinishi", izoh: "qaysi taom qaysi printerga", sahifa: "kassa/printerlar" },
+  { nomi: "Kassa sozlamalari", izoh: "Cashier ilovasining o'zida", sahifa: "kassa/sozlamalar" },
+]} />

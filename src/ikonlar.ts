@@ -1,7 +1,7 @@
 // Har sahifaning ikoni ilovadagi yon panel bilan bir xil (biznex-cloud:
 // apps/back-office/src/i18n/navigation.ts). Yangi sahifa ochilganda shu yerga qo'shiladi.
 import {
-  AlertTriangle, ArrowRightLeft, BadgeCheck, Banknote, Bot, ChartColumn, Settings, Plug, BookMarked, BookOpen, Boxes, Building2, Calculator, Calendar, ChefHat,
+  AlertTriangle, ArrowRightLeft, BadgeCheck, Banknote, Bot, ChartColumn, Printer, Server, Settings2, MonitorSmartphone, KeyRound, ShoppingCart, CreditCard, LockKeyhole, Settings, Plug, BookMarked, BookOpen, Boxes, Building2, Calculator, Calendar, ChefHat,
   ClipboardCheck, ClipboardList, DollarSign, ExternalLink, Factory, FileBarChart, FileText, Flame, History, House,
   Layers, LayoutDashboard, LayoutGrid, List, Package, Percent, Receipt, Recycle, Redo2, Rocket, Ruler, Scale, ScanLine, Shapes, ShoppingBag,
   SlidersHorizontal, Smartphone, Sparkles, Split, Store, Tag, Tags, Trash2, TrendingUp, Truck, Undo2, UserCircle, Users, Briefcase, UtensilsCrossed,
@@ -15,6 +15,7 @@ export const BOLIMLAR: Record<string, { nomi: string; ikon: Ikon }> = {
   boshlash: { nomi: 'Boshlash', ikon: Rocket },
   kundalik: { nomi: 'Kundalik ish', ikon: Store },
   boshqaruv: { nomi: 'Boshqaruv', ikon: Briefcase },
+  kassa: { nomi: 'Kassa', ikon: Calculator },
   malumotnomalar: { nomi: "Ma'lumotnomalar", ikon: BookMarked },
   narxlar: { nomi: 'Ichki narxlar', ikon: DollarSign },
   omborlar: { nomi: 'Omborlar', ikon: Building2 },
@@ -27,6 +28,15 @@ const SAHIFALAR: Record<string, Ikon> = {
   '': House,
   'boshlash/ishni-boshlash': Rocket,
   'boshlash/menyu-turi': Layers,
+  'kassa/ulash': MonitorSmartphone,
+  'kassa/smena-ochish': KeyRound,
+  'kassa/buyurtma': ShoppingCart,
+  'kassa/tolov': CreditCard,
+  'kassa/qaytarish': Undo2,
+  'kassa/smena-yopish': LockKeyhole,
+  'kassa/printerlar': Printer,
+  'kassa/server': Server,
+  'kassa/sozlamalar': Settings2,
   'kundalik/dashboard': LayoutDashboard,
   'hisobotlar/sozlanadigan-hisobotlar': SlidersHorizontal,
   'hisobotlar/tovarning-taomlarga-kirishi': Calculator,

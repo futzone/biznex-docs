@@ -1,0 +1,90 @@
+---
+title: Kirish va smena ochish
+description: PIN-kod bilan kirish, boshlang'ich pul va ish stoli
+sidebar:
+  order: 2
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Soat 9:00. Kassir keldi, tunda qoldirilgan mayda pulni sanadi: 200 000. Endi shuni kassaga aytish kerak, aks holda kechqurun hisob chiqmaydi.
+
+## 1. Ismingizni tanlang
+
+![Kim ishlaydi](../../../assets/kassa/kim.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Xodim kartasi | O'z ismingizni bosing |
+| 2 | Chiqish | Boshqa serverga ulanish. Kundalik ishda kerak emas |
+
+## 2. PIN-kodni tering
+
+![PIN-kod](../../../assets/kassa/pin.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **PIN-kod** | 4 ta raqam. Uni [Xodimlar](../../boshqaruv/xodimlar/#xodim-qoshish) bo'limida rahbar beradi |
+| 2 | **C** | Hammasini o'chirib, qaytadan |
+| 3 | Telefon | Biznex yordam markazi |
+| 4 | Chiqish | Boshqa serverga ulanish |
+
+:::danger[PIN'ni hech kimga aytmang]
+Kim nima qilgani PIN bo'yicha yoziladi. Hamkasbingiz sizning PIN'ingiz bilan chegirma bersa, javobni siz berasiz.
+:::
+
+## 3. Smenani oching
+
+![Smena ochish](../../../assets/kassa/smena-ochish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Boshlang'ich naqd pul** (Касса на начало) | Kassadagi pulni **sanab** yozing. **00** tugmasi ikkita nol qo'yadi |
+| 2 | **Smena ochish** (Открыть смену) | Tayyor |
+
+Kassa bo'sh bo'lsa, 0 qoldiring. Smena ochilmaguncha buyurtma olib bo'lmaydi.
+
+## Ish stoli
+
+![Ish stoli](../../../assets/kassa/ish-stoli.png)
+
+| № | Bo'lim | Ichida nima |
+|---|---|---|
+| 1 | **Kassa** (Касса) | Ochiq va yopilgan buyurtmalar, stolsiz tez chek, olib ketish, yetkazib berish, qarzlar |
+| 2 | **Mehmonlar** (Гости) | Zal sxemasi va [bronlar](../../kundalik/bronlar/) |
+| 3 | **Oshxona** (Кухня) | Pishgan, mehmonga berilishi kerak bo'lgan taomlar |
+| 4 | Ismingiz | Smena qachon ochilgani |
+| 5 | **Smenani yopish** (Закрыть смену) | [Kun oxirida](../smena-yopish/) |
+
+Ba'zi bandlar huquqqa qarab chiqadi. Masalan, **Kirim / Chiqim** (Внесение / изъятие) ruxsati bor kassirdagina ko'rinadi.
+
+O'ng yuqoridagi **qulf** belgisi kassani qulflaydi. Joyingizdan tursangiz, bosib keting. Bosmasangiz ham bir necha daqiqadan keyin o'zi qulflanadi.
+
+## Hayotiy misollar
+
+### 1. Pulni sanamay ochdi
+
+Kassir shoshib 0 deb ochdi, kassada esa 200 000 bor edi. Kechqurun 200 000 **ortiqcha** chiqdi.
+
+**Natija:** o'g'irlik ham, xato savdo ham yo'q, lekin yarim soat qidirishdi. Ochishda sanash bir daqiqa oladi.
+
+### 2. Kassir almashdi
+
+Tushda ikkinchi kassir keldi. Birinchisi smenasini yopib topshiradi, ikkinchisi o'z PIN'i bilan kirib, yangisini ochadi.
+
+**Natija:** kamomad chiqsa, kimning smenasida ekani aniq.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Ismim ro'yxatda yo'q | Rahbar xodimni qo'shmagan yoki faolsizlantirgan |
+| «Bu PIN bir nechta xodimga tegishli» | Ikki kishiga bir xil PIN berilgan. Rahbar bittasini o'zgartirsin |
+| Boshlang'ich pulni xato yozdim | Smenani yopib, qaytadan oching |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Buyurtma olish", izoh: "keyingi qadam", sahifa: "kassa/buyurtma" },
+  { nomi: "Xodimlar", ru: "Сотрудники", izoh: "PIN-kod va huquqlar", sahifa: "boshqaruv/xodimlar" },
+]} />

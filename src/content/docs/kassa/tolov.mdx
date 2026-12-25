@@ -1,0 +1,127 @@
+---
+title: To'lov va chek
+description: Hisob chiqarish, naqd va karta, aralash to'lov, chegirma va hisobni bo'lish
+sidebar:
+  order: 4
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+2-stol hisob so'radi: 143 000. Doimiy mehmon, 10% chegirma. 200 000 berdi. Qaytim qancha? Hisoblab o'tirmaysiz.
+
+## 1. Hisob chiqaring
+
+**Hisob** (Счет) ni bosing. Mehmonga dastlabki chek chiqadi, buyurtma **muzlaydi**: taom qo'shib yoki o'chirib bo'lmaydi.
+
+![Hisob chiqarildi](../../../assets/kassa/hisob.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Chegirma** (Скидка) | 14 300 ayrilgan |
+| 2 | **Ochish** (Открыть) | Mehmon yana choy so'radi. Muzdan chiqarib, qo'shasiz |
+| 3 | **To'lash** (Оплатить) | To'lov oynasi |
+
+Tez chekda hisob bosqichi yo'q, darrov **To'lash** turadi.
+
+## 2. Pulni oling
+
+![To'lov oynasi](../../../assets/kassa/tolov.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Qaytim** | **O'zi hisoblaydi**: 200 000 − 128 700 = 71 300 |
+| 2 | To'lov turi | Naqd, karta va boshqalar. Ro'yxat [Sozlamalar](../../boshqaruv/sozlamalar/#tolov-turlari) da |
+| 3 | Tayyor summalar | 50, 100, 200 ming. **Aniq** — qaytimsiz |
+| 4 | **Bo'lish** | Hisobni odamlarga bo'lish |
+| 5 | **Chek chiqariladi** | Bossangiz, cheksiz bo'ladi |
+| 6 | **To'liq to'lash** (Оплатить полностью) | Yakunlaydi |
+
+«Chek yopildi» (Чек закрыт) chiqsa, tayyor. Stol yana bo'sh.
+
+:::note[Karta]
+Kassaga [bank terminali ulangan](../sozlamalar/#tarozi-va-bank-terminali) bo'lsa, summa terminalga o'zi boradi. Ulanmagan bo'lsa, kassa pul yechilganini bilmaydi: **avval terminaldan** o'tkazing, chek chiqqanini ko'ring, keyin bu yerda yakunlang.
+:::
+
+## Yarmi naqd, yarmi karta
+
+Hisob 63 000. Mehmonda 30 000 naqd bor.
+
+![Aralash to'lov](../../../assets/kassa/aralash.png)
+
+1. **Naqd** da 30 000 yozib, **Qo'shish** (Добавить) ni bosing (1).
+2. **Karta** ni tanlang (2). Qolgan 33 000 o'zi chiqadi. Naqd qismi pastda turadi (3), xato bo'lsa, yonidagi × bilan o'chiring.
+3. **To'liq to'lash** (4).
+
+## Chegirma
+
+Savat pastidagi **Chegirma** (Скидка) ga bosing.
+
+![Chegirma](../../../assets/kassa/chegirma.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Foiz | Yozasiz yoki 5, 10, 15% ni bosasiz |
+| 2 | Summa | Foiz o'rniga so'mda. Faqat bittasi ishlaydi |
+| 3 | Natija | Qancha ayrilishi |
+| 4 | **Qo'llash** (Применить) | Tasdiqlash |
+
+Yonidagi **Promokod** bo'limi kod bilan kelgan mehmonga. Chegirmalar [Hisobotlar → Nazorat](../../boshqaruv/hisobotlar/#nazorat) da xodim bo'yicha ko'rinadi.
+
+## Hisobni bo'lish
+
+![Hisobni bo'lish](../../../assets/kassa/bolish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Necha kishi | 2 dan 5 gacha yoki + bilan ko'proq |
+| 2 | Har kishiga | Teng bo'linadi |
+| 3 | **Tasdiqlash** (Подтвердить) | Keyin har biri o'z yo'li bilan to'laydi |
+
+Teng emas, har kim **o'zi yeganiga** to'lasa, boshidan [alohida hisob](../buyurtma/#1-alohida-hisob-sorashdi) oching.
+
+## Olib ketish buyurtmasi
+
+Olib ketishda to'lov olingani buyurtma tugagani emas: taom hali tayyorlanyapti. U **Ochiq buyurtmalar** (Открытые заказы) da turadi.
+
+![Olib ketish](../../../assets/kassa/olib-ketish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Yakunlash** | Mehmon taomini oldi |
+| 2 | **Bekor qilish** | Olmaydigan bo'ldi |
+
+## Hayotiy misollar
+
+### 1. «Ertaga beraman»
+
+Doimiy mehmonning puli yetmadi. To'lov turida **Qarz** ni tanlab, kimligini ko'rsatasiz.
+
+**Natija:** qarz [Moliya](../../boshqaruv/moliya/#qarzlar) da turadi, daftar kerak emas.
+
+### 2. Yana bitta choy
+
+Hisob chiqdi, mehmon choy so'radi. **Ochish**, choy qo'shish, **Saqlash**, qayta **Hisob**.
+
+**Natija:** choy chekka tushadi, tekinga ketmaydi.
+
+### 3. Chek qog'ozi tugadi
+
+To'lov o'tdi, chek chiqmadi. Qog'oz qo'yib, yopilgan chekni ochasiz va **Qayta chop etish** (Повторная печать).
+
+**Natija:** ikkinchi marta to'lov olinmaydi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Bizda Payme yo'q, tugmasi turibdi | Rahbar [Sozlamalar](../../boshqaruv/sozlamalar/#tolov-turlari) da o'chiradi |
+| To'lov turini xato tanladim | Chekni [qaytarib](../qaytarish/), qaytadan uring |
+| «Чек не напечатан» | [Printer](../printerlar/) sozlanmagan yoki o'chiq. Savdo saqlangan |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Bekor qilish va qaytarish", izoh: "xato bo'lsa nima qilish", sahifa: "kassa/qaytarish" },
+  { nomi: "Smenani yopish", izoh: "kun oxiri", sahifa: "kassa/smena-yopish" },
+  { nomi: "Sozlamalar", ru: "Настройки", izoh: "to'lov turlari", sahifa: "boshqaruv/sozlamalar" },
+]} />

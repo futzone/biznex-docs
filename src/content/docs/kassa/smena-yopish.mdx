@@ -1,0 +1,89 @@
+---
+title: Smenani yopish
+description: Pulni sanash, kassada qoldirish va smenani topshirish
+sidebar:
+  order: 6
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Soat 23:00. Oxirgi mehmon ketdi. Endi eng muhim besh daqiqa: pulni sanab, smenani topshirish.
+
+## Yopishdan oldin
+
+1. **Ochiq buyurtmalar** (Открытые заказы) 0 bo'lsin. Olib ketish buyurtmalarini [yakunlang](../tolov/#olib-ketish-buyurtmasi).
+2. Kassadan suv yoki non uchun pul olingan bo'lsa, **Kirim / Chiqim** da yozilganini tekshiring.
+
+## 1. Smenani yopish
+
+Ish stolida **Smenani yopish** (Закрыть смену) ni bosing.
+
+![Smena haqida](../../../assets/kassa/yopish-1.png)
+
+Smena vaqti va cheklar soni chiqadi. **Kassani sanash** (Подсчет кассы, 1) ni bosing.
+
+## 2. Pulni sanang
+
+![Kassani sanash](../../../assets/kassa/yopish-2.png)
+
+| № | Ekranda | Nima yoziladi |
+|---|---|---|
+| 1 | Sanalgan pul | Kassadagi **hamma** naqd pul |
+| 2 | **Kassada qoladi** (Остается в кассе) | Ertangi qaytim uchun qoldirilgani |
+| 3 | Topshiriladi | O'zi hisoblaydi: 340 700 − 200 000 = 140 700 |
+| 4 | Yopilmagan buyurtmalar | Keyingi smenaga o'tsinmi. **Yo'q** desangiz, avval ularni yopasiz |
+| 5 | **Smenani yopish** (Закрыть смену) | Tasdiqlash |
+
+:::note[Nega kassa «qancha bo'lishi kerak»ni aytmaydi?]
+Ataylab shunday. Kassir sonni ko'rsa, sanamay o'shani yozib qo'yardi. Summani ko'rish alohida huquq bilan beriladi.
+:::
+
+## 3. Tayyor
+
+![Smena yopildi](../../../assets/kassa/yopildi.png)
+
+**Yakunlash** (Завершить) ni bosing. Kassa xodim tanlash ekraniga qaytadi.
+
+## Rahbar nimani ko'radi?
+
+[Moliya → Smenalar](../../boshqaruv/moliya/#kassa-smenasi) da shu smena chiqadi. Rasmlardagi smena misolida:
+
+| | So'm |
+|---|---|
+| Ertalab bor edi | 200 000 |
+| + Naqd savdo | 158 700 |
+| − Naqd qaytarilgan | 18 000 |
+| **Bo'lishi kerak** | **340 700** |
+| Kassir sanadi | 340 700 |
+| **Farq** | **0, «Aniq»** |
+
+Karta puli (103 000) bu hisobga kirmaydi, u bankka tushadi.
+
+## Hayotiy misollar
+
+### 1. 50 000 kam
+
+Kassir 290 700 sanadi. Qayta sanadi, o'sha son. Esladi: tushda non uchun 50 000 olingan, yozilmagan.
+
+**Natija:** yopishdan **oldin** chiqimni yozadi, farq 0 bo'ladi. Smena yopilgach, buni tuzatib bo'lmaydi.
+
+### 2. Hali o'tirgan stol
+
+23:00 da kassir almashadi, 7-stol esa hali ovqatlanyapti. **Ha, o'tkazilsin** (Да, перенести) ni tanlaydi.
+
+**Natija:** stol keyingi kassirga o'tadi, puli uning smenasiga tushadi.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Tugma kulrang | Summa yozilmagan. Pul bo'lmasa ham **0** yozing |
+| Xato son yozib yopdim | Smena qayta ochilmaydi. Rahbarga ayting |
+| Smenani yopmay ketibman | Ertaga pulni sanab yoping. Tushum ochilgan kuniga yoziladi |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Moliya", ru: "Финансы", izoh: "Z-hisobot va kamomad", sahifa: "boshqaruv/moliya" },
+  { nomi: "Kirish va smena ochish", izoh: "ertangi kun", sahifa: "kassa/smena-ochish" },
+]} />
