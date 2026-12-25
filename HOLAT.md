@@ -46,6 +46,7 @@ Holatlar: kutilmoqda, qoralama, tasdiqlangan.
 | Bekor qilish va qaytarish | Cashier | tasdiqlangan |
 | Smenani yopish | Cashier | tasdiqlangan |
 | Printerlar va chek ko'rinishi | Server | tasdiqlangan |
+| Oshpaz ekrani (KDS) | KDS | tasdiqlangan |
 | Server ilovasi | Server | tasdiqlangan |
 | Kassa sozlamalari | Cashier | tasdiqlangan |
 

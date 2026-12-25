@@ -1,0 +1,250 @@
+---
+title: Oshpaz ekrani (KDS)
+description: Oshxonadagi monitor yoki planshet - buyurtma qanday tushadi, taom qanday tayyor qilinadi va kassa buni qayerda ko'radi
+sidebar:
+  order: 8
+---
+
+import BogliqBolimlar from '../../../components/BogliqBolimlar.astro';
+
+Juma, 19:30. Mangal yonidagi arqonda 14 ta qog'oz chek osilgan, ikkitasi yog'ga tushib o'qilmay qolgan. Qaysi biri birinchi kelganini shashlikchi faqat eslab turibdi.
+
+**KDS** — qog'oz chek o'rnidagi ekran. Buyurtma o'zi chiqadi, vaqtni o'zi sanaydi, taom tayyor bo'lganini kassaga o'zi aytadi.
+
+## Avval nima tayyor bo'lishi kerak?
+
+| Ish | Qayerda |
+|---|---|
+| KDS tarifingizga kirgan bo'lsin | Bilmasangiz, Biznexdan so'rang |
+| Sexlar ochilgan, taomlar biriktirilgan bo'lsin | [Oshxona → Guruhlar](../../kundalik/oshxona/#guruhlar) |
+| Tayyorlash vaqti yozilgan bo'lsin, odatda 20 daqiqa | [Oshxona → Sozlamalar](../../kundalik/oshxona/#tayyorlash-vaqti) |
+| Oshpazda **4 xonali** PIN bo'lsin | [Xodimlar](../../boshqaruv/xodimlar/#xodim-qoshish) |
+| Ekran server bilan bitta Wi-Fi'da bo'lsin | [Server va kassani ulash](../ulash/) |
+
+**Sex** — taom tayyorlanadigan joy: oshxona, shashlikxona, nonvoyxona. Boshqaruv panelida u «guruh» deyiladi.
+
+## 1. Kirish
+
+![PIN oynasi](../../../assets/kds/pin.png)
+
+1. Dastur serverni o'zi topadi. Birinchi marta **Ulanish** ni bosasiz.
+2. PIN'ni tering (1). To'rtinchi raqamdan keyin o'zi kiradi, tasdiqlash tugmasi yo'q.
+3. Xato raqamni pastdagi tugmalar bilan o'chirasiz (2).
+4. Birinchi kirishda **sexni tanlang**: mangal yonidagi ekranda «Shashlikxona».
+
+:::caution[6 xonali PIN bilan kirib bo'lmaydi]
+KDS faqat 4 ta raqamni qabul qiladi. Filialingizda soliq talabi tufayli 6 xonali PIN ishlatilsa, oshpaz bu ekranga kira olmaydi. Hozircha oshxona [printeridan](../printerlar/) foydalaning va Biznexga xabar bering.
+:::
+
+## 2. Ish stoli
+
+![Oshpaz ish stoli](../../../assets/kds/ish-stoli.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | **Yangi buyurtmalar** (Новые заказы) | Hali hech kim boshlamagan |
+| 2 | **Tayyorlanmoqda** (Готовится) | Pishyapti |
+| 3 | **Tayyor** (Готово) | Pishgan, hali berilmagan |
+| 4 | **Taomlar ro'yxati** (Список блюд) | Hamma buyurtmadagi taomlar bir ro'yxatda |
+| 5 | **Sozlamalar** (Настройки) | [Pastda](#7-sozlamalar) |
+| 6 | **Chiqish** (Выйти) | Smena oxirida |
+
+Kun bo'yi asosiy ish **Buyurtmalar** (Заказы) ekranida bo'ladi, uni o'ng pastdagi katta yashil tugma ochadi.
+
+## 3. Buyurtma kartasi
+
+Kassir **Saqlash** ni bosgan zahoti karta paydo bo'ladi.
+
+![Buyurtmalar ekrani](../../../assets/kds/taxta.png)
+
+| № | Kartada | Ma'nosi |
+|---|---|---|
+| 1 | Vaqt | Qancha **qolgani**: 19 daqiqa 44 soniya |
+| 2 | Joy, tayyorlari va ofitsiant | 4-stol, 4 tadan 0 tasi tayyor, Azik |
+| 3 | **+1 YANGI** | Buyurtmaga keyin taom qo'shildi |
+| 4 | Taom | Kvadratdagi son nechtaligi. Son yo'q bo'lsa, **bitta** |
+| 5 | Qizil yozuv | Izoh: «piyozsiz». **Buni albatta o'qing** |
+| 6 | Kulrang yozuv | Qo'shimchalar: go'sht, salat |
+| 7 | Yashil va chizilgan | Bu taom tayyor |
+| 8 | **Yangi qo'shildi** (Добавлено) | Aynan qaysi taom keyin qo'shilgani |
+
+Kartada faqat **shu ekran sexlarining** taomlari chiqadi. Osh oshxonada, shashlik mangalda ko'rinadi, garchi buyurtma bitta bo'lsa ham.
+
+### Karta rangi
+
+| Rang | Ma'nosi |
+|---|---|
+| Ko'k | Vaqt yetarli |
+| Sariq | Vaqtning oxirgi beshdan biri: 20 daqiqadan 4 tasi qoldi |
+| Qizil, vaqti minus bilan | Kechikdi |
+| Yashil | Shu ekrandagi hamma taom tayyor |
+
+:::note[Minusdagi vaqtni to'g'ri o'qing]
+Bir soatgacha `-03:06` degani **3 daqiqa** 6 soniya kechikdi. Bir soatdan oshsa, xuddi shu yozuv **3 soat** 6 daqiqani bildiradi. Bunday eski kartalar odatda «Berildi» bosilmay qolganlari.
+:::
+
+## 4. Taomni tayyor qiling
+
+Kartadagi **taomni** bosing.
+
+![Taom oynasi](../../../assets/kds/taom-oyna.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | Buyurtma | Stoli va ofitsianti |
+| 2 | **Tayyorlanmoqda** (Готовится) | Pishirishni boshladingiz. Kassir ham buni ko'radi |
+| 3 | **Tayyor** (Готово) | Pishdi |
+| 4 | **Hammasi** (Все) yoki son | 3 ta shashlikdan bittasi tayyor bo'lsa, avval **1** ni, keyin **Tayyor** ni bosing. Kartada **1/3** chiqadi |
+| 5 | **Tex. karta** (Тех. карта) | Retsept |
+
+Adashib bosdingizmi? Taomni yana bosib, oldingi holatni tanlang.
+
+### Butun buyurtma birdaniga
+
+Kartaning **rangli tepasini** bosing.
+
+![Butun buyurtma oynasi](../../../assets/kds/buyurtma-oyna.png)
+
+1. **Yangi** (1) va **Tayyorlanmoqda** (2): butun buyurtma holati.
+2. **Tayyor** (3): shu ekrandagi hamma taom tayyor. Eng ko'p ishlatiladigani shu.
+3. **Bekor qilish** (Отменить заказ, 4): pastdagi ogohlantirishni o'qing.
+
+Hisob to'langan buyurtmada faqat **Tayyor** ochiq turadi, qolganlari qulflanadi.
+
+:::danger[Oshpaz butun buyurtmani o'chirib yuborishi mumkin]
+**Bekor qilish** menejer PIN'ini ham, sababini ham so'ramaydi: bitta tasdiq, va stol bo'shaydi. Kassada esa bitta taomni o'chirishga ham PIN kerak bo'lishi mumkin.
+
+Oshpazlarga bu tugmani **bosmaslikni** ayting. Taom yo'q bo'lsa, kassirga aytishsin. Bekor qilinganlarni [Buyurtmalar](../../kundalik/buyurtmalar/) da tekshirib turing.
+:::
+
+### Retseptni ko'rish
+
+![Osh retsepti](../../../assets/kds/texkarta.png)
+
+1. Masalliqlar (1), tozalanmagan og'irligi (2) va tozalangani (3).
+2. **Tavsif** (4): taom kartasida yozilgan bo'lsa.
+
+:::caution[Bu bir porsiya emas]
+Miqdorlar **butun retsept** uchun. Rasmdagi osh 10 porsiyalik qozon, lekin oynada bu yozilmagan. Yangi oshpazga aytib qo'ying.
+:::
+
+## 5. Mehmonga berildi
+
+Hamma taom tayyor bo'lsa, karta yashil bo'ladi (1) va **BERILDI** (ВЫДАНО, 2) chiqadi.
+
+![Tayyor buyurtma](../../../assets/kds/tayyor.png)
+
+Ofitsiant taomni olib ketgach, shuni bosing. Karta ekrandan ketadi.
+
+Zaldagi hisob bu bilan **yopilmaydi**, pulni kassir oladi. Oldindan to'langan olib ketish va [fastfood](../../yechimlar/fastfood/) buyurtmasi esa hamma sex tugatgach, shu tugma bilan yakunlanadi.
+
+### Kassada nima ko'rinadi?
+
+![Kassadagi xabar](../../../assets/kds/kassada.png)
+
+1. Kassada «Taomlar tayyor, olib ketish vaqti» (Блюда приготовлены) xabari chiqadi (1).
+2. **Yangi** (Новые, 2): hali ko'rilmagan tayyor taomlar.
+3. **Hammasi** (Все, 3): berilishi kerak bo'lganlarning bari, stoli bilan.
+
+Bu ro'yxatni kassa ish stolidagi **Oshxona → Berishga tayyor** (Кухня → Готово к выдаче) dan ham ochsa bo'ladi. Ofitsiant oshxonaga borib «tayyormi?» deb so'ramaydi.
+
+## 6. Buyurtma bekor bo'lsa
+
+![Bekor qilingan buyurtma](../../../assets/kds/bekor.png)
+
+Karta qizaradi (1), vaqt yo'qoladi va **KO'RDIM** (ПРИНЯТО, 2) chiqadi. Pishirishni to'xtating va tugmani bosing. Bosilmaguncha karta ekranda turadi, xabar ko'rinmay qolmaydi.
+
+Faqat bitta taom bekor qilinsa, karta qoladi, o'sha taom qizil bo'lib chiziladi va yonida **Ko'rdim** turadi.
+
+## Taomlar ro'yxati
+
+Pastdagi **Taomlar** (Блюда) hamma buyurtmani bitta ro'yxatga yoyadi.
+
+![Taomlar ro'yxati](../../../assets/kds/taomlar.png)
+
+1. Taom va soni (1).
+2. Qolgan vaqt, stol va buyurtma raqami (2).
+3. Yashil kvadrat (3): tayyor.
+4. Keyin qo'shilgani (4).
+
+Bir qozonda ishlaydiganga qulay: nechta manti kerakligi kartalarni titmasdan ko'rinadi. Qisman tayyorlik (1/3) bu yerda ko'rinmaydi, faqat kartada.
+
+## 7. Sozlamalar
+
+Har ekran **o'zicha** sozlanadi. O'zgartirgach, **Qo'llash** (Применить) ni bosing.
+
+### Buyurtma boshqaruvi
+
+![Buyurtma sozlamalari](../../../assets/kds/sozlama-1.png)
+
+| № | Bo'lim | Nima |
+|---|---|---|
+| 1 | **Xizmat rejimi** (Режим обслуживания) | Zal, olib ketish, yetkazib berish. O'chirilgani bu ekranda chiqmaydi |
+| 2 | **Buyurtma ma'lumotlari** (Данные в заказе) | Kartada nima yozilishi |
+| 3 | **Taomlar tartibi** (Порядок блюд) | Vaqti, nomi yoki holati bo'yicha |
+| 4 | **Qo'llash** (Применить) | Saqlaydi |
+
+### Sexlar va statuslar
+
+![Sexlar](../../../assets/kds/sozlama-2.png)
+
+| № | Bo'lim | Nima |
+|---|---|---|
+| 1 | **Tayyorlash sexlari** (Цеха) | Shu ekranda qaysi sexlar ko'rinadi. Bitta kichik oshxona bo'lsa, **Hammasi** |
+| 2 | **Ko'rsatiladigan statuslar** | Tayyorlarini yashirsangiz, ekran bo'shroq bo'ladi |
+| 3 | **Qaytarish mumkin** | Qaysi holatdan ortga qaytsa bo'ladi |
+
+:::caution[Yangi sex ochdingizmi?]
+Boshqaruv panelida guruh ochsangiz, u bu ro'yxatda darrov chiqadi, lekin **belgilanmagan** bo'ladi. Shu yerda belgilamaguningizcha uning taomlari ekranda ko'rinmaydi.
+:::
+
+### Ko'rinish
+
+![Ko'rinish](../../../assets/kds/sozlama-3.png)
+
+1. **Ko'lam** (1) va **taom qatorlari o'lchami** (2): ekran uzoqda bo'lsa, kattalashtiring.
+2. **To'liq ekran** (Полный экран, 3): yopish tugmalari yo'qoladi, oshpaz adashib yopib qo'ymaydi. Faqat shu yerdan o'chiriladi.
+3. **Til** (4): o'zbekcha, ruscha, inglizcha.
+4. **Mavzu** (5): qorong'i oshxonada **Qorong'u** ko'zni kam charchatadi.
+
+## Hayotiy misollar
+
+### 1. Osh sovidi, shashlik chiqmadi
+
+4-stol osh va shashlik buyurtma qildi. Oshpaz oshni suzib qo'ydi, shashlikka esa yana 10 daqiqa bor edi.
+
+Endi shashlikchi go'shtni qo'yganda **Tayyorlanmoqda** ni bosadi. Ofitsiant kassadan ko'radi va oshni suzishni kechroq so'raydi.
+
+**Natija:** ikkala taom stolga birga boradi.
+
+### 2. «Yana bitta tuxum»
+
+Mehmon taom pishayotganda qovurilgan tuxum qo'shdi. Kartada **+1 YANGI** chiqdi, tuxum yonida «Yangi qo'shildi» turibdi.
+
+**Natija:** oshpaz butun kartani qayta o'qimaydi, nima qo'shilganini darrov ko'radi.
+
+### 3. Uchta shashlikdan bittasi
+
+Mangalda joy kam, shashliklar bittalab chiqyapti. Shashlikchi har safar **1** va **Tayyor** ni bosadi: 1/3, 2/3.
+
+**Natija:** kim nechta kutayotgani ko'rinib turadi, «uchinchisini berdimmi?» degan savol yo'q.
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Taom chiqmayapti | Uch narsani tekshiring: taom [guruhga biriktirilganmi](../../kundalik/oshxona/#taomlarni-biriktirish), shu ekranda sex belgilanganmi, kassir **Saqlash** ni bosganmi |
+| Yangi buyurtmada ovoz chiqmaydi | Hozircha ovozli signal yo'q. Ekran oshpaz ko'z oldida tursin |
+| Kartada pishayotgan va kutayotgan taom bir xil ko'rinadi | Ha, ikkalasi ham ko'k. Farqini taomni bosib ko'rasiz |
+| Allergen ko'rinmayapti | U hozircha faqat kassada chiqadi. Kassir izohga yozsin: «glutensiz» |
+| «Aloqa yo'q» yozuvi | Server yoniqmi, Wi-Fi bormi? Aloqa tiklansa, buyurtmalar o'zi chiqadi |
+| Printer ham, ekran ham kerakmi? | Ikkalasi birga ishlaydi. Avval bir hafta birga yuriting, keyin qog'ozni o'chiring |
+
+## Bog'liq bo'limlar
+
+<BogliqBolimlar bolimlar={[
+  { nomi: "Oshxona", ru: "Кухня", izoh: "guruhlar, taomlarni biriktirish, tayyorlash vaqti", sahifa: "kundalik/oshxona" },
+  { nomi: "Printerlar va chek ko'rinishi", izoh: "ekran o'rniga qog'oz chek", sahifa: "kassa/printerlar" },
+  { nomi: "Buyurtma olish", izoh: "kassadan oshxonaga yuborish", sahifa: "kassa/buyurtma" },
+  { nomi: "Fastfood", izoh: "oshpaz ekrani va navbat tablosi birga", sahifa: "yechimlar/fastfood" },
+]} />

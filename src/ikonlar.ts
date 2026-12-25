@@ -43,6 +43,7 @@ const SAHIFALAR: Record<string, Ikon> = {
   'kassa/qaytarish': Undo2,
   'kassa/smena-yopish': LockKeyhole,
   'kassa/printerlar': Printer,
+  'kassa/kds': ChefHat,
   'kassa/server': Server,
   'kassa/sozlamalar': Settings2,
   'kundalik/dashboard': LayoutDashboard,

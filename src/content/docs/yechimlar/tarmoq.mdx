@@ -51,17 +51,37 @@ Namuna filialda tayyor bo'lsin: kategoriyalar, taom nomlari, narxlar, variantlar
 
 ### 1. Filialni qo'shing
 
-**Head Office → Filiallar tarmog'i** (Сеть филиалов) → **Filial qo'shish** (Добавить филиал). Nomi, manzili, viloyat va tumani yoziladi.
+**Head Office → Filiallar tarmog'i** (Сеть филиалов) → **Filial qo'shish** (Добавить филиал).
 
-Yangi filialda ombor ko'rinishi birinchi filialnikidek ochiladi. Boshqacha kerak bo'lsa, Biznexga ayting. Tarif va to'lovni ham oldindan kelishib oling.
+![Yangi filial oynasi](../../../assets/yechimlar/filial-qoshish.png)
+
+| № | Maydon | Nima yoziladi |
+|---|---|---|
+| 1 | **Filial nomi** (Название филиала) * | «Sergeli». Kassa va hisobotlarda shu nom chiqadi |
+| 2 | **Viloyat** (Область) * va tuman | Avval viloyat, keyin tuman ochiladi |
+| 3 | **Manzil** (Адрес) * | Ko'cha va uy |
+| 4 | **Tarif** (Тариф) * | Tarifsiz filial qo'shilmaydi. **Asosiy filial tarifi bilan** ni tanlasa ham bo'ladi |
+| 5 | **Filial menejeri** (Менеджер филиала) | Keyin ham tayinlasa bo'ladi |
+| 6 | **Filialni saqlash** (Сохранить филиал) | Filial ochiladi va tarif bo'yicha hisob boshlanadi |
+
+Shuning uchun filialni «sinab ko'rish» uchun qo'shmang. Chegirma yoki kelishilgan narx bo'lsa, avval Biznex bilan gaplashing.
+
+Yangi filialda ombor ko'rinishi birinchi filialnikidek ochiladi. Boshqacha kerak bo'lsa, Biznexga ayting.
 
 ### 2. Menyuni nusxalang
 
 **Head Office → Korporativ menyu** (Корпоративное меню) → **Menuni nusxalash** (Копировать меню):
 
-1. Qayerdan: Chilonzor.
-2. Qayerga: Sergeli.
-3. **Mavjudlarini yangilash** (Обновить существующие): yangi filialda farqi yo'q. Menyusi bor filialda esa yoqilsa, bir xil nomdagi taomlar **narxi ham almashadi**.
+![Menyuni nusxalash oynasi](../../../assets/yechimlar/menyu-nusxa.png)
+
+1. **Qayerdan** (Откуда, 1): Chilonzor.
+2. **Qayerga** (Куда, 2): Sergeli. Ikkalasini adashtirmang.
+3. **Mavjudlarini yangilash** (Обновить существующие, 3): yangi filialda farqi yo'q. Menyusi bor filialda esa yoqilsa, bir xil nomdagi taomlar **narxi ham almashadi**.
+4. **Nusxalash** (Копировать, 4). Oxirida nechta kategoriya, taom va variant o'tgani yoziladi.
+
+:::danger[«Global menyu tarqatish» ga ishonmang]
+Yon panelda **Global menyu tarqatish** (Глобальная публикация меню) ham bor. U hozircha menyuni **yubormaydi**: «yuborildi» deb yozib qo'yadi, filialda esa hech narsa o'zgarmaydi. Faqat **Menuni nusxalash** dan foydalaning.
+:::
 
 | Nusxalanadi | Nusxalanmaydi, qo'lda sozlanadi |
 |---|---|
@@ -74,7 +94,18 @@ O'ng ustundagi ishlarga yarim kun ajrating. Filial ochiladigan kuni eslasangiz, 
 
 ### 3. Xodimlar
 
-**Head Office → Korporativ xodimlar** (Корпоративные сотрудники). Xodim yonidagi **Filiallarni boshqarish** (Управление филиалами) bilan uni bir nechta filialga biriktirasiz: masalan, ikki joyda ishlaydigan kassir yoki hududiy menejer.
+**Head Office → Korporativ xodimlar** (Корпоративные сотрудники).
+
+![Hamma filial xodimlari](../../../assets/yechimlar/xodimlar.png)
+
+| № | Ekranda | Nima qiladi |
+|---|---|---|
+| 1 | **Xodim qo'shish** (Добавить сотрудника) | Yangi xodim, istalgan filialga |
+| 2 | **Filiallar** (Филиалы) | Kim qayerda ishlaydi |
+| 3 | **Filiallarni biriktirish** (Назначить филиалы) | Bitta xodim, bir nechta filial: ikki joyda ishlaydigan kassir yoki hududiy menejer |
+| 4 | **Bloklash** (Заблокировать) | Ishdan ketdi. Hamma filialda birdaniga yopiladi |
+
+Lavozimga nima ruxsat berilishini **Rollar va ruxsatlar** (Роли и разрешения) da o'zgartirasiz. O'zgarish hamma filialga tegishli.
 
 ### 4. Qurilmalar
 
@@ -115,13 +146,32 @@ Bir filialda narx ataylab boshqacha bo'lsa (masalan, aeroportda), unga **nusxala
 
 | Qayerda | Nimaga qaraydi |
 |---|---|
-| **HQ Dashboard** | Kechagi umumiy tushum, qaysi filial past |
-| **Korporativ moliya** (Корпоративные финансы) | Filiallar yonma-yon: tushum, buyurtma soni, o'rtacha chek |
-| **Biznes analitika** (Бизнес-аналитика) | Eng ko'p sotilgan taomlar |
+| **HQ Dashboard** | Umumiy tushum va so'nggi ishlar |
+| **Filiallar solishtiruvi** (Сравнение филиалов) | Qaysi filial oldinda, qaysi biri orqada |
+| **Korporativ moliya** (Корпоративные финансы) | Bitta filialni tanlab, tushum va to'lov turlari |
+| **Filiallararo ko'chirish** | Yo'lda qolib ketgan mahsulot bormi |
 | Past chiqqan filialning boshqaruv paneli | [Nazorat](../../boshqaruv/hisobotlar/#nazorat) hisoboti: bekor qilish va chegirmalar |
 
+Eng foydalisi — solishtiruv:
+
+![Filiallar solishtiruvi](../../../assets/yechimlar/solishtirish.png)
+
+| № | Ekranda | Nima |
+|---|---|---|
+| 1 | Davr | Bugun, hafta, oy, chorak |
+| 2 | Saralash | Tushum, buyurtmalar yoki o'rtacha chek bo'yicha |
+| 3 | **Tushum** (Выручка) | Pastida tarmoq o'rtachasidan qancha farq qilishi |
+| 4 | **O'rtacha chek** (Средний чек) | Past bo'lsa, combo va qo'shimcha taklif qilinmayapti |
+| 5 | **Daromadga kirmagan** (Не входит в выручку) | Chegirma, bekor qilish va qaytarish. Keskin oshsa, sababini so'rang |
+
 :::caution[Ba'zi bandlar hali namuna]
-Head Office yon panelida juda ko'p band bor. Firibgarlik nazorati, uskunalar, sifat nazorati va mobil ilova kabi sahifalarda hozircha **namuna** raqamlar turibdi, ular sizning filiallaringizniki emas. Qaror qilishdan oldin yuqoridagi jadvaldagi sahifalarga tayaning.
+Head Office yon panelida juda ko'p band bor, lekin hammasi tayyor emas:
+
+- **Firibgarlik aniqlash**: siz tanimaydigan xodim va filiallar turibdi. Bu namuna, birovni ayblamang.
+- **Qurilmalar boshqaruvi, Sifat nazorati, Mobil ilova boshqaruvi**: bular ham namuna.
+- **Biznes analitika**: tushum to'g'ri, lekin haftalik kartalardagi «+12,5%», «+8,3%», «+15,2%» doim bir xil chiqadi.
+
+Qaror qilishdan oldin yuqoridagi jadvaldagi sahifalarga tayaning.
 :::
 
 ## Ikki oydan keyin
@@ -137,6 +187,15 @@ Head Office yon panelida juda ko'p band bor. Firibgarlik nazorati, uskunalar, si
 | Sexdan mahsulotni hujjatsiz yuborish | Sexda ortiqcha, filialda minus | Filiallararo ko'chirish |
 | Hamma menejerga egasining parolini berish | Kim o'zgartirgani bilinmaydi | Har kimga o'z kirishi va roli |
 | Filial menejeri ishdan ketdi, kirishi qoldi | Uydan hisobotlarni ko'rib o'tiradi | O'sha kuni faolsizlantiring |
+
+## Ko'p uchraydigan savollar
+
+| Savol | Javob |
+|---|---|
+| Korporativ menyu bo'sh, filialda esa taomlar bor | Tepadagi ro'yxatdan boshqa filialni tanlab, keyin o'zingiznikiga qayting. Shu brauzerda avval boshqa akkaunt ochilgan bo'lsa, shunday bo'ladi |
+| Nusxaladim, combolar yo'q | Combo nusxalanmaydi. Filialning boshqaruv panelida qo'lda kiriting |
+| Ko'chirishni Head Office'da yaratolmayapman | U yerda faqat ko'riladi. Hujjat filialning boshqaruv panelida ochiladi |
+| Filial menejeri Head Office'ga kira oladimi? | Egasi ruxsat bersa. Kundalik ishga unga boshqaruv paneli yetadi |
 
 ## Bog'liq bo'limlar
 
